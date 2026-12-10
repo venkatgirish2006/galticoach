@@ -6,6 +6,7 @@
   const exams = new Set(['GATE', 'NEET']);
   const cache = new Map(), pending = new Map(), mounts = new Map();
   const intervals = [3, 7, 14];
+  const dayFormat = new Intl.DateTimeFormat(undefined,{year:'numeric', month:'short', day:'numeric'});
 
   function dayAfter(days, now = new Date()) {
     const date = new Date(now.getFullYear(), now.getMonth(), now.getDate() + days);
@@ -15,6 +16,11 @@
     if (!recall) return {streak:0, due:dayAfter(1,now)};
     const next = Math.min(streak + 1, intervals.length);
     return {streak:next, due:dayAfter(intervals[next - 1],now)};
+  }
+  function validDay(value) {
+    if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
+    const date = new Date(value + 'T12:00:00');
+    return Number.isFinite(date.getTime()) && dayAfter(0,date) === value;
   }
   function paperURL(value, base) {
     try {
@@ -44,7 +50,7 @@
         if (!key?.startsWith(start)) continue;
         let item;
         try { item = JSON.parse(localStorage.getItem(key)); } catch { continue; }
-        if (!validated(item, document.baseURI) || !/^\d{4}-\d{2}-\d{2}$/.test(item.due) ||
+        if (!validated(item, document.baseURI) || !validDay(item.due) ||
             !Number.isInteger(item.streak) || item.streak < 0 || item.streak > intervals.length || key !== start + item.id) continue;
         saved.set(item.id, item);
       }
@@ -97,7 +103,7 @@
     return node;
   }
   function formatDay(day) {
-    return new Intl.DateTimeFormat(undefined,{year:'numeric',month:'short',day:'numeric'}).format(new Date(day + 'T12:00:00'));
+    return dayFormat.format(new Date(day + 'T12:00:00'));
   }
   function mount(host, exam) {
     if (!host || !exams.has(exam)) return;
@@ -109,7 +115,12 @@
     filter.append(new Option('All saved questions','all'), new Option('Due now','due'));
     const notice = element('p'), list = element('ul');
     notice.setAttribute('role','status');
-    body.append(note,filter,notice,list); box.append(summary,body); host.replaceChildren(box);
+    let visibleLimit = 12;
+    const more = button('Show more questions', () => {
+      const nextIndex = visibleLimit;
+      visibleLimit += 12; render(); list.children[nextIndex]?.focus();
+    });
+    body.append(note,filter,notice,list,more); box.append(summary,body); host.replaceChildren(box);
 
     function render() {
       const today = dayAfter(0);
@@ -119,11 +130,12 @@
       filter.hidden = all.length === 0;
       list.replaceChildren();
       const shown = filter.value === 'due' ? due : all;
+      more.hidden = shown.length <= visibleLimit;
       if (!shown.length) {
         if (all.length) list.append(element('li', 'You have reviewed all questions due today.'));
         return;
       }
-      for (const item of shown) {
+      for (const item of shown.slice(0,visibleLimit)) {
         const entry = element('li'), name = element('strong',item.title);
         entry.dataset.notebookId = item.id; entry.tabIndex = -1;
         const source = element('p', item.source + ' · Due ' + formatDay(item.due));
@@ -144,7 +156,7 @@
         entry.append(name,source,link,reveal,actions); list.append(entry);
       }
     }
-    filter.addEventListener('change',render);
+    filter.addEventListener('change',() => { visibleLimit = 12; render(); });
     for (const [el] of mounts) if (!el.isConnected) mounts.delete(el);
     mounts.set(host,{exam,render});
     render();

@@ -91,10 +91,15 @@
     async function draw(session) {
       if (current !== session || !session.pdf) return;
       const width = pageWidth();
-      if (width <= 0) return;
       const revision = ++session.revision;
       session.painting?.cancel();
       session.painting = null;
+      if (width <= 0) {
+        // A phone's answer sheet hides the paper. Repaint the requested page when it opens again.
+        session.layoutWidth = 0;
+        if (Number(canvas.dataset.page) !== session.page) clearCanvas();
+        return;
+      }
       session.layoutWidth = width;
       const number = session.page;
       const scale = Number(zoom.value) || 1;
@@ -148,7 +153,7 @@
       const changed = current.page !== selected;
       current.page = selected;
       controls();
-      if (force || changed || (!current.painting && canvas.hidden)) void draw(current);
+      if (force || changed || (!current.painting && (canvas.hidden || Number(canvas.dataset.page) !== selected))) void draw(current);
     }
 
     async function open(session) {

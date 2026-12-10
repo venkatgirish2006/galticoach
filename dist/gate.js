@@ -83,6 +83,12 @@
   let session=null, localURL='', localEdition='', paperService='', checkingService=true, selectedTopic='';
   const mockModel = window.GaltiGateMockModel;
   const gatePanel = get('gate-panel');
+  if (window.GaltiNotebook) {
+    const notebook = document.createElement('div');
+    notebook.id = 'gate-setup-notebook';
+    get('gate-setup').append(notebook);
+    window.GaltiNotebook.mount(notebook, 'GATE');
+  }
   const smallScreen=window.matchMedia('(max-width:800px)');
   let mockMode = false, mockQuestion = null, mockRunner, choiceEdition = null, practiceSelection = null;
   const subjectNames={...papers,TF:'Textile Engineering and Fibre Science (historic paper)'};

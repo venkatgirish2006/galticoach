@@ -1,0 +1,13 @@
+.exam-notebook { margin: .8rem 0; border: 1px solid var(--line); border-radius: .65rem; min-width: 0; }
+.exam-notebook > summary, .exam-notebook li summary { cursor: pointer; color: var(--deep-plum); padding: .65rem .85rem; font-weight: 650; min-height: 44px; }
+.exam-notebook > div { padding: 0 .85rem .75rem; min-width: 0; }
+.exam-notebook p, .exam-notebook ul { margin: .3rem 0 .6rem; overflow-wrap: anywhere; }
+.exam-notebook > div > p:first-child, .exam-notebook li > p { font-size: .88rem; color: var(--muted); }
+.exam-notebook select { width: 100%; max-width: 19rem; min-height: 44px; font: inherit; color: var(--ink); }
+.exam-notebook [role=status]:empty, .exam-notebook ul:empty { display: none; }
+.exam-notebook ul { list-style: none; padding: 0; max-height: 34rem; overflow: auto; }
+.exam-notebook li { padding: .65rem .2rem; border-top: 1px solid var(--line); }
+.exam-notebook li > a { display: inline-block; padding: .5rem 0; min-height: 44px; }
+.exam-notebook li summary { padding: .45rem 0; font-size: .9rem; }
+.exam-notebook-actions { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .3rem; }
+.exam-notebook-actions button { min-height: 44px; }

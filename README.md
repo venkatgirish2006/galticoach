@@ -24,6 +24,14 @@ Open **NEET prep**. **Past papers** lists booklets by year, language and code. T
 
 **Mock test** uses a complete 180-question booklet, its exam order and the matching final key. The selected mock runs for three hours. The question palette lets you move between questions and return to flagged answers before submitting.
 
+## Review a GATE or NEET mock
+
+After submitting, open **Review mistakes** to retry incorrect and unanswered questions in an untimed session. Choose a question, read the original paper page and enter a fresh response. **Check answer** reveals the official key. GATE supports single-select, multiple-select and numerical responses. You can close or refresh the page and resume practice on the same device. Your submitted mock keeps its original score.
+
+Open **Performance breakdown** to see attempted accuracy alongside incorrect and skipped counts. GATE groups questions by section and response format. NEET uses the subjects in the selected booklet. The recent history stores up to five attempts per exam on the device.
+
+Use **Save for revision** on a question you want to revisit across mocks. The revision notebook keeps its original paper page and official answer together. You can reveal the key after trying it, then choose a review date using the self-rating controls. Saved practice, history and review dates are local to this browser.
+
 ## Take a timed GATE mock
 
 Open **GATE prep → Timed mock**, then choose your branch, year and edition. For papers with electives or combined sessions, select the sections you would sit. The 201 paper editions from 2021–2026 support 413 valid combinations. Each timed mock has 65 original questions, three hours and 100 available marks. Robotics and Automation joins GATE in 2027 and has no historical edition in this archive.

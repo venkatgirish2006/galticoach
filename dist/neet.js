@@ -161,14 +161,18 @@
     let doc = null, displayPage = 1, localId = '', localUrl = '';
     let phoneQuestion = null;
     const smallScreen = window.matchMedia('(max-width:800px)');
+    function answerTarget() {
+      if (view !== 'mock') return get('neet-question-title');
+      return get('neet-mock-review')?.hidden ? get('neet-mock-retry') : get('neet-mock-question');
+    }
     function phonePane(name, focus=false) {
       if (!phoneQuestion) return;
       panel.dataset.neetPane = name;
       get('neet-show-paper').setAttribute('aria-pressed',String(name==='paper'));
       get('neet-show-answers').setAttribute('aria-pressed',String(name==='answers'));
       if (focus && smallScreen.matches) {
-        const target = name === 'paper' ? 'neet-document-title' : view === 'mock' ? 'neet-mock-question' : 'neet-question-title';
-        get(target)?.focus({preventScroll:true});
+        const target = name === 'paper' ? get('neet-document-title') : answerTarget();
+        target?.focus({preventScroll:true});
         panel.querySelector('.neet-mobile-switch').scrollIntoView({block:'start'});
       }
     }
@@ -488,7 +492,7 @@
     get('neet-library-tab').addEventListener('click',()=>chooseView('library'));
     get('neet-practice-tab').addEventListener('click',()=>chooseView('practice'));
     get('neet-mock-tab').addEventListener('click',()=>chooseView('mock'));
-    get('neet-back-to-answer').addEventListener('click',()=>get(view==='mock'?'neet-mock-question':'neet-question-title')?.focus());
+    get('neet-back-to-answer').addEventListener('click',()=>{ phonePane('answers'); answerTarget()?.focus(); });
     new MutationObserver(()=>{
       if (panel.hidden) { mock?.deactivate(); window.GaltiNeetReader?.clear(); }
       else setView(view);

@@ -64,7 +64,17 @@
     return 'Accepted answer' + (printed.length > 1 ? 's' : '') + ' · ' + printed.join(' or ');
   }
 
-  const api = {mount, newAttempt, validAttempt, expire, responseValue, timeLeft, keyLabel};
+  function insightRows(questions, results) {
+    const statuses = {Correct:'correct', Incorrect:'missed', Skipped:'skipped', 'Full credit':'credit', 'Review required':'pending'};
+    return questions.map((q, index) => {
+      const result = results[index], section = q.section.split(' · ').at(-1);
+      return {id:questionId(q), group:section === 'GA' ? 'General Aptitude' : section, label:q.type,
+        status:statuses[result.status] || 'missed', earned:result.status === 'Review required' ? null : result.thirds / 3,
+        max:q.marks};
+    });
+  }
+
+  const api = {mount, newAttempt, validAttempt, expire, responseValue, timeLeft, keyLabel, insightRows};
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   if (typeof window !== 'undefined') window.GaltiGateMock = api;
 
@@ -271,10 +281,11 @@
     function results() {
       const responses = values(), score = window.GaltiGateMockModel.scorePaper(paper.questions,responses);
       container.innerHTML = '<h2>GATE mock results</h2><p id="gate-mock-score" tabindex="-1"></p><p id="gate-mock-title"></p>' +
-        '<p id="gate-mock-breakdown" class="gate-mock-note"></p>' + questionBlock +
+        '<p id="gate-mock-breakdown" class="gate-mock-note"></p><div id="gate-mock-retry"></div>' +
+        '<div id="gate-mock-original-review"><div id="gate-mock-insights"></div><div id="gate-mock-notebook"></div>' + questionBlock +
         '<div class="gate-mock-feedback"><strong id="gate-mock-grade"></strong><p id="gate-mock-response"></p><p id="gate-mock-key"></p></div>' +
         '<div id="gate-mock-sources" class="gate-mock-actions"></div>' + navigation +
-        '<button id="gate-mock-another" type="button" class="primary-button">Choose another mock</button>';
+        '<button id="gate-mock-another" type="button" class="primary-button">Choose another mock</button></div>';
       const range = score.pending ? marks(score.thirds) + ' to ' + marks(score.upperThirds) : marks(score.thirds);
       by('score').textContent = range + ' / ' + marks(score.maxThirds) + ' marks';
       const reason = attempt.finished === deadline(attempt,paper) ? 'Time expired' : 'Submitted';
@@ -296,7 +307,66 @@
         const a = document.createElement('a');
         a.href = url; a.textContent = label; a.target = '_blank'; a.rel = 'noopener noreferrer'; by('sources').append(a);
       }
+      if (window.GaltiNotebook && paper.paperUrl) {
+        window.GaltiNotebook.mount(by('notebook'), 'GATE');
+        const bookmark = document.createElement('button'), notice = document.createElement('p');
+        bookmark.type = 'button';
+        bookmark.className = 'secondary-button';
+        bookmark.textContent = 'Save for revision';
+        notice.setAttribute('role', 'status');
+        by('sources').append(bookmark, notice);
+        bookmark.addEventListener('click', () => {
+          const url = new URL(paper.paperUrl, document.baseURI);
+          if (q.page) url.hash = 'page=' + q.page;
+          const status = window.GaltiNotebook.save('GATE', {id:attempt.config.edition + '|' + questionId(q),
+            title:q.section + ' · Question ' + q.n, source:paper.title, url:url.href, answer:keyLabel(q)});
+          notice.textContent = ({saved:'Saved to your revision notebook.', exists:'Already in your revision notebook.',
+            memory:'Saved for this tab. Device storage is unavailable.', invalid:'The question could not be saved.'})[status];
+        });
+      }
       bindNavigation(); paintPalette(score.results);
+      const attemptId = JSON.stringify(['gate',attempt.config.edition,attempt.config.sections,attempt.started]);
+      window.GaltiInsights?.mount(by('insights'), {exam:'GATE', edition:paper.title, attemptId,
+        completedAt:attempt.finished, rows:insightRows(paper.questions, score.results)});
+      if (window.GaltiRetry) {
+        const questions = new Map();
+        const choices = letters.map(value => ({value, label:'Option ' + value}));
+        const items = [];
+        paper.questions.forEach((question, index) => {
+          const outcome = score.results[index];
+          if (question.allCredit || question.unresolved || outcome.status === 'Review required' ||
+              outcome.thirds >= 3 * question.marks) return;
+          const id = questionId(question);
+          questions.set(id, question);
+          items.push({
+            id, label:question.section + ' · Question ' + question.n, kind:question.type,
+            category:outcome.status === 'Skipped' ? 'skipped' : 'missed',
+            choices:question.type === 'NAT' ? [] : choices,
+            sourceLabel:question.page ? 'Paper page ' + question.page : 'Question ' + question.n + ' in the original paper'
+          });
+        });
+        const retryQuestion = (item, focus) => {
+          showQuestion(questions.get(item.id), attempt.config, {focus});
+          if (focus) document.getElementById('gate-document')?.focus();
+        };
+        window.GaltiRetry.mount(by('retry'), {
+          key:attemptId,
+          items,
+          onStart() { by('original-review').hidden = true; },
+          onOpen(item) { retryQuestion(item, false); },
+          onRead(item) { retryQuestion(item, true); },
+          check(item, response) {
+            const question = questions.get(item.id);
+            const raw = question.type === 'MSQ' ? [...response].sort().join('') : response;
+            const grade = window.GaltiGateMockModel.score(question, responseValue(question, raw));
+            return {correct:grade.status === 'Correct', feedback:keyLabel(question)};
+          },
+          onClose() {
+            by('original-review').hidden = false;
+            showQuestion(paper.questions[attempt.index], attempt.config, {focus:false});
+          }
+        });
+      }
       by('another').addEventListener('click',() => {
         attempt = null; paper = null; paletteOpen = false; confirming = false; deactivate(); save();
         container.replaceChildren(); onExit();

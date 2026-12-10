@@ -1,6 +1,6 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const {validPaper,createAttempt,validAttempt,expire,grade,totals,formatTime} = require('../dist/neet-mock.js');
+const {validPaper,createAttempt,validAttempt,expire,grade,totals,formatTime,retryItems,performanceRows} = require('../dist/neet-mock.js');
 const start = Date.UTC(2026,10,10,9);
 const paper = () => ({id:'verified',mock:{minutes:180,answers:Array(180).fill(3),pages:Array(180).fill(2)}});
 
@@ -30,6 +30,41 @@ test('multiple options, credited blanks and attempts use their distinct key rule
   assert.deepEqual(totals(ed.mock.answers,a.responses),{score:15,correct:2,incorrect:1,blank:176,bonus:2});
   assert.equal(totals(Array(180).fill(4),Array(180).fill(3)).score,-180);
   assert.equal(totals(Array(180).fill(4),Array(180).fill(4)).score,720);
+});
+
+test('retry practice uses original question numbers and excludes correct and special-key entries',()=>{
+  const ed = paper();
+  ed.mock.answers.splice(0,7,[1,4],3,'all','attempt',2,[1,3],[1,2,3,4]);
+  ed.mock.subjects = ['Physics','Physics','Physics','Physics','Chemistry','Chemistry','Chemistry'];
+  const responses = Array(180).fill(3);
+  responses.splice(0,7,4,1,null,null,null,2,null);
+  const before = totals(ed.mock.answers,responses);
+  const items = retryItems(ed,responses);
+  assert.deepEqual(items.map(({id,category,label})=>[id,category,label]), [
+    ['2','missed','Question 2 · Physics'],
+    ['5','skipped','Question 5 · Chemistry'],
+    ['6','missed','Question 6 · Chemistry']
+  ]);
+  assert.deepEqual(items[0].choices.map(choice=>choice.value),['1','2','3','4']);
+  assert.equal(grade(ed.mock.answers[Number(items[2].id)-1],3).label,'Correct');
+  assert.deepEqual(totals(ed.mock.answers,responses),before);
+});
+
+test('performance follows each booklet subject order and reconciles to its official mock score',()=>{
+  const editions = require('../dist/neet-data.js').filter(validPaper);
+  assert.ok(editions.length);
+  for (const ed of editions) {
+    const responses = Array.from({length:180},(_,i)=>i % 5 || null);
+    const rows = performanceRows(ed,responses);
+    assert.equal(rows.reduce((sum,r)=>sum+r.earned,0),totals(ed.mock.answers,responses).score);
+    assert.equal(rows.reduce((sum,r)=>sum+r.max,0),720);
+    assert.deepEqual(rows.map(row=>row.group),ed.mock.subjects);
+  }
+  const ed=paper();
+  ed.mock.answers.splice(0,4,'all','attempt',1,[2,4]);
+  const rows=performanceRows(ed,[null,null,3,2,...Array(176).fill(null)]);
+  assert.deepEqual(rows.slice(0,4).map(row=>[row.status,row.earned]),[['credit',4],['skipped',0],['missed',-1],['correct',4]]);
+  assert.equal(rows[0].group,'Whole paper');
 });
 
 test('expiration uses wall-clock time across restores and preserves a submitted timestamp',()=>{

@@ -1,0 +1,11 @@
+.exam-insights { min-width: 0; margin-block: 1rem; border: 1px solid var(--line); border-radius: .65rem; background: white; }
+.exam-insights > summary { padding: .8rem 1rem; cursor: pointer; font-weight: 650; color: var(--deep-plum); min-height: 44px; overflow-wrap: anywhere; }
+.exam-insights > summary:focus-visible { outline: 2px solid var(--plum); outline-offset: 2px; }
+.exam-insights-body { display: grid; gap: .9rem; padding: 0 1rem 1rem; min-width: 0; overflow-wrap: anywhere; }
+.exam-insights-body h4 { margin: 0 0 .3rem; font-size: .95rem; }
+.exam-insights p.exam-insights-focus { margin: 0; padding: .65rem .75rem; border-radius: .45rem; background: var(--lavender); color: var(--deep-plum); line-height: 1.45; }
+.exam-insights .exam-insights-lines { list-style: none; margin: 0; padding: 0; }
+.exam-insights-lines li { border-block-start: 1px solid var(--line); padding: .45rem 0; }
+.exam-insights-lines strong, .exam-insights-lines span { display: block; }
+.exam-insights-lines span, .exam-insights-body .exam-insights-note { color: var(--muted); font-size: .86rem; line-height: 1.4; }
+.exam-insights-body .exam-insights-note { margin: 0; }

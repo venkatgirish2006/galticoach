@@ -58,7 +58,29 @@
     return 'Official answer: option ' + key + '.';
   }
 
-  const helpers = {validPaper, createAttempt, validAttempt, expire, grade, totals, formatTime};
+  function retryItems(ed, responses) {
+    const choices = [1,2,3,4].map(value => ({value:String(value), label:'Option ' + value}));
+    const items = [];
+    ed.mock.answers.forEach((key, index) => {
+      if (key === 'all' || key === 'attempt' || (Array.isArray(key) && new Set(key).size === 4)) return;
+      const status = grade(key, responses[index]).label;
+      if (status !== 'Incorrect' && status !== 'Unanswered') return;
+      const number = index + 1;
+      const label = ['Question ' + number, ed.mock.subjects?.[index]].filter(Boolean).join(' · ');
+      items.push({id:String(number), label, category:status === 'Incorrect' ? 'missed' : 'skipped', kind:'MCQ', choices});
+    });
+    return items;
+  }
+
+  function performanceRows(ed, responses) {
+    const statuses = {Correct:'correct', Incorrect:'missed', Unanswered:'skipped', 'Special-key credit':'credit'};
+    return ed.mock.answers.map((key,index) => {
+      const mark = grade(key,responses[index]);
+      return {group:ed.mock.subjects?.[index] || 'Whole paper', label:'', status:statuses[mark.label], earned:mark.points, max:4};
+    });
+  }
+
+  const helpers = {validPaper, createAttempt, validAttempt, expire, grade, totals, formatTime, retryItems, performanceRows};
   if (typeof module !== 'undefined' && module.exports) module.exports = helpers;
   if (typeof window === 'undefined') return;
   window.GaltiNeetMock = {mount};
@@ -116,7 +138,9 @@
         <div class="neet-filters"><label>Mock paper<select id="neet-mock-edition"></select></label></div>
         <p id="neet-mock-rules" class="neet-note"></p>
         <div class="neet-actions"><button id="neet-mock-start" type="button" class="primary-button">Start timed mock</button>
-          <button id="neet-mock-prepare" type="button" class="text-button">Open the paper before starting</button></div>`;
+          <button id="neet-mock-prepare" type="button" class="text-button">Open the paper before starting</button></div>
+          <div id="neet-mock-notebook"></div>`;
+      window.GaltiNotebook?.mount(by('notebook'), 'NEET');
       const select = by('edition');
       select.replaceChildren(...papers.map(ed => new Option(paperTitle(ed),ed.id)));
       if (!papers.length) {
@@ -254,9 +278,12 @@
       const overall = attempt.finished === deadline(attempt,ed) ? 'Time expired' : 'Mock submitted';
       container.innerHTML = `<h2>Mock results</h2><p id="neet-mock-score" class="neet-score" tabindex="-1"></p>
         <p id="neet-mock-result-meta" class="neet-note"></p><p id="neet-mock-breakdown"></p>
+        <div id="neet-mock-retry" tabindex="-1"></div><div id="neet-mock-review"><div id="neet-mock-insights"></div><div id="neet-mock-notebook"></div>
         ${questionBlock}<div class="neet-feedback"><strong id="neet-mock-grade"></strong><p id="neet-mock-response"></p><p id="neet-mock-key"></p></div>
-        <div class="neet-links" id="neet-mock-sources"></div>${navigation}
-        <button id="neet-mock-another" type="button" class="primary-button">Choose another mock</button>`;
+        <div class="neet-links" id="neet-mock-sources"></div>
+        <button type="button" id="neet-mock-bookmark" class="secondary-button" hidden>Save for revision</button>
+        <span id="neet-mock-bookmark-status" class="neet-note" role="status"></span>${navigation}
+        <button id="neet-mock-another" type="button" class="primary-button">Choose another mock</button></div>`;
       by('score').textContent = marks.score + ' / ' + length*4 + ' marks';
       by('result-meta').textContent = overall + ' · ' + paperTitle(ed) + ' · Time used ' + formatTime(attempt.finished - attempt.started);
       by('breakdown').textContent = marks.correct + ' correct · ' + marks.incorrect + ' incorrect · ' + marks.blank + ' unanswered' +
@@ -275,6 +302,46 @@
       nav(ed,true); stopReader();
       by('another').addEventListener('click',()=>{
         selectedId=ed.id; attempt=null; confirming=false; paletteOpen=false; save(); render(); by('edition')?.focus();
+      });
+      const retry = by('retry'), review = by('review');
+      const attemptId = 'neet/' + ed.id + '/' + attempt.started;
+      if (window.GaltiNotebook) {
+        window.GaltiNotebook.mount(by('notebook'), 'NEET');
+        const link = by('sources').querySelector('a');
+        if ((ed.paperSource || ed.paperPath) && link) {
+          by('bookmark').hidden = false;
+          by('bookmark').addEventListener('click', () => {
+            const status = window.GaltiNotebook.save('NEET', {
+              id:ed.id + '/' + (i + 1), title:'Question ' + (i + 1), source:paperTitle(ed), url:link.href, answer:answerText(key)
+            });
+            const messages = {saved:'Saved to your revision notebook.', exists:'Already in your revision notebook.',
+              memory:'Saved for this tab. Browser storage is unavailable.', invalid:'This paper link could not be saved.'};
+            by('bookmark-status').textContent = messages[status];
+          });
+        }
+      }
+      window.GaltiInsights?.mount(by('insights'), {
+        exam:'NEET', edition:paperTitle(ed), attemptId, completedAt:attempt.finished, rows:performanceRows(ed,attempt.responses)
+      });
+      window.GaltiRetry?.mount(retry, {
+        key:attemptId,
+        items:retryItems(ed, attempt.responses),
+        onStart() { review.hidden = true; },
+        onOpen(item) {
+          const number = Number(item.id), page = ed.mock.pages[number - 1];
+          onQuestion?.({id:ed.id + '/' + number + '/retry', edition:ed, page, number, review:true, showAnswers:true});
+          setReader(ed,page,false);
+        },
+        onRead(item) { setReader(ed, ed.mock.pages[Number(item.id) - 1], true); },
+        check(item, response) {
+          const key = ed.mock.answers[Number(item.id) - 1];
+          return {correct:grade(key, Number(response)).label === 'Correct', feedback:answerText(key)};
+        },
+        onClose() {
+          review.hidden = false;
+          onQuestion?.({id:ed.id + '/' + i + '/review', edition:ed, page:ed.mock.pages[i], number:i + 1, review:true, showAnswers:true});
+          stopReader();
+        }
       });
     }
     function render() {

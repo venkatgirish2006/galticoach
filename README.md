@@ -1,10 +1,10 @@
 # GaltiCoach
 
-Scan one printed school maths or BiPC question, practise algebra with bilingual hints, or write a test from an official previous GATE paper.
+Scan one printed school maths or BiPC question, practise algebra with bilingual hints, or practise with previous GATE and NEET-UG papers.
 
 ## GitHub Pages
 
-The GitHub Actions workflow builds and deploys the site from `main` with Python 3.11 or newer. It serves each official PDF under the repository’s own Pages path. The build verifies the recorded SHA-256 checksum of every paper and key. It can use the `GATE-papers-2021-2026.zip` asset from the `gate-papers-2021-2026` GitHub release or fetch the originals from IIT Madras.
+The GitHub Actions workflow builds and deploys the site from `main` with Python 3.11 or newer. It serves each official GATE PDF under the repository’s own Pages path. The build verifies the recorded SHA-256 checksum of every paper and key. It can use the `GATE-papers-2021-2026.zip` asset from the `gate-papers-2021-2026` GitHub release or fetch the originals from IIT Madras.
 
 ## Run it locally
 
@@ -15,6 +15,14 @@ python3 serve.py --open
 ```
 
 The command opens **http://127.0.0.1:8000** in your browser. The local server supports paper downloads, PDF previews and on-device OCR. It uses curl to request PDFs from the official GATE archive. The bundled OCR and hint models work offline. For offline GATE practice, extract the optional GATE paper library ZIP into the project folder so it contains `papers/2026/CS-1/paper.pdf`. The server uses these files when available. You can also select a single saved paper. Other papers require internet access on first use.
+
+## Practise for NEET-UG
+
+Open **NEET prep**. **Past papers** lists booklets by year, language and code. The PDFs open from their publishers. Some download directly, while others open in a PDF tab where you can use the download button. For those booklets, **Use a saved PDF** opens the file inside GaltiCoach.
+
+**Beginner tests** counts the distinct years in which a topic appears in the curated questions. Expand **Questions by year and booklet** for the exact references. Choose **Original exam questions** to use the original booklet and its final key, or **Guided questions** for short GaltiCoach exercises on the same topic.
+
+**Mock test** uses a complete 180-question booklet, its exam order and the matching final key. The selected mock runs for three hours. The question palette lets you move between questions and return to flagged answers before submitting.
 
 ## Write a GATE test
 

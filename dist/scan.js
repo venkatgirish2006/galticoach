@@ -21,7 +21,7 @@
     i2: 'Use x^2 for powers. Follow the sample wording for integrals and their bounds.'
   };
   const tabStorageKey = 'galticoach.study-tab';
-  const tabs = [byId('scan-tab'), byId('practice-tab'), byId('gate-tab'), byId('past-tab')];
+  const tabs = [byId('scan-tab'), byId('practice-tab'), byId('gate-tab'), byId('past-tab'), byId('neet-tab')];
   let level = 'c9';
   let subject = 'maths';
   let sampleLoaded = false;
@@ -71,13 +71,14 @@
     }
     const practice = tab === tabs[1];
     byId('practice-language').hidden = !practice;
+    const neet = tab.id === 'neet-tab';
     const past = tab === tabs[3];
     const gate = tab === tabs[2] || past;
-    byId('page-title').textContent = past ? 'Past papers' : gate ? 'GATE practice' : 'Study workspace';
-    byId('study-band').textContent = gate ? 'Engineering entrance practice' : 'Class 9 to Inter 2';
-    byId('activity-intro').textContent = past ? 'Find previous GATE papers and answer keys for your chosen subject.' : gate ? 'Practise with actual questions from past GATE papers and check your answers against the official key.' :
+    byId('page-title').textContent = neet ? 'NEET-UG practice' : past ? 'Past papers' : gate ? 'GATE practice' : 'Study workspace';
+    byId('study-band').textContent = neet ? 'Medical entrance practice' : gate ? 'Engineering entrance practice' : 'Class 9 to Inter 2';
+    byId('activity-intro').textContent = neet ? 'Choose a past paper, or practise a topic that appeared in more than one exam year.' : past ? 'Find previous GATE papers and answer keys for your chosen subject.' : gate ? 'Practise with actual questions from past GATE papers and check your answers against the official key.' :
       'Scan a maths or science question from your paper. Explore school topics, Inter BiPC and NEET-style practice.';
-    drawSketch(gate ? 'gate' : practice ? 'maths' : subject);
+    drawSketch(neet ? 'biology' : gate ? 'gate' : practice ? 'maths' : subject);
     if (tab !== tabs[0]) {
       if (stream || byId('take-photo').disabled) scanStatus('');
       stopCamera();
@@ -395,7 +396,7 @@
     const savedTab = sessionStorage.getItem(tabStorageKey);
     initialTab = tabs.find(tab => tab.id === savedTab) || tabs[0];
   } catch { /* The first visit opens the scan workspace. */ }
-  const routes = {'#gate': 'gate-tab', '#gate-beginner': 'gate-tab', '#gate-frequent': 'gate-tab', '#past-papers': 'past-tab', '#scan': 'scan-tab', '#algebra': 'practice-tab'};
+  const routes = {'#neet': 'neet-tab', '#neet-papers': 'neet-tab', '#neet-beginner': 'neet-tab', '#neet-mock': 'neet-tab', '#gate': 'gate-tab', '#gate-beginner': 'gate-tab', '#gate-frequent': 'gate-tab', '#past-papers': 'past-tab', '#scan': 'scan-tab', '#algebra': 'practice-tab'};
   switchTab(byId(routes[location.hash]) || initialTab);
   window.addEventListener('hashchange', () => {
     const destination = byId(routes[location.hash]);

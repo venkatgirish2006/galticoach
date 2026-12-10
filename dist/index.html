@@ -10,6 +10,8 @@
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="archive.css">
   <link rel="stylesheet" href="frequent.css">
+  <link rel="stylesheet" href="neet.css">
+  <link rel="stylesheet" href="neet-mock.css">
   <script defer src="math.js"></script>
   <script defer src="hints.js"></script>
   <script defer src="practice.js"></script>
@@ -28,6 +30,9 @@
   <script defer src="frequent-set.js"></script>
   <script defer src="gate-frequent.js"></script>
   <script defer src="paper-viewer.js"></script>
+  <script defer src="neet-data.js"></script>
+  <script defer src="neet-mock.js"></script>
+  <script defer src="neet.js"></script>
   <script defer src="gate.js"></script>
   <script defer src="gate-archive.js"></script>
 </head>
@@ -118,6 +123,7 @@
       <button id="practice-tab" role="tab" aria-selected="false" aria-controls="practice-panel" tabindex="-1" type="button"><svg class="icon" aria-hidden="true"><use href="#i-edit"/></svg>Practice steps</button>
       <button id="gate-tab" role="tab" aria-selected="false" aria-controls="gate-panel" tabindex="-1" type="button"><svg class="icon" aria-hidden="true"><use href="#i-stack"/></svg>GATE prep</button>
       <button id="past-tab" role="tab" aria-selected="false" aria-controls="past-panel" tabindex="-1" type="button"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>Past papers</button>
+      <button id="neet-tab" role="tab" aria-selected="false" aria-controls="neet-panel" tabindex="-1" type="button"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>NEET prep</button>
     </div>
     <section id="scan-panel" role="tabpanel" aria-labelledby="scan-tab">
       <div class="scan-level">
@@ -284,22 +290,22 @@
           <a id="gate-download-pdf" download>Download PDF</a>
           <a id="gate-open-key" target="_blank" rel="noopener noreferrer">Open answer key</a>
         </div>
-        <div id="gate-pdf" role="region" aria-label="Question paper preview">
+        <div id="gate-pdf" class="exam-paper-viewer" role="region" aria-label="Question paper preview">
           <div id="paper-controls" class="paper-controls" hidden>
             <button type="button" id="paper-prev" aria-label="Previous page">Previous</button>
-            <label class="paper-page-label" for="paper-page">Page <input id="paper-page" type="number" min="1" step="1" inputmode="numeric" value="1"></label>
-            <span id="paper-count"></span>
+            <label class="paper-page-label" for="paper-page">Page <input class="reader-page" id="paper-page" type="number" min="1" step="1" inputmode="numeric" value="1"></label>
+            <span class="reader-count" id="paper-count"></span>
             <button type="button" id="paper-next" aria-label="Next page">Next</button>
             <label class="paper-zoom-label">Zoom <select id="paper-zoom"><option value="1">Fit width</option><option value="1.5">150%</option><option value="2">200%</option></select></label>
           </div>
-          <p id="paper-status" role="status" aria-live="polite">Loading paper…</p>
-          <button id="paper-retry" type="button" class="secondary-button" hidden>Retry preview</button>
-          <details id="paper-text-view" hidden>
+          <p class="reader-status" id="paper-status" role="status" aria-live="polite">Loading paper…</p>
+          <button id="paper-retry" type="button" class="secondary-button reader-retry" hidden>Retry preview</button>
+          <details class="reader-text-view" id="paper-text-view" hidden>
             <summary>Read page as text</summary>
-            <div id="paper-text"></div>
+            <div class="reader-text" id="paper-text"></div>
           </details>
-          <div id="paper-surface" tabindex="0" aria-label="Exam page">
-            <canvas id="paper-canvas" role="img" aria-label="Exam page" hidden></canvas>
+          <div class="reader-surface" id="paper-surface" tabindex="0" aria-label="Exam page">
+            <canvas class="reader-canvas" id="paper-canvas" role="img" aria-label="Exam page" hidden></canvas>
           </div>
         </div>
         <a class="gate-mobile-answer-link" href="#gate-question">Return to answer</a>
@@ -324,6 +330,7 @@
       </aside>
     </section>
     <section id="past-panel" role="tabpanel" aria-labelledby="past-tab" hidden><div id="past-paper-library"></div></section>
+    <section id="neet-panel" role="tabpanel" aria-labelledby="neet-tab" hidden></section>
   </main>
 </body>
 </html>

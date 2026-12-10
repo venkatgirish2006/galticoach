@@ -83,9 +83,10 @@
     const neet = tab.id === 'neet-tab';
     const past = tab === tabs[3];
     const gate = tab === tabs[2] || past;
-    byId('page-title').textContent = neet ? 'NEET-UG practice' : past ? 'Past papers' : gate ? (byId('gate-mock-activity')?.getAttribute('aria-pressed')==='true'?'GATE mock tests':'GATE practice') : 'Study workspace';
+    const inClass = gate && !past && (location.hash === '#gate-2027-class' || byId('gate-class-activity')?.getAttribute('aria-pressed') === 'true');
+    byId('page-title').textContent = inClass ? 'GATE 2027 revision class' : neet ? 'NEET-UG practice' : past ? 'Past papers' : gate ? (byId('gate-mock-activity')?.getAttribute('aria-pressed')==='true'?'GATE mock tests':'GATE practice') : 'Study workspace';
     byId('study-band').textContent = neet ? 'Medical entrance practice' : gate ? 'Engineering entrance practice' : 'Class 9 to Inter 2';
-    byId('activity-intro').textContent = neet ? 'Choose a past paper, or practise a topic that appeared in more than one exam year.' : past ? 'Find previous GATE papers and answer keys for your chosen subject.' : gate ? 'Choose a previous paper for a timed mock or practise individual questions.' :
+    byId('activity-intro').textContent = inClass ? 'Study recurring topics and practise original GATE questions from past papers.' : neet ? 'Choose a past paper, or practise a topic that appeared in more than one exam year.' : past ? 'Find previous GATE papers and answer keys for your chosen subject.' : gate ? 'Choose a previous paper for a timed mock or practise individual questions.' :
       'Scan a maths or science question from your paper. Explore school topics, Inter BiPC and NEET-style practice.';
     drawSketch(neet ? 'biology' : gate ? 'gate' : practice ? 'maths' : subject);
     if (tab !== tabs[0]) {
@@ -94,8 +95,19 @@
     }
   }
 
+  function chooseTab(tab) {
+    const classSelected = byId('gate-class-activity')?.getAttribute('aria-pressed') === 'true';
+    const destinations = {'scan-tab':'#scan','practice-tab':'#algebra','past-tab':'#past-papers','neet-tab':'#neet'};
+    let destination;
+    if (tab.id === 'gate-tab' && classSelected) destination = '#gate-2027-class';
+    else if (location.hash === '#gate-2027-class') destination = destinations[tab.id];
+    if (destination) {
+      try { history.replaceState(null,'',destination); } catch { /* Tab controls remain available in local previews. */ }
+    }
+    switchTab(tab);
+  }
   tabs.forEach((tab, index) => {
-    tab.addEventListener('click', () => switchTab(tab));
+    tab.addEventListener('click', () => chooseTab(tab));
     tab.addEventListener('keydown', event => {
       let target;
       switch (event.key) {
@@ -106,7 +118,7 @@
         default: return;
       }
       event.preventDefault();
-      switchTab(target);
+      chooseTab(target);
       target.focus();
     });
   });
@@ -519,7 +531,7 @@
     const savedTab = sessionStorage.getItem(tabStorageKey);
     initialTab = tabs.find(tab => tab.id === savedTab) || tabs[0];
   } catch { /* The first visit opens the scan workspace. */ }
-  const routes = {'#neet': 'neet-tab', '#neet-papers': 'neet-tab', '#neet-beginner': 'neet-tab', '#neet-mock': 'neet-tab', '#gate': 'gate-tab', '#gate-mock': 'gate-tab', '#gate-beginner': 'gate-tab', '#gate-frequent': 'gate-tab', '#past-papers': 'past-tab', '#scan': 'scan-tab', '#algebra': 'practice-tab'};
+  const routes = {'#neet': 'neet-tab', '#neet-papers': 'neet-tab', '#neet-beginner': 'neet-tab', '#neet-mock': 'neet-tab', '#gate': 'gate-tab', '#gate-2027-class': 'gate-tab', '#gate-mock': 'gate-tab', '#gate-beginner': 'gate-tab', '#gate-frequent': 'gate-tab', '#past-papers': 'past-tab', '#scan': 'scan-tab', '#algebra': 'practice-tab'};
   switchTab(byId(routes[location.hash]) || initialTab);
   window.addEventListener('hashchange', () => {
     const destination = byId(routes[location.hash]);

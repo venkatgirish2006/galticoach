@@ -8,7 +8,11 @@ Each exercise points to a published year, edition, section and question number. 
 
 The recurrence index compares named concepts in identifiable question stems across distinct exam years of the same paper family. The evidence links allow a student to inspect the original numbered questions. A concept can recur across questions with different values, diagrams and answers. The coverage depends on extractable text, selected concept patterns and available answer keys. Unmatched questions stay available through custom and full practice. This index is retrospective and does not predict which topics will appear in a future exam.
 
-The 2022–2026 analysis screened 9,577 readable subject-question stems and identified 159 recurring concepts in 29 current paper families with historical exams. The index provides 772 topic and question references. A second PDF reader independently confirmed a pair of references from different years for each family. In a separate exact-text comparison of 2,065 complete, substantial four-option questions, no identical question was found across years. Diagram-based questions, unreadable scans and complex mathematical layouts can fall outside that comparison.
+The 2022–2026 analysis screened 9,577 readable subject-question stems and identified 159 recurring concepts in 29 current paper families with historical exams. The index provides 771 topic and question references. A second PDF reader independently confirmed a pair of references from different years for each family. In a separate exact-text comparison of 2,065 complete, substantial four-option questions, no identical question was found across years. Diagram-based questions, unreadable scans and complex mathematical layouts can fall outside that comparison.
+
+## GATE 2027 revision class
+
+The class uses the concept index and the final keys to create short practice sets across years. A lesson shows source references by edition, printed question number and page. Original GaltiCoach warm-ups are separate from the official-paper questions. Five lessons also describe how two original questions tested the same concept differently. For Civil Engineering, the effective-stress lesson requires a soil or pore-pressure context so that the stress in a prestressed-concrete tendon does not count as a soil question. Verify the scope of a topic against the [official 2027 syllabus](https://gate2027.iitm.ac.in/exam_papers_and_syllabus).
 
 ## Scoring
 
@@ -25,3 +29,15 @@ The timed runner builds each exam from compulsory questions and the selected ses
 The 2021 mock keys include 2,445 positions across 27 archived paper codes. The scanned keys were transcribed and checked against the original tables, including 25 entries with alternative answers and 12 entries awarding marks to all. The edition digests, section totals and exception references are in the [2021 key audit](gate-mock-2021-audit.json). For 2022–2026 the mocks combine the existing keys with 143 recovered scoring entries. Wrong MCQs lose one third of their marks, wrong MSQs and NATs earn zero, and marks-to-all follow the published key. [Official paper and key downloads](https://gate2027.iitm.ac.in/download)
 
 Two discrepancies affect score interpretation in 2026. For Engineering Sciences XE-H Q162, the booklet assigns one mark and the key lists two. The mock follows the booklet, preserving the 35-mark elective and 100-mark exam total. For Humanities and Social Sciences English Q39, the published MSQ answer has an ambiguous delimiter. A submitted response to that item is shown with a possible score range and the official key for review.
+
+## Exact-question checks for the GATE 2027 class
+
+The class audit inspected all 201 local official paper editions from 2021–2026. Its comparison included 2,793 qualifying four-option question occurrences from 169 editions in 2022–2026. It compared complete extracted wording and ordered options across every paper family, including General Aptitude. It collapsed whitespace and preserved case, punctuation and numerical values. It found zero cross-year exact-text candidates within this set.
+
+The comparison needs substantial, machine-readable ASCII text, all four option markers and a verifiable question boundary. Scans, many diagram or formula questions, numeric-answer questions and questions spanning pages fall outside its coverage. Some papers also restart numbering within the same file. The 2021 scanned papers supplied no qualifying items. This is a bounded check of past editions and does not estimate what will appear in 2027.
+
+Six reviewed General Aptitude examples match within a single year across 19 paper references. Their original PDF pages were visually compared for wording, options, figures and numbers, and their final keys agree. The published examples contain page and question references. Running the command below from the repository checks the official file digests and the printed key for every example, then reports coverage and any cross-year candidates for source review. It requires Python 3.11 or later, PyMuPDF, and the extracted paper library.
+
+```sh
+python3 scripts/audit-gate-exact.py --papers /path/to/papers
+```

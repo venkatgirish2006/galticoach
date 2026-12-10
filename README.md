@@ -38,6 +38,12 @@ Open **GATE prep → Timed mock**, then choose your branch, year and edition. Fo
 
 On a phone, **Question paper** opens the original PDF at the numbered question. **Answer sheet** returns to the choices or numerical entry. The clock stays visible in either view. Responses and review flags are saved in the browser. Submit early or let the timer expire to see raw marks and check the final key.
 
+## Study recurring questions for GATE 2027
+
+Open **GATE → 2027 revision class**, select a paper and choose a lesson. The year labels count distinct exam years in the indexed references. Open a reference to inspect the original page, or try a short set with the official keys. Completed sets save your progress on this device. The class includes 48 original quick-recall exercises across the 29 paper families with historical material. Robotics and Automation students can start with General Aptitude questions from other papers.
+
+**Identical questions across papers** shows a separate word-for-word comparison. Of 2,793 eligible four-option questions checked in the 2022–2026 editions, none matched across different years. Six reviewed General Aptitude questions matched in multiple papers within the same year. Scans, diagrams and incomplete text can fall outside the comparison. Use the class to practise recurring skills and check each topic against the [official 2027 syllabus](https://gate2027.iitm.ac.in/exam_papers_and_syllabus). [Audit method and coverage](data/GATE.md)
+
 ## Write a GATE test
 
 Open **GATE prep** and choose a paper code, exam year, edition and section. The 2027 catalogue has 30 papers. Robotics and Automation is new in 2027, so its entry links to IIT Madras’s sample. Earlier Textile Engineering papers remain accessible under TF.

@@ -58,7 +58,12 @@
       const old = current;
       current = null;
       old?.painting?.cancel();
-      if (old?.loading) old.loading.destroy().catch(() => {});
+      if (old?.loading) {
+        // PDF.js can finish its worker handshake after a rapid paper change.
+        // Release a starting document once that handshake settles.
+        const dispose = () => old.loading.destroy();
+        (old.pdf ? dispose() : old.loading.promise.then(dispose,dispose)).catch(() => {});
+      }
       clearCanvas();
       status.textContent = message;
       retry.hidden = true;

@@ -1,0 +1,22 @@
+.gate-class { min-width: 0; max-width: 60rem; margin-inline: auto; overflow-wrap: anywhere; }
+.gate-class h2, .gate-class h3, .gate-class h4 { color: var(--ink); line-height: 1.25; }
+.gate-class h2 { margin: 0; font-size: clamp(1.4rem,4vw,2rem); }
+.gate-class h3 { margin: 0 0 .4rem; font-size: 1.2rem; }
+.gate-class h4 { margin: .95rem 0 .2rem; font-size: .96rem; }
+.gate-class p { margin: .4rem 0; }
+.gate-class a { color: var(--plum); text-underline-offset: .14em; }
+.gate-class-intro { margin-block-end: 1rem; }
+.gate-class .gate-class-syllabus, .gate-class-progress { color: var(--muted); font-size: .88rem; }
+.gate-class-selects, .gate-class-actions { display: flex; align-items: end; flex-wrap: wrap; gap: .6rem 1rem; }
+.gate-class-selects { margin-block: 1rem; }
+.gate-class-selects label { min-width: 0; flex: 1 1 15rem; }
+.gate-class label { display: grid; gap: .25rem; color: var(--muted); font-size: .88rem; font-weight: 600; }
+.gate-class select { min-width: 0; max-width: 100%; min-height: 44px; font: inherit; font-size: 1rem; padding: .45rem .6rem; background: white; color: var(--ink); border: 1px solid var(--line); border-radius: .45rem; }
+.gate-class-lesson { padding: clamp(.75rem,2vw,1.1rem); background: white; border: 1px solid var(--line); border-radius: .65rem; }
+.gate-class details { margin-block: .5rem; }
+.gate-class summary { min-height: 44px; padding: .6rem 0; cursor: pointer; font-weight: 600; color: var(--deep-plum); line-height: 1.4; }
+.gate-class li { margin-block: .3rem; }
+.gate-class ul { margin: .15rem 0 .5rem; padding-left: 1.2rem; }
+.gate-class-actions { margin-top: .75rem; }
+.gate-class-actions button { min-height: 44px; }
+.gate-class .gate-class-progress { margin-top: .65rem; }

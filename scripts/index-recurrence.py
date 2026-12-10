@@ -255,6 +255,16 @@ def patterns():
     return result
 
 
+def topic_match(label, pattern, text):
+    # Prestressed concrete tendons also have an "effective stress". The soil
+    # lesson needs geotechnical context, or a direct reference to pore water.
+    if label == 'Effective stress in soil' and not re.search(
+        r'\b(?:soil|clay|sand|pore|phreatic|consolidation|triaxial|seepage|water table)\b', text
+    ):
+        return None
+    return pattern.search(text)
+
+
 def normal(s):
     s = unicodedata.normalize('NFKC',s)
     s = re.sub(r'[‐‑‒–—−]', '-', s)
@@ -379,7 +389,7 @@ def independently_verify(topics, cache):
                         else:
                             stems[current].append(line)
                 text = normal(' '.join(stems.get(ref['n'], []))).split('?')[0]
-                matched = rules['TF' if ref['code'] == 'TF' else paper][label].search(text)
+                matched = topic_match(label, rules['TF' if ref['code'] == 'TF' else paper][label], text)
                 if matched:
                     found[ref['year']] = dict(ref, paper=paper, topic=group['topic'], matched=matched[0])
                 if len(found) == 2: break
@@ -441,7 +451,7 @@ def main():
                 exact_groups[(family,hashlib.sha256(exact.encode()).hexdigest())].append(ref)
             stats['eligibleStems']+=1
             for label,regex in compiled.get(source_group,[]):
-                match=regex.search(stem)
+                match=topic_match(label, regex, stem)
                 if not match:continue
                 # Eliminate duplicated source text within an exam year, across sessions.
                 sig=(family,year,label,stem)

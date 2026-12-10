@@ -80,7 +80,11 @@
   const trends=window.GaltiGateRecurrence || {};
   const paper=get('gate-paper'), year=get('gate-year'), edition=get('gate-edition'), section=get('gate-section'), mode=get('gate-mode');
   const keyStore='galticoach.past-test.2027.v2';
+  const classStore='galticoach.revision-class.2027.v1';
+  const classBranchStore='galticoach.revision-class.2027.paper';
+  const classRoute='#gate-2027-class';
   let session=null, localURL='', localEdition='', paperService='', checkingService=true, selectedTopic='';
+  let classMode=false, classAttempt=null, regularAttempt=null, classroom=null, classRequest=0, classBranch='', switchingActivity=false;
   const mockModel = window.GaltiGateMockModel;
   const gatePanel = get('gate-panel');
   if (window.GaltiNotebook) {
@@ -92,6 +96,10 @@
   const smallScreen=window.matchMedia('(max-width:800px)');
   let mockMode = false, mockQuestion = null, mockRunner, choiceEdition = null, practiceSelection = null;
   const subjectNames={...papers,TF:'Textile Engineering and Fibre Science (historic paper)'};
+  try {
+    const remembered=sessionStorage.getItem(classBranchStore);
+    if (Object.hasOwn(subjectNames,remembered)) classBranch=remembered;
+  } catch { /* Keep the current branch in memory when browser storage is unavailable. */ }
   for(const code of Object.keys(subjectNames).sort()) paper.add(option(code+' · '+subjectNames[code],code));
   paper.value='CS';
   const sourceRow=()=>papersData.find(p=>editionId(p)===edition.value);
@@ -122,12 +130,24 @@
   function pageOf(q,row=sourceRow()) {
     const map=row && pages[editionId(row)] || {};
     if (!q) return null;
+    if (classMode && row && session?.classInfo?.pages) {
+      const index = session.ids.findIndex((id,i)=>id===idOf(q) && sessionEdition(session,i)===editionId(row));
+      const page = session.classInfo.pages[index];
+      if (Number.isInteger(page) && page>0) return page;
+    }
     const exact = window.GaltiGateMockPages?.[editionId(row)]?.[idOf(q)];
     return q.page || exact || map[idOf(q)] || map[q.n] || null;
   }
   function setDocument(q, chosenRow) {
+    if (switchingActivity) return;
+    if (classMode && !q) {
+      get('gate-document').hidden=true;
+      window.GaltiPaperViewer.clear();
+      return;
+    }
     const row=chosenRow || (q && session && !mockMode ? rowAt(session.position) : sourceRow());
-    get('gate-open-key').hidden = mockMode && !get('gate-mock-session').hidden && !mockRunner?.isFinished();
+    get('gate-open-key').hidden = (mockMode && !get('gate-mock-session').hidden && !mockRunner?.isFinished()) ||
+      (classMode && session?.responses.length === session?.position);
     const pg=pageOf(q,row);
     get('gate-document').hidden=!row;
     if (!mockMode && !q && mode.value==='frequent' && !session) {
@@ -188,17 +208,26 @@
     setDocument(null);
   }
   function setView(view) {
-    gatePanel.classList.toggle('browsing-topics',!mockMode && view==='setup' && mode.value==='frequent');
-    if(!gatePanel.hidden)get('page-title').textContent=mockMode?'GATE mock tests':'GATE practice';
+    gatePanel.classList.toggle('browsing-topics',(classMode && view!=='session') || (!mockMode && view==='setup' && mode.value==='frequent'));
+    if(!gatePanel.hidden) {
+      get('page-title').textContent=classMode?'GATE 2027 revision class':mockMode?'GATE mock tests':'GATE practice';
+      get('activity-intro').textContent=classMode?'Study recurring topics and practise original GATE questions from past papers.':
+        'Choose a previous paper for a timed mock or practise individual questions.';
+    }
     if(view!=='mock-session')get('gate-document-title').textContent='Official question paper';
     gatePanel.classList.toggle('mock-running',view==='mock-session');
     gatePanel.classList.toggle('mock-setup',mockMode && view==='setup');
     get('gate-mock-activity').setAttribute('aria-pressed',String(mockMode));
-    get('gate-practice-activity').setAttribute('aria-pressed',String(!mockMode));
-    for(const item of ['setup','session','results','mock-session']) get('gate-'+item).hidden=item!==view;
+    get('gate-practice-activity').setAttribute('aria-pressed',String(!mockMode && !classMode));
+    get('gate-class-activity').setAttribute('aria-pressed',String(classMode));
+    get('gate-restart').textContent=classMode?'Back to revision class':'Choose another paper';
+    const leaveSet = get('gate-leave-set');
+    if (leaveSet) leaveSet.textContent=classMode?'Leave set and return to class':'Choose another test';
+    for(const item of ['setup','session','results','mock-session','class']) get('gate-'+item).hidden=item!==view;
   }
   function save() {
-    try { if(session) sessionStorage.setItem(keyStore,JSON.stringify(session));else sessionStorage.removeItem(keyStore); } catch {}
+    const store = classMode ? classStore : keyStore;
+    try { if(session) sessionStorage.setItem(store,JSON.stringify(session));else sessionStorage.removeItem(store); } catch {}
   }
   function makeLink(text,href) {
     const a=document.createElement('a');a.textContent=text;a.href=href;a.target='_blank';a.rel='noopener noreferrer';return a;
@@ -255,6 +284,7 @@
     return qs;
   }
   function updateSetup() {
+    if (classMode) return;
     const row=sourceRow(), qs=filteredQs(), info=get('gate-focus-info');
     info.replaceChildren();
     if (mockMode) { updateMockSetup(row); return; }
@@ -342,16 +372,28 @@
 
   function finish(){
     setView('results');const list=get('gate-review');list.replaceChildren();
-    let earned=0, possible=0;
+    let earned=0, possible=0, correct=0;
     for(const i of session.ids.keys()){
       const row=rowAt(i), q=questionAt(session,i), v=grade(q,session.responses[i]);
       earned+=v.thirds;possible+=q.marks;
+      if(v.status==='Correct')correct++;
       const li=document.createElement('li');const details=document.createElement('details'), summary=document.createElement('summary');
       summary.textContent=(session.editions?row.year+' '+row.code+' · ':'')+q.section+' Q'+q.n+' · '+v.status+' ('+displayMarks(v.thirds)+')';
       const p=document.createElement('p');p.textContent='Your answer: '+(session.responses[i]??'Skipped')+'. Official key: '+correctKey(q)+'.';
       details.append(summary,p,makeLink('Read the original question',sameFile(pageOf(q,row),'paper',false,row)));li.append(details);list.append(li);
     }
     get('gate-score').textContent=displayMarks(earned)+' / '+possible+' marks';
+    if (classMode && classroom && session.classInfo && session.classInfo.recordProgress!==false && !session.classInfo.completed &&
+        session.position === session.ids.length && session.responses.length === session.ids.length) {
+      const refs = session.ids.map((_,index) => {
+        const question = questionAt(session,index), row = rowAt(index);
+        return {year:row.year,code:row.code,n:question.n,section:question.section,page:pageOf(question,row)};
+      });
+      classroom.completed({paperCode:session.classInfo.paperCode,topic:session.topic,refs,
+        sessionId:session.classInfo.id,correct,total:session.ids.length});
+      session.classInfo.completed=true;
+      save();
+    }
   }
   function record(response){
     if(!session||session.responses.length!==session.position)return;
@@ -473,6 +515,7 @@
     paper.value=row.code.slice(0,2);changePaper(String(row.year),editionId(row));
   }
   function enterMock(row=null) {
+    if (classMode) leaveClass(false);
     if(!mockMode) practiceSelection={paper:paper.value,year:year.value,edition:edition.value,section:section.value};
     mockMode=true;
     const config=mockRunner.getConfig(), saved=config && papersData.find(r=>editionId(r)===config.edition);
@@ -482,15 +525,70 @@
     if(resume){mockRunner.activate();}
     else {mockRunner.deactivate();mockQuestion=null;updateSetup();setDocument(null);}
   }
-  function leaveMock() {
+  function leaveMock(restoreView=true) {
     mockRunner.deactivate();mockMode=false;mockQuestion=null;
     if(practiceSelection) {
       paper.value=practiceSelection.paper;changePaper(practiceSelection.year,practiceSelection.edition);
       section.value=practiceSelection.section;
     }
+    if (!restoreView) return;
     if(session && session.position<session.ids.length) renderQuestion();
     else if(session) finish();
     else {setView('setup');updateSetup();setDocument(null);}
+  }
+  function classSet({paperCode,topic,refs,recordProgress=true}) {
+    if (!classMode || !Object.hasOwn(subjectNames,paperCode) || !Array.isArray(refs) || !refs.length || refs.length>5) return;
+    if (!refs.every(ref => Number.isInteger(ref.page) && ref.page>0 && (keys[editionId(ref)] || []).some(question=>idOf(question)===idOf(ref)))) return;
+    if (new Set(refs.map(ref=>editionId(ref)+'|'+idOf(ref))).size !== refs.length) return;
+    classBranch=paperCode;
+    session={edition:editionId(refs[0]),section:'*',mode:'frequent',topic,
+      ids:refs.map(idOf),editions:refs.map(editionId),position:0,responses:[],
+      classInfo:{paperCode,pages:refs.map(ref=>ref.page),id:Date.now().toString(36)+'-'+Math.random().toString(36).slice(2),recordProgress,completed:false}};
+    save();
+    renderQuestion();
+    (smallScreen.matches ? get('gate-document') : get('gate-question')).focus();
+  }
+  async function enterClass() {
+    if (mockMode) {
+      switchingActivity=true;
+      try { leaveMock(false); } finally { switchingActivity=false; }
+    }
+    if (!classMode) {
+      regularAttempt=session; session=classAttempt; classMode=true;
+    }
+    const request=++classRequest;
+    setView('class');
+    setDocument(null);
+    const host=get('gate-class');
+    if (!classroom) {
+      host.textContent='Loading the 2027 revision class…';
+      try {
+        const module=await window.GaltiLoadGateClass();
+        if (!classMode || request!==classRequest) return;
+        host.replaceChildren();
+        classroom=module.mount({container:host,paperNames:subjectNames,onPractice:classSet,
+          onPaperChange(code) {
+            classBranch=code;
+            try {sessionStorage.setItem(classBranchStore,code);} catch { /* The current visit still keeps the selection. */ }
+          }});
+      } catch {
+        if (!classMode || request!==classRequest) return;
+        host.replaceChildren(document.createTextNode('The revision class could not load. '));
+        const retry=document.createElement('button'); retry.type='button'; retry.className='text-button'; retry.textContent='Try again';
+        retry.addEventListener('click',enterClass); host.append(retry); return;
+      }
+    }
+    if (session) {
+      classBranch=session.classInfo.paperCode;
+      if (session.position===session.ids.length) finish(); else renderQuestion();
+    } else classroom.show(classBranch || paper.value);
+  }
+  function leaveClass(restoreView=true) {
+    classRequest++; classAttempt=session; session=regularAttempt; classMode=false;
+    if (!restoreView) return;
+    if (session) {
+      if (session.position===session.ids.length) finish(); else renderQuestion();
+    } else {setView('setup');updateSetup();setDocument(null);}
   }
   mockRunner=window.GaltiGateMock.mount({
     container:get('gate-mock-session'),resolveAttempt:resolveMock,showQuestion:showMockQuestion,
@@ -508,7 +606,8 @@
   get('gate-show-paper').addEventListener('click',()=>showMockPane('paper',true));
   get('gate-show-answers').addEventListener('click',()=>showMockPane('answers',true));
   get('gate-mock-activity').addEventListener('click',()=>{if(!mockMode)enterMock();rememberGateRoute('#gate-mock');});
-  get('gate-practice-activity').addEventListener('click',()=>{if(mockMode)leaveMock();rememberGateRoute('#gate');});
+  get('gate-class-activity').addEventListener('click',()=>{rememberGateRoute(classRoute);if(!classMode)void enterClass();});
+  get('gate-practice-activity').addEventListener('click',()=>{if(classMode)leaveClass();if(mockMode)leaveMock();rememberGateRoute('#gate');});
 
   get('gate-start').addEventListener('click',()=>{
     if(mockMode){ startMock(); return; }
@@ -533,10 +632,13 @@
     session.position++;save();if(session.position===session.ids.length){finish();get('gate-score').focus();}else{renderQuestion();get('gate-question').focus();}
   });
   function reset(){
+    if (classMode) {
+      session=null;classAttempt=null;save();void enterClass();get('gate-class-activity').focus();return;
+    }
     session=null;save();setView('setup');updateSetup();setDocument(null);
   }
-  get('gate-restart').addEventListener('click',()=>{reset();paper.focus();});
-  const leave=document.createElement('button');leave.type='button';leave.className='text-button';leave.textContent='Choose another test';
+  get('gate-restart').addEventListener('click',()=>{reset();if(!classMode)paper.focus();});
+  const leave=document.createElement('button');leave.id='gate-leave-set';leave.type='button';leave.className='text-button';leave.textContent='Choose another test';
   leave.addEventListener('click',reset);get('gate-session').append(leave);
   paper.addEventListener('change',()=>changePaper());
   year.addEventListener('change',()=>changeYear());
@@ -580,6 +682,7 @@
     if(get('gate-mock-session').hidden)paper.focus();
   };
   api.openEdition=(y,code)=>{
+    if(classMode)leaveClass();
     if(mockMode)leaveMock();
     rememberGateRoute('#gate');
     const row=papersData.find(r=>r.year===y&&r.code===code);if(!row)return;
@@ -591,15 +694,25 @@
   api.openPaperURL=openPaperURL;
   api.hasPaperService=()=>Boolean(paperService);
   changePaper('2026','2026|CS-1');
+  function readAttempt(store) {
+    try {
+      const prev=JSON.parse(sessionStorage.getItem(store));
+      const rows=prev && keys[prev.edition];
+      if (!rows || !Array.isArray(prev.ids) || !prev.ids.length) return null;
+      if (prev.editions ? (prev.mode!=='frequent' || !Array.isArray(prev.editions) || prev.editions.length!==prev.ids.length || prev.ids.length>5)
+                        : prev.ids.length>rows.length) return null;
+      if (store===classStore && (!prev.classInfo || !Object.hasOwn(subjectNames,prev.classInfo.paperCode) ||
+          typeof prev.classInfo.id!=='string' || typeof prev.topic!=='string' || !prev.editions)) return null;
+      if (!prev.ids.every((id,i)=>questionAt(prev,i)) || new Set(prev.ids.map((id,i)=>sessionEdition(prev,i)+'|'+id)).size!==prev.ids.length) return null;
+      if (!Number.isInteger(prev.position) || prev.position<0 || prev.position>prev.ids.length || !Array.isArray(prev.responses) ||
+          prev.responses.length<prev.position || prev.responses.length>Math.min(prev.ids.length,prev.position+1)) return null;
+      return prev;
+    } catch {return null;}
+  }
+  classAttempt=readAttempt(classStore);
   try{
-    const prev=JSON.parse(sessionStorage.getItem(keyStore));
-    const rows=prev&&keys[prev.edition];
-    if(rows && Array.isArray(prev.ids) && prev.ids.length>0 &&
-      (prev.editions ? prev.mode==='frequent' && Array.isArray(prev.editions) && prev.editions.length===prev.ids.length && prev.ids.length<=5 : prev.ids.length<=rows.length) &&
-      prev.ids.every((id,i)=>questionAt(prev,i)) &&
-      new Set(prev.ids.map((id,i)=>sessionEdition(prev,i)+'|'+id)).size===prev.ids.length &&
-      Number.isInteger(prev.position) && prev.position>=0 && prev.position<=prev.ids.length && Array.isArray(prev.responses) &&
-      prev.responses.length>=prev.position && prev.responses.length<=Math.min(prev.ids.length,prev.position+1)){
+    const prev=readAttempt(keyStore);
+    if(prev){
       const row=papersData.find(r=>editionId(r)===prev.edition);
       paper.value=row.code.slice(0,2);changePaper(String(row.year),prev.edition);
       mode.value=prev.mode;section.value=prev.section;session=prev;
@@ -607,7 +720,9 @@
     }
   }catch{session=null;setView('setup');}
   function openPracticeLink() {
+    if(location.hash===classRoute) {if(!classMode)void enterClass();return;}
     if(location.hash==='#gate-mock') {enterMock();return;}
+    if(classMode && ['#gate','#gate-beginner','#gate-frequent'].includes(location.hash)) leaveClass();
     if(mockMode && ['#gate','#gate-beginner','#gate-frequent'].includes(location.hash)) leaveMock();
     const target={'#gate-beginner':'beginner','#gate-frequent':'frequent'}[location.hash];
     if(target && !session) {
@@ -637,8 +752,8 @@
     checkingService=false;
     if (mockMode) {
       if (get('gate-mock-session').hidden) updateSetup();
-    } else if (!session) updateSetup();
-    else if (session.position===session.ids.length) finish();
+    } else if (!classMode && !session) updateSetup();
+    else if (!classMode && session && session.position===session.ids.length) finish();
     refreshDocument();
     window.dispatchEvent(new Event('gate-paper-service-ready'));
   }

@@ -19,6 +19,12 @@
     document.head.append(item);
     return result;
   }
+  window.GaltiLoadGateClass = async function () {
+    // The class can still offer verified practice if a supplemental resource is unavailable.
+    await Promise.allSettled(['gate-class-notes', 'gate-repeat-evidence'].map(script));
+    await script('gate-class');
+    return window.GaltiGateClass;
+  };
   async function load() {
     if (ready || pending || panels.every(panel => panel.hidden)) return;
     pending = true;

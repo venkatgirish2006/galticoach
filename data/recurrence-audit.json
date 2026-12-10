@@ -216,7 +216,7 @@
       "mappedScorable": 65,
       "eligibleStems": 55,
       "exactScreenable": 8,
-      "conceptMatches": 3
+      "conceptMatches": 2
     },
     "2026|CE-1": {
       "scorable": 64,
@@ -1171,6 +1171,12 @@
       "exactScreenable": 5,
       "conceptMatches": 1
     },
+    "2021|XL": {
+      "scorable": 5
+    },
+    "2021|XH": {
+      "scorable": 5
+    },
     "2021|XE": {
       "scorable": 5
     },
@@ -1189,7 +1195,13 @@
     "2021|PE": {
       "scorable": 4
     },
+    "2021|MT": {
+      "scorable": 5
+    },
     "2021|MN": {
+      "scorable": 5
+    },
+    "2021|ME": {
       "scorable": 5
     },
     "2021|MA": {
@@ -1204,6 +1216,9 @@
     "2021|EY": {
       "scorable": 5
     },
+    "2021|ES": {
+      "scorable": 5
+    },
     "2021|EE": {
       "scorable": 5
     },
@@ -1216,7 +1231,13 @@
     "2021|CS": {
       "scorable": 5
     },
+    "2021|CH": {
+      "scorable": 5
+    },
     "2021|CE": {
+      "scorable": 5
+    },
+    "2021|BT": {
       "scorable": 5
     },
     "2021|BM": {
@@ -1233,21 +1254,13 @@
     }
   },
   "scope": "Officially scored non-GA question stems on their first physical PDF page. Historically separate TF is grouped under XE for 2027. Shared XH reasoning and GG common sections are excluded.",
-  "withheld": [
-    "2021|XL",
-    "2021|XH",
-    "2021|MT",
-    "2021|ME",
-    "2021|ES",
-    "2021|CH",
-    "2021|BT"
-  ],
+  "withheld": [],
   "totals": {
-    "scorable": 13142,
+    "scorable": 13177,
     "mappedScorable": 11815,
     "eligibleStems": 9577,
     "exactScreenable": 2065,
-    "conceptMatches": 850
+    "conceptMatches": 849
   },
   "topics": 159,
   "paperCodes": [
@@ -1281,7 +1294,7 @@
     "XH",
     "XL"
   ],
-  "refs": 772,
+  "refs": 771,
   "exactCandidates": [],
   "exactMethod": "Whitespace-only full-text match within a paper across years. Substantial complete ASCII MCQ/MSQ text with four options and a next-question boundary on the same page or an unambiguous consecutive question at the top of the next page. Figure cues excluded. Candidates require source review.",
   "independentSample": [
@@ -1387,23 +1400,23 @@
     },
     {
       "year": 2026,
-      "code": "CE-2",
-      "n": "48",
-      "section": "CE-2",
-      "page": 36,
-      "paper": "CE",
-      "topic": "Effective stress in soil",
-      "matched": "effective stress"
-    },
-    {
-      "year": 2025,
       "code": "CE-1",
-      "n": "38",
+      "n": "40",
       "section": "CE-1",
       "page": 27,
       "paper": "CE",
-      "topic": "Effective stress in soil",
-      "matched": "effective stress"
+      "topic": "Open-channel critical flow",
+      "matched": "froude number"
+    },
+    {
+      "year": 2025,
+      "code": "CE-2",
+      "n": "42",
+      "section": "CE-2",
+      "page": 26,
+      "paper": "CE",
+      "topic": "Open-channel critical flow",
+      "matched": "critical depth"
     },
     {
       "year": 2026,

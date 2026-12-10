@@ -38,7 +38,7 @@
   #gate-panel.mock-running[data-mock-pane="answers"] .gate-document,
   #gate-panel.mock-running .gate-guide,
   #gate-panel.mock-setup:not(.preview-open) .gate-document { display: none; }
-  .mock-running .gate-activities, .mock-running #gate-mock-read, .mock-running .gate-mock-clock { display: none; }
+  .mock-running #gate-mock-read, .mock-running .gate-mock-clock { display: none; }
   .mock-running .gate-mock-head { position: static; padding-top: 0; }
   .mock-running #gate-document, .mock-running #gate-mock-question { scroll-margin-top: 64px; }
   .mock-running .reader-surface { max-height: min(73svh,780px); overscroll-behavior: contain; }

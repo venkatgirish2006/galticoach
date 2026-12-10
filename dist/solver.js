@@ -343,6 +343,14 @@
   function solve(input,level){
     try {
       if(!Object.hasOwn(samples,level)) reject('Choose Class 9, Class 10, Inter 1 or Inter 2.');
+      const expansion = typeof window !== 'undefined' ? window.GaltiExpansion : require('./expansion.js');
+      const expanded = expansion?.solve(input);
+      if (expanded) return expanded;
+      const english=typeof window!=='undefined' ? window.GaltiWordMaths : require('./word-maths.js');
+      if (typeof input==='string' && input.length<=1200 && /[a-z]{2}/i.test(input)) {
+        const result=english?.solve(input,eq=>solveEquation(normalise(eq),'c10'));
+        if(result)return result.ok ? result : {...result,wordProblem:true};
+      }
       const s=normalise(input);
       if (/(?:^|[^a-z])x\s*\d/.test(s) || /x\s*\*\s*(?:$|[+=)\-])/.test(s) || /[*/^]\s*(?:$|=|\))/.test(s)) {
         reject('Review the typed or scanned exponent and multiplication signs. Enter x² as x^2, x³ as x^3, and multiplication as x*(...).');

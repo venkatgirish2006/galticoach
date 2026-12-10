@@ -1,0 +1,19 @@
+{
+  "source": "https://github.com/arkilpatel/SVAMP/blob/78e727689e1c1bebfc4be39c446898e8e10b0518/SVAMP.json",
+  "sha256": "5be77703a6d891ae476d7c082787ad361392aa02453b132516cdd5f4e7934e3e",
+  "task": "Suggest the ordered operation for an eligible two-quantity, one-step story. Student confirmation required.",
+  "split": "Partitioned by hashed opening sentence with numbers masked; other parts of story families may overlap.",
+  "training": 195,
+  "features": 2554,
+  "threshold": 0.96,
+  "validation": {
+    "total": 66,
+    "accepted": 21,
+    "correct": 19
+  },
+  "heldOut": {
+    "total": 53,
+    "accepted": 15,
+    "correct": 12
+  }
+}

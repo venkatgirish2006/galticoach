@@ -44,7 +44,11 @@ Use **Past papers** to filter 201 original editions from 2021–2026. The built-
 
 ## Scan and solve
 
-Use a clear, close-up photo of one printed English maths question. Choose a level, take a photo or select an image, and review the recognized text alongside the image before solving. Check powers, signs, fractions and bounds carefully. Use `x^2` for x squared and parentheses for fractions such as `(x+1)/3`. You can also type a question directly. The examples in each level demonstrate the supported question formats.
+Open **Scan & solve → Maths**. Upload or photograph your worksheet. Use **Rotate 90°** to turn it upright and **Crop question** to select one question, including the sentence that asks what to find. Choose **Read & solve**. The printed reader adjusts for tilt, shadows and dark backgrounds. It checks raised characters separately to recover exponents. When the reader is uncertain, it shows the transcription and any alternative reading for you to check. You can edit any word or sign and tap **Solve question**. **Read text only** lets you review every scan yourself. Use `x^2` for x squared and parentheses for fractions such as `(x+1)/3`.
+
+You can also type the question in English. At all four levels, **English to maths** shows what the unknown means, the equation, and the steps to the answer. For example, “Twice a number plus five is nineteen. Find the number.” gives **2x + 5 = 19**, then **x = 7**. Supported word problems include number relationships, ages, shopping in rupees, percentages, sharing in a ratio, speed and rectangle measurements. The solver also expands squared or cubed binomials and shows each term in the expansion. For some other one-step arithmetic stories, a small on-device model offers an editable equation and asks you to confirm it.
+
+For a handwritten line, open **Handwritten question?** and choose **Read handwriting** after cropping. This optional reader downloads about 19 MB of local model and runtime files on first use. The transcription always opens for your review. Handwriting, especially a `1` beside a letter or a stacked fraction, can still need manual correction. [Model, runtime and licences](dist/vendor/handwriting/SOURCES.md)
 
 | Study level | Worked topics |
 | --- | --- |
@@ -64,7 +68,7 @@ Choose the linear-equation practice tab and the first exercise, `3(x + 4) = 21`.
 ## Implementation
 
 - `dist/scan.js` handles photo input, OCR review, levels and worked answers. `dist/ocr.js` runs recognition on the device. OCR dependencies and their licenses are bundled under `dist/vendor/`.
-- `dist/solver.js` and `dist/extra-topics.js` compute worked solutions for the supported topics.
+- `dist/word-maths.js` translates supported English questions. `dist/solver.js` and `dist/extra-topics.js` compute worked solutions. `dist/operation-reader.js` loads a trained operation classifier on demand for eligible two-number stories.
 - `dist/math.js` compares single-variable linear equations using exact fraction arithmetic. `dist/practice.js` contains the ten built-in linear exercises. `dist/app.js` saves practice progress and hint language in this browser.
 - `dist/hints.js` contains the trained decision tree for choosing specific hints on eligible incorrect steps. The symbolic checker decides mathematical correctness. The OCR engine uses a separate, pretrained English recognition model.
 - `training/` contains source equations, attribution, the training scripts, the model evaluation and examples. Student photos and typed work are processed on the device and never used for training.
@@ -82,3 +86,15 @@ node tests/check-hints.cjs
 The first command recreates the browser model from the bundled equations. The second runs the mathematical regression suite, including all 480 published equation–answer pairs. The third runs a separate set of 20 authored cases that were withheld from model development. It lists cases where the model declines to provide a specific hint.
 
 On 727 held-out simulated mistakes, the original checker matched the intended diagnostic category 483 times. Adding the decision tree raised this to 727. On the separate authored set it gave the intended specific hint for 9 of 12 targeted mistakes and left the original feedback intact in all 8 control cases. The other 3 targeted cases included parentheses and kept the rule-based feedback. Student learning and handwriting accuracy were outside this benchmark. Details of the dataset, partitioning and limitations are in [the model evaluation](training/METHOD.md) and [the source record](training/SOURCE.md).
+
+
+## Rebuild the word-problem model
+
+The classifier was trained on 195 one-step English stories from a pinned revision of SVAMP. The evaluation groups stories by their opening sentence with numbers removed. Similar story families can still appear across groups. Of 53 eligible held-out stories, the model offered 15 equations, 12 of which had the correct operation and operand order. It left 38 without a suggestion. These counts measure the operation model alone. [SVAMP dataset and licence](https://github.com/arkilpatel/SVAMP/tree/78e727689e1c1bebfc4be39c446898e8e10b0518) · [Evaluation results](training/word-operation-metrics.json)
+
+To reproduce the browser weights and metrics, run these commands from the project directory.
+
+```sh
+curl -fLo SVAMP.json https://raw.githubusercontent.com/arkilpatel/SVAMP/78e727689e1c1bebfc4be39c446898e8e10b0518/SVAMP.json
+node training/train-word-operations.cjs SVAMP.json
+```

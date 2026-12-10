@@ -6,18 +6,27 @@
   const question = byId('question-text');
   const photo = byId('photo-preview');
   const readButton = byId('read-photo');
+  const solvePhotoButton = byId('read-and-solve');
+  const modelURL = new URL('word-operation-model.js', document.currentScript.src).href;
+  let modelLoading, previewLoading=false, proposalRevision=0;
+  const review = window.GaltiPhotoReview?.mount(byId('photo-review'), {onChange() {
+    fileRevision++;
+    byId('reading-options').hidden=true;
+    clearSolution();
+    scanStatus('Photo selection changed. Read it again to update your question.');
+  }});
   const levelNames = {c9: 'Class 9', c10: 'Class 10', i1: 'Inter 1', i2: 'Inter 2'};
   const subjectNames = {maths: 'Maths', physics: 'Physics', chemistry: 'Chemistry', biology: 'Biology'};
   const reviewNotes = {
-    maths: 'Check the signs, powers and brackets before solving.',
+    maths: 'Type an equation or an English word problem. After scanning, check the numbers and signs.',
     physics: 'Check the given values, units and quantity you need to find.',
     chemistry: 'Check the chemical names, subscripts, values and units.',
     biology: 'Check the biological terms and include all parts of the question.'
   };
   const notation = {
     c9: 'For equations use x, / for fractions and ( ) for brackets.',
-    c10: 'Write powers with ^, as in x^2. Follow a sample for worded questions.',
-    i1: 'Write angles in degrees and powers as x^2. Follow the sample wording.',
+    c10: 'Write powers with ^, as in x^2.',
+    i1: 'Write angles in degrees and powers as x^2.',
     i2: 'Use x^2 for powers. Follow the sample wording for integrals and their bounds.'
   };
   const tabStorageKey = 'galticoach.study-tab';
@@ -105,6 +114,11 @@
   function clearSolution() {
     byId('solve-error').hidden = true;
     byId('worked-solution').hidden = true;
+    byId('equation-proposal').hidden = true;
+    byId('power-options').hidden = true;
+    byId('proposal-error').hidden = true;
+    byId('math-translation').hidden = true;
+    proposalRevision++;
     question.removeAttribute('aria-invalid');
   }
 
@@ -120,6 +134,7 @@
   }
   function updateEditor() {
     editorRevision++;
+    byId('reading-options').hidden=true;
     clearSolution();
     updatePracticeAction();
     for (const sample of byId('sample-list').querySelectorAll('button')) {
@@ -149,7 +164,17 @@
     const samples = numericalScience ? solver?.samples?.[subject] : solver?.samples;
     const coverageBank = numericalScience ? solver?.coverage?.[subject] : solver?.coverage;
     const entrance = subject === 'maths' ? [] : window.GaltiEntrance?.samples?.[subject]?.[level] || [];
+    const wordSamples={
+      c9:{topic:'English to maths',question:'Twice a number plus five is nineteen. Find the number.'},
+      c10:{topic:'Shopping in rupees',question:'Riya buys 3 notebooks at ₹40 each and 2 pens at ₹10 each. How much does she pay?'},
+      i1:{topic:'Average speed',question:'A car travels 90 km in 2 hours. What is its average speed?'},
+      i2:{topic:'Binomial expansion',question:'Expand (2x + 3y)².'}
+    };
     const items = [...(samples?.[level] || []), ...entrance];
+    if (subject === 'maths') {
+      items.splice(1, 0, wordSamples[level]);
+      if (level === 'c9' || level === 'c10') items.splice(2, 0, {topic: 'Binomial expansion', question: 'Expand (2x + 3y)².'});
+    }
     const coverage = coverageBank?.[level];
     const topics = [...new Set(items.map(item => item.topic))];
     byId('level-coverage').textContent = typeof coverage === 'string' ? coverage :
@@ -157,10 +182,10 @@
         'The worked-question library could not load. Reload this page to try again.');
     const subjectTip = subject === 'biology' ? 'Ask about one of the topics above or select a sample question.' :
       'Include the given values and their units, as shown in the samples.';
-    byId('level-notation').textContent = subject === 'maths' ? notation[level] :
+    byId('level-notation').textContent = subject === 'maths' ? 'English questions can cover numbers, ages, shopping, ratios and motion. ' + notation[level] :
       subjectTip + (entrance.length ? ' Includes original NEET-style practice.' : '');
     byId('scan-panel').dataset.subject = subject;
-    byId('scan-intro').textContent = 'Use a clear photo of one printed ' + subjectNames[subject].toLowerCase() + ' question, or type it below.';
+    byId('scan-intro').textContent = subject==='maths' ? 'Photograph an equation or word problem, or type your question below.' : 'Use a clear photo of one printed ' + subjectNames[subject].toLowerCase() + ' question, or type it below.';
     byId('question-help').textContent = reviewNotes[subject];
     byId('solution-title').textContent = subject === 'biology' ? 'Answer explained' : 'Worked solution';
     byId('solve-submit').textContent = subject === 'biology' ? 'Answer question' : 'Solve question';
@@ -227,21 +252,80 @@
     question.focus();
   }
 
-  byId('solve-form').addEventListener('submit', event => {
-    event.preventDefault();
+  function loadOperationModel() {
+    if(window.GaltiWordOperationModel)return Promise.resolve(window.GaltiWordOperationModel);
+    if(!modelLoading)modelLoading=new Promise((resolve,reject)=>{
+      const tag=document.createElement('script');tag.src=modelURL;
+      tag.onload=()=>resolve(window.GaltiWordOperationModel);
+      tag.onerror=()=>{tag.remove();modelLoading=null;reject(new Error('Model unavailable'));};
+      document.head.append(tag);
+    });
+    return modelLoading;
+  }
+  async function solveCurrent() {
     clearSolution();
-    const text = question.value.trim();
+    const text=question.value.trim(), attempt=proposalRevision;
     if (!text) return solveError('Enter a question, read a photo, or choose a sample first.');
-    const solver = subjectSolver();
-    if (!solver) return solveError('The ' + subjectNames[subject].toLowerCase() + ' question library could not load. Reload the page and try again.');
+    const solver=subjectSolver();
+    if (!solver) return solveError('Reload the page to load the question solver.');
     let result;
     try {
       if (subject !== 'maths' && window.GaltiEntrance) result = window.GaltiEntrance.solve(text, level, subject);
       if (!result) result = solver.solve(text, level, subject);
     } catch {
-      return solveError('This question could not be read. Check the wording and try the format shown in a sample.');
+      return solveError('Check the wording, numbers and symbols, then try again.');
     }
-    if (!result.ok) return solveError(result.message || 'Choose a supported question or use the format in a sample.');
+    if (!result.ok) {
+      if (subject === 'maths' && result.powerChoices?.length) {
+        solveError(result.message);
+        const choices = byId('power-options');
+        choices.replaceChildren(...result.powerChoices.map(expression => {
+          const button = document.createElement('button');
+          button.type = 'button';
+          button.className = 'secondary-button';
+          button.textContent = expression.endsWith('2') ? 'Use square (²)' : 'Use cube (³)';
+          button.addEventListener('click', () => { setQuestion(expression); void solveCurrent(); });
+          return button;
+        }));
+        choices.hidden = false;
+        return;
+      }
+      if (subject==='maths' && !result.wordProblem && window.GaltiOperationReader?.describe(text)) {
+        let proposal;
+        try { proposal=window.GaltiOperationReader.suggest(text,await loadOperationModel()); } catch { /* Other maths tools remain available offline. */ }
+        if(attempt!==proposalRevision)return;
+        if(proposal) {
+          byId('proposed-equation').value=proposal.equation;
+          byId('equation-proposal').hidden=false;
+          byId('proposed-equation').focus();
+          return;
+        }
+      }
+      if (subject === 'maths' && !result.wordProblem && result.message?.startsWith('For this level') && /\b(?:how|what|find|calculate)\b/i.test(text)) {
+        return solveError('I could not translate this question. Include who or what the numbers refer to, and ask for one quantity. You can also enter the equation directly.');
+      }
+      return solveError(result.message || 'Check what the question asks for and include the given values.');
+    }
+    showSolution(result);
+  }
+  byId('solve-form').addEventListener('submit', event => {event.preventDefault();void solveCurrent();});
+  byId('equation-proposal').addEventListener('submit',event=>{
+    event.preventDefault();
+    const eq=byId('proposed-equation').value.trim();
+    const result=window.GaltiSolver.solve(eq,'c10');
+    if (!eq.includes('=') || !/x/i.test(eq) || !result?.ok) {
+      const error=byId('proposal-error');error.hidden=false;
+      error.textContent='Use an equation in x, such as x = 36 ÷ 4.';byId('proposed-equation').focus();return;
+    }
+    byId('equation-proposal').hidden=true;
+    showSolution({...result,equation:eq,interpretation:'You selected this equation for the word problem.'});
+  });
+  function showSolution(result) {
+    if(result.equation){
+      byId('math-translation').hidden=false;
+      byId('math-meaning').textContent=result.interpretation || '';
+      byId('math-equation').textContent=result.equation;
+    }
     byId('solution-topic').textContent = result.topic || '';
     byId('solution-steps').replaceChildren(...result.steps.map(step => {
       const li = document.createElement('li');
@@ -266,27 +350,34 @@
     resultArea.hidden = false;
     resultArea.focus({preventScroll: true});
     resultArea.scrollIntoView({block: 'nearest'});
-  });
+  }
 
   byId('choose-photo').addEventListener('click', () => byId('upload-file').click());
 
   function clearPhoto() {
     fileRevision++;
-    busy = false;
-    file = null;
+    file = null;previewLoading=false;
+    review?.clear();
+    byId('reading-options').hidden=true;
     if (previewURL) URL.revokeObjectURL(previewURL);
     previewURL = '';
     photo.removeAttribute('src');
+    byId('handwriting-options').open = false;
     byId('photo-name').textContent = '';
     byId('preview-container').hidden = true;
     byId('read-controls').hidden = true;
-    readButton.disabled = false;
+    syncReadButtons();
     byId('camera-file').value = '';
     byId('upload-file').value = '';
     scanStatus('');
   }
 
-  function selectFile(chosen) {
+  function syncReadButtons() {
+    const disabled = !file || previewLoading || busy;
+    readButton.disabled = solvePhotoButton.disabled = byId('read-handwriting').disabled = disabled;
+    review?.setBusy(busy || previewLoading);
+  }
+  async function selectFile(chosen) {
     if (!chosen) return;
     stopCamera();
     clearPhoto();
@@ -294,11 +385,18 @@
     if (chosen.type && !chosen.type.startsWith('image/')) return scanStatus('Select an image file, such as a JPG or PNG.', true);
     setQuestion('');
     file = chosen;
-    previewURL = URL.createObjectURL(chosen);
-    photo.src = previewURL;
+    const revision=fileRevision;
+    previewLoading=true;syncReadButtons();
+    if (!review) {
+      previewURL = URL.createObjectURL(chosen);
+      photo.hidden=false;photo.src=previewURL;
+    }
     byId('photo-name').textContent = chosen.name;
     byId('preview-container').hidden = false;
     byId('read-controls').hidden = false;
+    try { if(review)await review.preview(chosen); }
+    catch(err){if(revision===fileRevision){clearPhoto();scanStatus(err.message || 'Choose a JPG, PNG or WebP photo.',true);}return;}
+    finally { if(revision===fileRevision){previewLoading=false;syncReadButtons();} }
   }
 
   for (const id of ['upload-file', 'camera-file']) {
@@ -354,39 +452,64 @@
     }, 'image/jpeg', .95);
   });
 
-  readButton.addEventListener('click', async () => {
-    if (busy || !file) return;
-    if (!window.GaltiOCR?.read) return scanStatus('The scan reader could not load. Reload the page or type your question below.', true);
-    const revision = fileRevision;
-    const initialEditor = editorRevision;
-    busy = true;
-    readButton.disabled = true;
-    scanStatus('Reading your photo…');
-    try {
-      const text = (await window.GaltiOCR.read(file, progress => {
-        if (revision !== fileRevision) return;
-        const percent = Math.round(Math.max(0, Math.min(1, progress)) * 100);
-        scanStatus('Reading your photo… ' + percent + '%');
-      })).trim();
-      if (revision !== fileRevision) return;
-      if (!text) {
-        scanStatus('No readable text found. Try a clearer crop or type the question below.', true);
-      } else if (initialEditor !== editorRevision) {
-        scanStatus('Your edited question was kept. Select Read text from photo again to replace it.');
-      } else {
-        setQuestion(text);
-        scanStatus('Text ready. Review the question below before submitting it.');
-        question.focus();
-      }
-    } catch (err) {
-      if (revision === fileRevision) scanStatus(err?.message || 'The photo could not be read. Try a clearer crop or type the question.', true);
-    } finally {
-      if (revision === fileRevision) {
-        busy = false;
-        readButton.disabled = false;
-      }
+  function offerReadings(result, text) {
+    const region=byId('reading-options');region.replaceChildren();
+    const options=new Set((result.alternatives || []).filter(t=>typeof t==='string' && t.trim() && t!==text));
+    if(subject==='maths' && text.includes('=') && !window.GaltiSolver?.solve(text,level).ok) {
+      // Offer a visible correction only when a letter borders a digit in an otherwise valid equation.
+      const repaired=text.replace(/(?<=\d)[oO]\b|\b[oO](?=\d)/g,'0').replace(/(?<=\d)[Il]\b|\b[Il](?=\d)/g,'1');
+      if(repaired!==text && window.GaltiSolver?.solve(repaired,level).ok)options.add(repaired);
     }
-  });
+    if(!result.needsReview && !options.size){region.hidden=true;return false;}
+    const reason=document.createElement('p');
+    reason.textContent=result.uncertainWords?.length?'Compare these words or symbols with your photo — '+result.uncertainWords.join(', ')+'.':
+      'Check the transcription against your photo before solving.';
+    region.append(reason);
+    for(const reading of [...options].slice(0,3)){
+      const b=document.createElement('button');b.type='button';b.className='reading-choice';
+      b.textContent='Use this reading · '+reading;b.addEventListener('click',()=>{
+        setQuestion(reading);scanStatus('Alternative reading selected. You can edit it before solving.');question.focus();
+      });region.append(b);
+    }
+    region.hidden=false;return true;
+  }
+  async function readPhoto(andSolve, handwriting = false) {
+    if(busy || previewLoading || !file)return;
+    const ocr = handwriting ? window.GaltiHandwriting : window.GaltiOCR;
+    if(!ocr?.read)return scanStatus('The scan reader could not load. Reload or type the question below.',true);
+    const revision=fileRevision, editor=editorRevision, subjectAtStart=subject, levelAtStart=level;
+    busy=true;syncReadButtons();scanStatus('Reading your photo…');
+    try {
+      const image=review ? await review.fileForOCR() : file;
+      if(revision!==fileRevision)return;
+      const progress = value => {
+        if (revision !== fileRevision) return;
+        scanStatus(typeof value === 'string' ? value : 'Reading your photo… ' + Math.round(Math.max(0, Math.min(1, value)) * 100) + '%');
+      };
+      const result = handwriting ? await ocr.read(image, progress) :
+        ocr.readDetailed ? await ocr.readDetailed(image, progress) : {text: await ocr.read(image, progress)};
+      if(revision!==fileRevision)return;
+      const text=result.text.trim();
+      if(!text){scanStatus('No readable text found. Crop closer, rotate the photo, or type the question below.',true);return;}
+      if(editor!==editorRevision){
+        scanStatus('Your edited question was kept. Read the photo again to replace it.');return;
+      }
+      if (text.length > question.maxLength) {
+        scanStatus('This photo contains more than one question can fit. Crop to a single question and read it again.', true);
+        return;
+      }
+      setQuestion(text);
+      const check=offerReadings(result,text);
+      if(check){scanStatus('Review the reading, then select Solve question.');question.focus();return;}
+      scanStatus('Text ready. You can edit the reading below.');
+      if(andSolve && subject===subjectAtStart && level===levelAtStart) await solveCurrent();
+      else question.focus();
+    } catch(err){ if(revision===fileRevision)scanStatus(err.message || 'Try a clearer crop or type the question.',true); }
+    finally{busy=false;syncReadButtons();}
+  }
+  byId('read-handwriting').addEventListener('click', () => void readPhoto(false, true));
+  readButton.addEventListener('click',()=>void readPhoto(false));
+  solvePhotoButton.addEventListener('click',()=>void readPhoto(true));
 
   window.addEventListener('pagehide', stopCamera);
   byId('worked-solution').tabIndex = -1;

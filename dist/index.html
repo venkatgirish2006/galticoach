@@ -14,11 +14,17 @@
   <link rel="stylesheet" href="neet-mock.css">
   <link rel="stylesheet" href="gate-mock.css">
   <link rel="stylesheet" href="mobile.css">
+  <link rel="stylesheet" href="photo-review.css">
   <script defer src="math.js"></script>
   <script defer src="hints.js"></script>
   <script defer src="practice.js"></script>
   <script defer src="ocr.js"></script>
+  <script defer src="handwriting.js"></script>
   <script defer src="extra-topics.js"></script>
+  <script defer src="expansion.js"></script>
+  <script defer src="word-maths.js"></script>
+  <script defer src="operation-reader.js"></script>
+  <script defer src="photo-review.js"></script>
   <script defer src="solver.js"></script>
   <script defer src="science-numericals.js"></script>
   <script defer src="biology.js"></script>
@@ -147,7 +153,7 @@
           <div class="scan-header"><span class="section-icon"><svg class="icon" aria-hidden="true"><use href="#i-scan"/></svg></span><h2 id="scan-title">Scan a question</h2></div>
           <p class="scan-intro" id="scan-intro">Use a clear photo of one printed maths question, or type it below.</p>
           <div class="photo-area">
-            <div id="preview-container" class="photo-preview" hidden><img id="photo-preview" alt="Your selected question"><div class="photo-info"><span id="photo-name"></span><button type="button" id="remove-photo" class="text-button">Remove</button></div></div>
+            <div id="preview-container" class="photo-preview" hidden><img id="photo-preview" alt="Your selected question" hidden><div id="photo-review" hidden></div><div class="photo-info"><span id="photo-name"></span><button type="button" id="remove-photo" class="text-button">Remove</button></div></div>
             <div id="live-camera" class="live-camera" hidden>
               <video id="camera-view" playsinline muted autoplay aria-label="Live camera preview"></video>
               <div class="photo-actions"><button id="capture-frame" class="primary-button" type="button" disabled>Capture photo</button><button id="cancel-camera" class="text-button" type="button">Cancel</button></div>
@@ -158,20 +164,37 @@
               <input type="file" id="camera-file" accept="image/*" capture="environment" hidden>
               <input type="file" id="upload-file" accept="image/*" hidden>
             </div>
-            <div id="read-controls" hidden><button class="primary-button" id="read-photo" type="button">Read text from photo</button></div>
-            <p class="photo-note">Printed text works best. Crop to one question and keep all the text in focus.</p>
+            <div id="read-controls" class="photo-actions" hidden><button class="primary-button" id="read-and-solve" type="button">Read &amp; solve</button><button class="secondary-button" id="read-photo" type="button">Read text only</button>
+              <details id="handwriting-options"><summary>Handwritten question?</summary>
+                <p class="photo-note" id="handwriting-help">Crop to one handwritten line. The first read downloads an extra model. You can edit its reading before solving.</p>
+                <button class="secondary-button" id="read-handwriting" type="button" aria-describedby="handwriting-help">Read handwriting</button>
+              </details>
+            </div>
+            <p class="photo-note">Photos are read on this device. For a full page, crop to the question you want.</p>
             <p id="scan-status" class="scan-status" role="status" aria-live="polite" hidden></p>
           </div>
           <form id="solve-form">
             <label for="question-text">Question text</label>
             <p class="field-note" id="question-help">Check the signs, powers and brackets before solving.</p>
-            <textarea id="question-text" rows="2" maxlength="500" aria-describedby="question-help" autocomplete="off" spellcheck="false" autocapitalize="off" placeholder="e.g. 3(x + 4) = 21"></textarea>
+            <textarea id="question-text" rows="3" maxlength="1200" aria-describedby="question-help" autocomplete="off" spellcheck="false" autocapitalize="off" placeholder="e.g. 3(x + 4) = 21"></textarea>
+            <div id="reading-options" class="reading-options" role="region" aria-label="Transcription review" hidden></div>
             <div class="solve-actions"><button class="primary-button" id="solve-submit" type="submit">Solve question</button><button id="practise-question" type="button" class="text-button" hidden>Practise this equation</button></div>
           </form>
           <p id="solve-error" class="solve-error" role="status" aria-live="polite" hidden></p>
+          <div id="power-options" class="photo-actions" aria-label="Choose the power printed on the question" hidden></div>
+          <form id="equation-proposal" class="equation-proposal" hidden>
+            <label for="proposed-equation">Check the suggested equation</label>
+            <p class="field-note" id="proposal-help">Here x stands for the answer. Check that the operation matches your story, then edit or solve the equation.</p>
+            <input type="text" id="proposed-equation" autocomplete="off" maxlength="180" aria-describedby="proposal-help proposal-error">
+            <p class="field-note" id="proposal-error" role="status" hidden></p>
+            <button type="submit" class="primary-button">Solve this equation</button>
+          </form>
           <section id="worked-solution" class="worked-solution" aria-labelledby="solution-title" hidden>
             <div class="solution-heading"><span class="section-icon"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span><h3 id="solution-title">Worked solution</h3></div>
             <p id="solution-topic"></p>
+            <div id="math-translation" hidden>
+              <h4>English to maths</h4><p id="math-meaning"></p><p id="math-equation"></p>
+            </div>
             <ol id="solution-steps"></ol>
             <div class="solution-answer"><span>Answer</span><strong id="solution-answer"></strong></div>
             <p id="solution-source" hidden><a target="_blank" rel="noopener noreferrer"></a></p>

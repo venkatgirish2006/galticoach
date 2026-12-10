@@ -12,6 +12,8 @@
   <link rel="stylesheet" href="frequent.css">
   <link rel="stylesheet" href="neet.css">
   <link rel="stylesheet" href="neet-mock.css">
+  <link rel="stylesheet" href="gate-mock.css">
+  <link rel="stylesheet" href="mobile.css">
   <script defer src="math.js"></script>
   <script defer src="hints.js"></script>
   <script defer src="practice.js"></script>
@@ -23,24 +25,18 @@
   <script defer src="entrance.js"></script>
   <script defer src="app.js"></script>
   <script defer src="scan.js"></script>
-  <script defer src="gate-archive-data.js"></script>
-  <script defer src="official-keys.js"></script>
-  <script defer src="gate-pages.js"></script>
-  <script defer src="gate-recurrence.js"></script>
-  <script defer src="frequent-set.js"></script>
-  <script defer src="gate-frequent.js"></script>
   <script defer src="paper-viewer.js"></script>
   <script defer src="neet-data.js"></script>
   <script defer src="neet-mock.js"></script>
   <script defer src="neet.js"></script>
-  <script defer src="gate.js"></script>
-  <script defer src="gate-archive.js"></script>
+  <script defer src="gate-load.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#page-title">Skip to study workspace</a>
   <svg xmlns="http://www.w3.org/2000/svg" class="icon-defs" aria-hidden="true">
     <symbol id="i-book" viewBox="0 0 24 24"><path d="M3 5.5c3.6-.9 6.5-.2 9 1.7 2.5-1.9 5.4-2.6 9-1.7v13.2c-3.6-.9-6.5-.3-9 1.4-2.5-1.7-5.4-2.3-9-1.4zM12 7.2v12.4"/></symbol>
     <symbol id="i-stack" viewBox="0 0 24 24"><rect x="4" y="3" width="13" height="15" rx="2"/><path d="M8 7h5M8 11h4M8 21h10a2 2 0 0 0 2-2V7"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 16C3 9 9 4 20 3c0 10-4 17-12 15M4 21 16 9"/></symbol>
     <symbol id="i-edit" viewBox="0 0 24 24"><path d="m4 16-.8 4.8 4.8-.8L19.7 8.3l-4-4zM13.6 6.4l4 4M15.7 4.3l1-1a2 2 0 0 1 2.8 0l1.2 1.2a2 2 0 0 1 0 2.8l-1 1"/></symbol>
     <symbol id="i-check" viewBox="0 0 24 24"><path d="m4.5 12 4.7 4.7L19.7 6.4"/></symbol>
     <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
@@ -119,11 +115,11 @@
     </section>
 
     <div class="mode-tabs" role="tablist" aria-label="Study activity">
-      <button id="scan-tab" role="tab" aria-selected="true" aria-controls="scan-panel" type="button"><svg class="icon" aria-hidden="true"><use href="#i-scan"/></svg>Scan &amp; solve</button>
-      <button id="practice-tab" role="tab" aria-selected="false" aria-controls="practice-panel" tabindex="-1" type="button"><svg class="icon" aria-hidden="true"><use href="#i-edit"/></svg>Practice steps</button>
-      <button id="gate-tab" role="tab" aria-selected="false" aria-controls="gate-panel" tabindex="-1" type="button"><svg class="icon" aria-hidden="true"><use href="#i-stack"/></svg>GATE prep</button>
-      <button id="past-tab" role="tab" aria-selected="false" aria-controls="past-panel" tabindex="-1" type="button"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>Past papers</button>
-      <button id="neet-tab" role="tab" aria-selected="false" aria-controls="neet-panel" tabindex="-1" type="button"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>NEET prep</button>
+      <button id="scan-tab" role="tab" aria-selected="true" aria-controls="scan-panel" type="button"><svg class="icon" aria-hidden="true"><use href="#i-scan"/></svg><span class="nav-long">Scan &amp; solve</span><span class="nav-short">Scan</span></button>
+      <button id="practice-tab" role="tab" aria-selected="false" aria-controls="practice-panel" tabindex="-1" type="button"><svg class="icon" aria-hidden="true"><use href="#i-edit"/></svg><span class="nav-long">Practice steps</span><span class="nav-short">Practice</span></button>
+      <button id="gate-tab" role="tab" aria-selected="false" aria-controls="gate-panel" tabindex="-1" type="button"><svg class="icon" aria-hidden="true"><use href="#i-stack"/></svg><span class="nav-long">GATE prep</span><span class="nav-short">GATE</span></button>
+      <button id="past-tab" role="tab" aria-selected="false" aria-controls="past-panel" tabindex="-1" type="button"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg><span class="nav-long">Past papers</span><span class="nav-short">Papers</span></button>
+      <button id="neet-tab" role="tab" aria-selected="false" aria-controls="neet-panel" tabindex="-1" type="button"><svg class="icon" aria-hidden="true"><use href="#i-leaf"/></svg><span class="nav-long">NEET prep</span><span class="nav-short">NEET</span></button>
     </div>
     <section id="scan-panel" role="tabpanel" aria-labelledby="scan-tab">
       <div class="scan-level">
@@ -232,8 +228,18 @@
         </details>
       </aside>
     </div>
-    <section id="gate-panel" class="workspace gate-workspace" role="tabpanel" aria-labelledby="gate-tab" hidden>
+    <section id="gate-panel" class="workspace gate-workspace gate-loading" role="tabpanel" aria-labelledby="gate-tab" hidden>
+      <div class="gate-load-message"><p class="gate-load-status" role="status">Loading GATE papers…</p><button class="gate-load-retry secondary-button" type="button" hidden>Retry</button></div>
+      <div class="gate-mobile-switch" aria-label="Mock workspace" role="group">
+        <button id="gate-show-paper" type="button" aria-controls="gate-document" aria-pressed="false">Question paper</button>
+        <button id="gate-show-answers" type="button" aria-controls="gate-mock-session" aria-pressed="true">Answer sheet</button>
+        <span id="gate-mobile-time" aria-label="Time remaining"></span>
+      </div>
       <section class="panel gate-sheet">
+        <div class="gate-activities" role="group" aria-label="GATE activity">
+          <button id="gate-practice-activity" aria-pressed="true" type="button">Practice</button>
+          <button id="gate-mock-activity" aria-pressed="false" type="button">Timed mock</button>
+        </div>
         <div id="gate-setup">
           <div class="scan-header"><span class="section-icon"><svg class="icon" aria-hidden="true"><use href="#i-edit"/></svg></span><h2 id="gate-setup-title">Practise a past paper</h2></div>
           <p class="scan-intro" id="gate-setup-intro">Choose an edition, read the official question paper, and check your responses against its published answer key.</p>
@@ -252,6 +258,8 @@
               </select>
             </div>
           </div>
+          <div id="gate-mock-choices" class="gate-selectors" hidden></div>
+          <div id="gate-mock-format" class="gate-mock-format" aria-label="Mock format" hidden><span>65 questions</span><span>3 hours</span><span>100 marks</span></div>
           <section id="gate-frequent" aria-label="Frequently asked topics" hidden></section>
           <div id="gate-custom-wrap" hidden>
             <label for="gate-custom">Original question numbers</label>
@@ -261,7 +269,9 @@
           <p id="gate-coverage" aria-live="polite"></p>
           <div id="gate-focus-info" class="gate-focus-info" aria-live="polite"></div>
           <button id="gate-start" class="primary-button" type="button">Start practice</button>
+          <button id="gate-preview-toggle" class="text-button" type="button" aria-controls="gate-document" aria-expanded="false">Preview question paper</button>
         </div>
+        <div id="gate-mock-session" hidden></div>
         <div id="gate-session" hidden>
           <div class="gate-session-meta"><span id="gate-progress" class="problem-count"></span><span id="gate-type"></span></div>
           <p id="gate-topic"></p>
@@ -329,7 +339,7 @@
         </div>
       </aside>
     </section>
-    <section id="past-panel" role="tabpanel" aria-labelledby="past-tab" hidden><div id="past-paper-library"></div></section>
+    <section id="past-panel" class="gate-loading" role="tabpanel" aria-labelledby="past-tab" hidden><div class="gate-load-message"><p class="gate-load-status" role="status">Loading GATE papers…</p><button class="gate-load-retry secondary-button" type="button" hidden>Retry</button></div><div id="past-paper-library"></div></section>
     <section id="neet-panel" role="tabpanel" aria-labelledby="neet-tab" hidden></section>
   </main>
 </body>

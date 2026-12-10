@@ -37,3 +37,20 @@
 #neet-back-to-answer { margin-top: .6rem; }
 .neet-document [tabindex="-1"],.neet-card [tabindex="-1"] { scroll-margin-top: 1rem; }
 @media(max-width:800px) { .neet-with-document .neet-grid { grid-template-columns: minmax(0,1fr); } }
+
+.neet-mobile-switch { display:none; }
+@media (max-width:800px) {
+  .neet-phone-test .neet-mobile-switch { display:flex; margin-bottom:.7rem; }
+  #neet-mobile-time { flex:none; padding:0 .45rem; color:var(--deep-plum); font-size:.91rem; font-variant-numeric:tabular-nums; font-weight:700; }
+  #neet-mobile-time:empty { display:none; }
+  .neet-phone-test[data-neet-pane="paper"] :is(#neet-practice,#neet-mock),
+  .neet-phone-test[data-neet-pane="answers"] #neet-document,
+  .neet-phone-test :is(#neet-back-to-answer,#neet-mock-read,.neet-mock-clock,.neet-question-link) { display:none; }
+  .neet-phone-test .reader-surface { max-height:min(73svh,780px); overscroll-behavior:contain; }
+  .neet-phone-test :is(button,summary,select), .neet-toolbar button, .neet-options label { min-height:44px; }
+  .neet-phone-test :is(#neet-document-title,#neet-mock-question,#neet-question-title,#neet-mock-score) { scroll-margin-top:64px; }
+  .neet-phone-test .neet-options { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.35rem; }
+  .neet-phone-test .neet-options label { align-items:center; border:1px solid var(--line); border-radius:.45rem; padding:.35rem .55rem; }
+  .neet-phone-test .neet-options label:has(input:checked) { background:#f2edf7; border-color:var(--plum); }
+  .neet-phone-test #neet-mock-palette { grid-template-columns:repeat(auto-fill,minmax(44px,1fr)); }
+}

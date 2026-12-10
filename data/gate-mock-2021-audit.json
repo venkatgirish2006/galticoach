@@ -1,0 +1,620 @@
+{
+  "2021|AE": {
+    "keySha256": "63addc6ff46670471757435d90c1bff401be4dd6da1e1da6c9b467aa6f0c035a",
+    "questions": 65,
+    "sections": {
+      "GA": 10,
+      "AE": 55
+    },
+    "marks": {
+      "GA": 15,
+      "AE": 85
+    },
+    "allCredit": [],
+    "alternates": [
+      [
+        "AE",
+        "19"
+      ],
+      [
+        "AE",
+        "25"
+      ]
+    ]
+  },
+  "2021|AG": {
+    "keySha256": "fcafc37956be97e158c49f1b027ce323df5d8adb2ac1fa9ded7e87eda4d2ad8f",
+    "questions": 65,
+    "sections": {
+      "GA": 10,
+      "AG": 55
+    },
+    "marks": {
+      "GA": 15,
+      "AG": 85
+    },
+    "allCredit": [],
+    "alternates": [
+      [
+        "AG",
+        "14"
+      ]
+    ]
+  },
+  "2021|AR": {
+    "keySha256": "1b8c8f60ad823a2ee39fad132626984cee42d5d60be81ebba18b7513b1c0f91c",
+    "questions": 65,
+    "sections": {
+      "GA": 10,
+      "AR": 55
+    },
+    "marks": {
+      "GA": 15,
+      "AR": 85
+    },
+    "allCredit": [
+      [
+        "AR",
+        "3"
+      ],
+      [
+        "AR",
+        "18"
+      ],
+      [
+        "AR",
+        "54"
+      ],
+      [
+        "AR",
+        "55"
+      ]
+    ],
+    "alternates": [
+      [
+        "AR",
+        "39"
+      ],
+      [
+        "AR",
+        "48"
+      ]
+    ]
+  },
+  "2021|BM": {
+    "keySha256": "69a46a984a9e9cec4f3a3b157e592e946b2e4b107db495ea2e367e878ce13d98",
+    "questions": 65,
+    "sections": {
+      "GA": 10,
+      "BM": 55
+    },
+    "marks": {
+      "GA": 15,
+      "BM": 85
+    },
+    "allCredit": [],
+    "alternates": []
+  },
+  "2021|BT": {
+    "keySha256": "5e544cacd045a3f12b624542f8213b93932ebf44faff1cbb3d4fa41b86ad1be6",
+    "questions": 65,
+    "sections": {
+      "GA": 10,
+      "BT": 55
+    },
+    "marks": {
+      "GA": 15,
+      "BT": 85
+    },
+    "allCredit": [],
+    "alternates": [
+      [
+        "GA",
+        "9"
+      ],
+      [
+        "BT",
+        "41"
+      ]
+    ]
+  },
+  "2021|CE": {
+    "keySha256": "4da79125f69bbb2fd99b495e9c5b6dd76746b2c041445c4988e0372cdbe8e5df",
+    "questions": 130,
+    "sections": {
+      "CE-1 · GA": 10,
+      "CE-1 · CE": 55,
+      "CE-2 · GA": 10,
+      "CE-2 · CE": 55
+    },
+    "marks": {
+      "CE-1 · GA": 15,
+      "CE-1 · CE": 85,
+      "CE-2 · GA": 15,
+      "CE-2 · CE": 85
+    },
+    "allCredit": [],
+    "alternates": [
+      [
+        "CE-1 · CE",
+        "55"
+      ]
+    ]
+  },
+  "2021|CH": {
+    "keySha256": "14edd654342e8b715d451f2867f4cf0acb3b9aef084dee9fef39701b36631423",
+    "questions": 65,
+    "sections": {
+      "GA": 10,
+      "CH": 55
+    },
+    "marks": {
+      "GA": 15,
+      "CH": 85
+    },
+    "allCredit": [],
+    "alternates": [
+      [
+        "GA",
+        "9"
+      ]
+    ]
+  },
+  "2021|CS": {
+    "keySha256": "856c52ae348b6b0583fdb1ee3d7664e9d5752bc50068ca6b33d334b2c453edd4",
+    "questions": 130,
+    "sections": {
+      "CS-1 · GA": 10,
+      "CS-1 · CS": 55,
+      "CS-2 · GA": 10,
+      "CS-2 · CS": 55
+    },
+    "marks": {
+      "CS-1 · GA": 15,
+      "CS-1 · CS": 85,
+      "CS-2 · GA": 15,
+      "CS-2 · CS": 85
+    },
+    "allCredit": [],
+    "alternates": [
+      [
+        "CS-1 · GA",
+        "9"
+      ],
+      [
+        "CS-1 · CS",
+        "23"
+      ]
+    ]
+  },
+  "2021|CY": {
+    "keySha256": "919c961fbf93817d23bfc3eb7967230461a2e05c8bc6f1f69754fdf4dbef1468",
+    "questions": 65,
+    "sections": {
+      "GA": 10,
+      "CY": 55
+    },
+    "marks": {
+      "GA": 15,
+      "CY": 85
+    },
+    "allCredit": [],
+    "alternates": []
+  },
+  "2021|EC": {
+    "keySha256": "e3efdfbe87b7492a3ba5325fc4e615879ba8107057be935bffdf0c98f2bb8fe3",
+    "questions": 65,
+    "sections": {
+      "GA": 10,
+      "EC": 55
+    },
+    "marks": {
+      "GA": 15,
+      "EC": 85
+    },
+    "allCredit": [
+      [
+        "EC",
+        "9"
+      ],
+      [
+        "EC",
+        "26"
+      ]
+    ],
+    "alternates": []
+  },
+  "2021|EE": {
+    "keySha256": "7e9a81806327d1085206e0873f088f2a2086126f128f1cfa60b016e0f333b151",
+    "questions": 65,
+    "sections": {
+      "GA": 10,
+      "EE": 55
+    },
+    "marks": {
+      "GA": 15,
+      "EE": 85
+    },
+    "allCredit": [],
+    "alternates": []
+  },
+  "2021|ES": {
+    "keySha256": "2b18db88d704419ad273c6b0da38b41ad807c782b8f3f7da0f34d2606da4ac63",
+    "questions": 65,
+    "sections": {
+      "GA": 10,
+      "ES": 55
+    },
+    "marks": {
+      "GA": 15,
+      "ES": 85
+    },
+    "allCredit": [],
+    "alternates": [
+      [
+        "ES",
+        "19"
+      ]
+    ]
+  },
+  "2021|EY": {
+    "keySha256": "35d9a576593baa57f31d7c73de93c4e4bbd98cfc663f9f9ea2b070b78228e2d6",
+    "questions": 65,
+    "sections": {
+      "GA": 10,
+      "EY": 55
+    },
+    "marks": {
+      "GA": 15,
+      "EY": 85
+    },
+    "allCredit": [],
+    "alternates": []
+  },
+  "2021|GG": {
+    "keySha256": "72ad533be52c28b85d458e232a923bff13c5768d9fa1f49b3ca90c57b9af1d46",
+    "questions": 65,
+    "sections": {
+      "GA": 10,
+      "GG-G2": 55
+    },
+    "marks": {
+      "GA": 15,
+      "GG-G2": 85
+    },
+    "allCredit": [],
+    "alternates": [
+      [
+        "GG-G2",
+        "43"
+      ],
+      [
+        "GG-G2",
+        "45"
+      ]
+    ]
+  },
+  "2021|IN": {
+    "keySha256": "99cf7e341abf0291d9aedfcb1ad82c5caa835092620ea33470a2133be19fc128",
+    "questions": 65,
+    "sections": {
+      "GA": 10,
+      "IN": 55
+    },
+    "marks": {
+      "GA": 15,
+      "IN": 85
+    },
+    "allCredit": [],
+    "alternates": []
+  },
+  "2021|MA": {
+    "keySha256": "fbc6bf328fe62d3fab36c7b14d72cbfb8d75ec5cd5ecb3baf3a25108741fed3a",
+    "questions": 65,
+    "sections": {
+      "GA": 10,
+      "MA": 55
+    },
+    "marks": {
+      "GA": 15,
+      "MA": 85
+    },
+    "allCredit": [
+      [
+        "MA",
+        "49"
+      ],
+      [
+        "MA",
+        "51"
+      ]
+    ],
+    "alternates": [
+      [
+        "GA",
+        "9"
+      ]
+    ]
+  },
+  "2021|ME": {
+    "keySha256": "ed2c5dc23053d93cc080b26677c612aed96de5add11ac87af989fb63ca2ef862",
+    "questions": 130,
+    "sections": {
+      "ME-1 · GA": 10,
+      "ME-1 · ME": 55,
+      "ME-2 · GA": 10,
+      "ME-2 · ME": 55
+    },
+    "marks": {
+      "ME-1 · GA": 15,
+      "ME-1 · ME": 85,
+      "ME-2 · GA": 15,
+      "ME-2 · ME": 85
+    },
+    "allCredit": [],
+    "alternates": []
+  },
+  "2021|MN": {
+    "keySha256": "4283724a1427626922b13bc906522d071e492f1efed381d4e63ccc8b363d56f3",
+    "questions": 65,
+    "sections": {
+      "GA": 10,
+      "MN": 55
+    },
+    "marks": {
+      "GA": 15,
+      "MN": 85
+    },
+    "allCredit": [],
+    "alternates": []
+  },
+  "2021|MT": {
+    "keySha256": "a5ac7b0737422bb543f932cdb79623b6e3c33ff1569a5b0e3916421296bf32ab",
+    "questions": 65,
+    "sections": {
+      "GA": 10,
+      "MT": 55
+    },
+    "marks": {
+      "GA": 15,
+      "MT": 85
+    },
+    "allCredit": [],
+    "alternates": [
+      [
+        "MT",
+        "42"
+      ]
+    ]
+  },
+  "2021|PE": {
+    "keySha256": "c97e8623c327f93b010bda65c8828a9beccabcbea4c65344c14a71122cdde7e1",
+    "questions": 65,
+    "sections": {
+      "GA": 10,
+      "PE": 55
+    },
+    "marks": {
+      "GA": 15,
+      "PE": 85
+    },
+    "allCredit": [
+      [
+        "PE",
+        "55"
+      ]
+    ],
+    "alternates": [
+      [
+        "PE",
+        "5"
+      ],
+      [
+        "PE",
+        "17"
+      ],
+      [
+        "PE",
+        "19"
+      ],
+      [
+        "PE",
+        "38"
+      ]
+    ]
+  },
+  "2021|PH": {
+    "keySha256": "c6a61d82d1e447c5f99851e083f5e80314690bebdc975091f7e596fb1da5fd2a",
+    "questions": 65,
+    "sections": {
+      "GA": 10,
+      "PH": 55
+    },
+    "marks": {
+      "GA": 15,
+      "PH": 85
+    },
+    "allCredit": [],
+    "alternates": [
+      [
+        "PH",
+        "48"
+      ]
+    ]
+  },
+  "2021|PI": {
+    "keySha256": "11226e1e085220055ac7a7900b3bcdcfe9606617f7e7c52f7638387df22513b9",
+    "questions": 65,
+    "sections": {
+      "GA": 10,
+      "PI": 55
+    },
+    "marks": {
+      "GA": 15,
+      "PI": 85
+    },
+    "allCredit": [
+      [
+        "PI",
+        "17"
+      ]
+    ],
+    "alternates": [
+      [
+        "PI",
+        "11"
+      ]
+    ]
+  },
+  "2021|ST": {
+    "keySha256": "e60e497921e9e177b6f5c34a53f336d807a73e4ceecfa025c7a667be48dbf23d",
+    "questions": 65,
+    "sections": {
+      "GA": 10,
+      "ST": 55
+    },
+    "marks": {
+      "GA": 15,
+      "ST": 85
+    },
+    "allCredit": [],
+    "alternates": []
+  },
+  "2021|TF": {
+    "keySha256": "8b310cbb2db27c14cb0936289113687b87a9b42d78e9e861044e8c0fa914b5f9",
+    "questions": 65,
+    "sections": {
+      "GA": 10,
+      "TF": 55
+    },
+    "marks": {
+      "GA": 15,
+      "TF": 85
+    },
+    "allCredit": [],
+    "alternates": [
+      [
+        "GA",
+        "9"
+      ]
+    ]
+  },
+  "2021|XE": {
+    "keySha256": "fc85a74b0b20049a125d0f3dd007af68b37367dbfd6d89f452d399bd4351e558",
+    "questions": 175,
+    "sections": {
+      "GA": 10,
+      "XE-A": 11,
+      "XE-B": 22,
+      "XE-C": 22,
+      "XE-D": 22,
+      "XE-E": 22,
+      "XE-F": 22,
+      "XE-G": 22,
+      "XE-H": 22
+    },
+    "marks": {
+      "GA": 15,
+      "XE-A": 15,
+      "XE-B": 35,
+      "XE-C": 35,
+      "XE-D": 35,
+      "XE-E": 35,
+      "XE-F": 35,
+      "XE-G": 35,
+      "XE-H": 35
+    },
+    "allCredit": [],
+    "alternates": []
+  },
+  "2021|XH": {
+    "keySha256": "7fa8fe5d5a43ce82be853cfc25cea4f6cf9e65611ec3a94b7931e3fbc9ce04c8",
+    "questions": 390,
+    "sections": {
+      "XH-C1 · GA": 10,
+      "XH-C1 · XH-B1": 15,
+      "XH-C1": 40,
+      "XH-C2 · GA": 10,
+      "XH-C2 · XH-B1": 15,
+      "XH-C2": 40,
+      "XH-C3 · GA": 10,
+      "XH-C3 · XH-B1": 15,
+      "XH-C3": 40,
+      "XH-C4 · GA": 10,
+      "XH-C4 · XH-B1": 15,
+      "XH-C4": 40,
+      "XH-C5 · GA": 10,
+      "XH-C5 · XH-B1": 15,
+      "XH-C5": 40,
+      "XH-C6 · GA": 10,
+      "XH-C6 · XH-B1": 15,
+      "XH-C6": 40
+    },
+    "marks": {
+      "XH-C1 · GA": 15,
+      "XH-C1 · XH-B1": 25,
+      "XH-C1": 60,
+      "XH-C2 · GA": 15,
+      "XH-C2 · XH-B1": 25,
+      "XH-C2": 60,
+      "XH-C3 · GA": 15,
+      "XH-C3 · XH-B1": 25,
+      "XH-C3": 60,
+      "XH-C4 · GA": 15,
+      "XH-C4 · XH-B1": 25,
+      "XH-C4": 60,
+      "XH-C5 · GA": 15,
+      "XH-C5 · XH-B1": 25,
+      "XH-C5": 60,
+      "XH-C6 · GA": 15,
+      "XH-C6 · XH-B1": 25,
+      "XH-C6": 60
+    },
+    "allCredit": [
+      [
+        "XH-C2",
+        "11"
+      ]
+    ],
+    "alternates": [
+      [
+        "XH-C4",
+        "37"
+      ]
+    ]
+  },
+  "2021|XL": {
+    "keySha256": "7d656863d9dd009a6172e79e432aa095c6db908496d664f6966680b0b7eb0cb8",
+    "questions": 125,
+    "sections": {
+      "GA": 10,
+      "XL-P": 15,
+      "XL-Q": 20,
+      "XL-R": 20,
+      "XL-S": 20,
+      "XL-T": 20,
+      "XL-U": 20
+    },
+    "marks": {
+      "GA": 15,
+      "XL-P": 25,
+      "XL-Q": 30,
+      "XL-R": 30,
+      "XL-S": 30,
+      "XL-T": 30,
+      "XL-U": 30
+    },
+    "allCredit": [
+      [
+        "XL-Q",
+        "6"
+      ]
+    ],
+    "alternates": [
+      [
+        "XL-R",
+        "10"
+      ]
+    ]
+  }
+}

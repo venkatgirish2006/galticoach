@@ -94,7 +94,11 @@
       const go=document.createElement('button');
       go.type='button';go.className='archive-practise';go.textContent=window.GaltiOfficialKeys?.[row.year+'|'+row.code]?.length?'Practise this paper':'Study this paper';
       go.addEventListener('click',()=>window.GaltiGate.openEdition(row.year,row.code));
-      links.append(go);
+      const mock = document.createElement('button');
+      mock.type='button';mock.className='archive-practise';mock.textContent='Timed mock';
+      mock.setAttribute('aria-label','Timed mock, ' + row.code + ', ' + row.year);
+      mock.addEventListener('click',()=>window.GaltiGate.openMock(row.year,row.code));
+      links.append(go,mock);
       item.append(info,links);list.append(item);
     }
     get('archive-more').hidden=matching.length<=limit;
@@ -103,7 +107,7 @@
       p.className='archive-empty';
       if(sel==='RA') {
         p.append('Robotics and Automation is new for GATE 2027. IIT Madras provides an official sample paper. ',
-          link('Open sample PDF','https://gate2027.iitm.ac.in/static/doc/sample-question-paper/RoboticsAutomation-SampleQP.pdf',''));
+          link('GATE downloads','https://gate2027.iitm.ac.in/download',''));
       } else {
         p.textContent='The official index has no paper for this combination. Try another year or check the subject bundle.';
       }

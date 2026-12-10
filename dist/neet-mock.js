@@ -63,7 +63,7 @@
   if (typeof window === 'undefined') return;
   window.GaltiNeetMock = {mount};
 
-  function mount({container, editions, showDocument, hideDocument}) {
+  function mount({container, editions, showDocument, hideDocument, onQuestion, onTick}) {
     const papers = editions.filter(validPaper);
     const byId = new Map(papers.map(ed => [ed.id,ed]));
     const storageKey = 'galticoach.neet.mock.v1';
@@ -93,7 +93,9 @@
       const ed = byId.get(attempt.id);
       if (expire(attempt,ed,Date.now())) { confirming = false; save(); render(); return; }
       const timer = by('time');
-      if (timer) timer.textContent = formatTime(deadline(attempt,ed) - Date.now());
+      const remaining=formatTime(deadline(attempt,ed) - Date.now());
+      if (timer) timer.textContent = remaining;
+      onTick?.(remaining);
     }
     function writable() {
       tick();
@@ -101,7 +103,7 @@
     }
     function setReader(ed,page,focus) {
       const identity = ed.id + '/' + page;
-      if (readerAt !== identity || focus) showDocument(ed,page);
+      if (readerAt !== identity || focus) showDocument(ed,page,focus);
       readerAt = identity;
       if (focus) document.getElementById('neet-document-title')?.focus();
     }
@@ -278,10 +280,15 @@
     function render() {
       clearIntervalIfNeeded();
       if (!active) return;
-      if (!attempt) { setup(); return; }
+      if (!attempt) { onQuestion?.(null); setup(); return; }
       const ed = byId.get(attempt.id);
       if (expire(attempt,ed,Date.now())) { confirming=false; save(); }
-      if (attempt.finished!==null) results(ed); else taking(ed);
+      const review=attempt.finished!==null;
+      onQuestion?.({
+        id:ed.id+'/'+attempt.index+'/'+(review?'review':'mock'),edition:ed,page:ed.mock.pages[attempt.index],
+        number:attempt.index+1,review,showAnswers:review
+      });
+      if (review) results(ed); else taking(ed);
     }
     function activate() { active=true; render(); }
     function deactivate() { active=false; readerAt=''; clearIntervalIfNeeded(); }

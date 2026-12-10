@@ -81,6 +81,10 @@
   const paper=get('gate-paper'), year=get('gate-year'), edition=get('gate-edition'), section=get('gate-section'), mode=get('gate-mode');
   const keyStore='galticoach.past-test.2027.v2';
   let session=null, localURL='', localEdition='', paperService='', checkingService=true, selectedTopic='';
+  const mockModel = window.GaltiGateMockModel;
+  const gatePanel = get('gate-panel');
+  const smallScreen=window.matchMedia('(max-width:800px)');
+  let mockMode = false, mockQuestion = null, mockRunner, choiceEdition = null, practiceSelection = null;
   const subjectNames={...papers,TF:'Textile Engineering and Fibre Science (historic paper)'};
   for(const code of Object.keys(subjectNames).sort()) paper.add(option(code+' · '+subjectNames[code],code));
   paper.value='CS';
@@ -111,13 +115,16 @@
   }
   function pageOf(q,row=sourceRow()) {
     const map=row && pages[editionId(row)] || {};
-    return q ? map[idOf(q)]||map[q.n]||null : null;
+    if (!q) return null;
+    const exact = window.GaltiGateMockPages?.[editionId(row)]?.[idOf(q)];
+    return q.page || exact || map[idOf(q)] || map[q.n] || null;
   }
-  function setDocument(q) {
-    const row=q && session ? rowAt(session.position) : sourceRow();
+  function setDocument(q, chosenRow) {
+    const row=chosenRow || (q && session && !mockMode ? rowAt(session.position) : sourceRow());
+    get('gate-open-key').hidden = mockMode && !get('gate-mock-session').hidden && !mockRunner?.isFinished();
     const pg=pageOf(q,row);
     get('gate-document').hidden=!row;
-    if (!q && mode.value==='frequent' && !session) {
+    if (!mockMode && !q && mode.value==='frequent' && !session) {
       window.GaltiPaperViewer.clear();
       return;
     }
@@ -130,7 +137,10 @@
     get('gate-download-pdf').target=paperService?'_self':'_blank';
     get('gate-download-pdf').download='GATE-'+row.year+'-'+row.code+'-paper.pdf';
     get('gate-download-pdf').textContent=paperService?'Download PDF':'Save from official PDF';
-    if(get('gate-panel').hidden) return;
+    if (gatePanel.hidden) return;
+    if (mockMode && gatePanel.classList.contains('mock-setup') && !gatePanel.classList.contains('preview-open') && smallScreen.matches) {
+      window.GaltiPaperViewer.clear();return;
+    }
     const source = localURL && localEdition===editionId(row) ? localURL : (paperService ? filePath(row,'paper') : '');
     if (source) window.GaltiPaperViewer.show(source,pg || 1);
     else {
@@ -152,7 +162,14 @@
   function changeYear(preferred) {
     clearLocal();
     const rows=papersData.filter(r=>r.code.slice(0,2)===paper.value && String(r.year)===year.value);
-    pickOptions(edition,rows.map(r=>[editionId(r),r.code+' · '+r.title]),preferred);
+    pickOptions(edition,rows.map(r=>{
+      let label=r.code+' · '+r.title;
+      if (mockMode) {
+        const track=r.title.split(' - ').at(-1);
+        label=track!==r.title ? track+' ('+r.code+')' : r.code;
+      }
+      return [editionId(r),label];
+    }),preferred);
     changeEdition();
   }
   function changeEdition(preferSection) {
@@ -165,8 +182,14 @@
     setDocument(null);
   }
   function setView(view) {
-    get('gate-panel').classList.toggle('browsing-topics',view==='setup' && mode.value==='frequent');
-    for(const item of ['setup','session','results']) get('gate-'+item).hidden=item!==view;
+    gatePanel.classList.toggle('browsing-topics',!mockMode && view==='setup' && mode.value==='frequent');
+    if(!gatePanel.hidden)get('page-title').textContent=mockMode?'GATE mock tests':'GATE practice';
+    if(view!=='mock-session')get('gate-document-title').textContent='Official question paper';
+    gatePanel.classList.toggle('mock-running',view==='mock-session');
+    gatePanel.classList.toggle('mock-setup',mockMode && view==='setup');
+    get('gate-mock-activity').setAttribute('aria-pressed',String(mockMode));
+    get('gate-practice-activity').setAttribute('aria-pressed',String(!mockMode));
+    for(const item of ['setup','session','results','mock-session']) get('gate-'+item).hidden=item!==view;
   }
   function save() {
     try { if(session) sessionStorage.setItem(keyStore,JSON.stringify(session));else sessionStorage.removeItem(keyStore); } catch {}
@@ -228,6 +251,10 @@
   function updateSetup() {
     const row=sourceRow(), qs=filteredQs(), info=get('gate-focus-info');
     info.replaceChildren();
+    if (mockMode) { updateMockSetup(row); return; }
+    get('gate-mock-format').hidden=true; get('gate-mock-choices').hidden=true;
+    mode.parentElement.hidden=false;
+    get('gate-setup-intro').textContent='Choose a paper and check your answers against its published key.';
     const frequent=mode.value==='frequent';
     get('gate-panel').classList.toggle('browsing-topics',frequent && !get('gate-setup').hidden);
     get('gate-setup-title').textContent=frequent?'Frequently asked GATE topics':'Practise a past paper';
@@ -244,7 +271,7 @@
     let message;
     if(!row){
       message=paper.value==='RA'?'Robotics and Automation starts in 2027. A previous GATE RA paper is not yet available.':'There is no previous exam for this paper in the indexed years.';
-      if(paper.value==='RA')info.append(makeLink('Open the official RA sample paper','https://gate2027.iitm.ac.in/static/doc/sample-question-paper/RoboticsAutomation-SampleQP.pdf'));
+      if(paper.value==='RA')info.append(makeLink('Official GATE downloads','https://gate2027.iitm.ac.in/download'));
     } else if(!qs.length) {
       message='This original paper is available to read and download. Automatic marking is unavailable for this edition.';
     } else if(mode.value==='focus'){
@@ -324,7 +351,161 @@
     if(!session||session.responses.length!==session.position)return;
     session.responses.push(response);save();renderQuestion();get('gate-next').focus({preventScroll:true});
   }
+  function mockConfig() {
+    return {edition:edition.value, choices:[...get('gate-mock-choices').querySelectorAll('select')].map(el=>el.value)};
+  }
+  function resolveMock(config) {
+    if (!config || !Array.isArray(config.choices)) return null;
+    const row=papersData.find(r=>editionId(r)===config.edition);
+    if (!row) return null;
+    const plan=mockModel?.paper(config.edition,config.choices);
+    if (!plan) return null;
+    const opts=mockModel.options(config.edition).choices;
+    const names=config.choices.map(id=>opts.find(opt=>opt.id===id)?.label).filter(Boolean);
+    const title=['GATE '+row.year+' · '+row.code,...names].join(' · ');
+    const combinedKey=row.year===2022 && ['CE','XH'].includes(row.code);
+    const keyPages={'CE-1':44,'CE-2':87,'XH-C1':43,'XH-C2':89,'XH-C3':135,'XH-C4':178,'XH-C5':216,'XH-C6':259};
+    const keyPage=combinedKey ? keyPages[config.choices[0]] : null;
+    return {...plan,title,paperUrl:openPaperURL(row),keyUrl:sameFile(keyPage,combinedKey?'paper':'key',false,row)};
+  }
+  function mockChoices(row) {
+    const box=get('gate-mock-choices'), id=row && editionId(row);
+    if (choiceEdition!==id) {
+      box.replaceChildren();choiceEdition=id;
+      const opts=id && mockModel?.options(id);
+      for(let i=0;i<(opts?.choose || 0);i++) {
+        const label=document.createElement('label'), select=document.createElement('select');
+        const name=opts.label || 'Section';
+        label.textContent=opts.choose===1 ? name : 'Optional section '+(i+1);
+        select.id='gate-mock-choice-'+(i+1);
+        select.add(option('Choose…',''));
+        for(const item of opts.choices)select.add(option(item.label,item.id));
+        label.append(select);box.append(label);
+      }
+    }
+    const controls=[...box.querySelectorAll('select')];
+    box.hidden=!controls.length;
+    for (const el of controls) for (const opt of el.options) {
+      opt.disabled=!!opt.value && controls.some(other=>other!==el && other.value===opt.value);
+    }
+    return controls;
+  }
+  function updateMockSetup(row) {
+    const controls=mockChoices(row);
+    year.parentElement.hidden=false;
+    edition.parentElement.hidden=edition.options.length<=1;
+    for(const item of [section,mode])item.parentElement.hidden=true;
+    get('gate-frequent').hidden=get('gate-custom-wrap').hidden=true;
+    get('gate-start').hidden=false;get('gate-coverage').hidden=false;
+    get('gate-setup-title').textContent='Set up your mock';
+    get('gate-setup-intro').hidden=true;
+    get('gate-mock-format').hidden=!row;
+    const ready=row && controls.every(el=>el.value) && resolveMock(mockConfig());
+    const start=get('gate-start');start.disabled=!ready;start.textContent='Start timed mock';
+    const coverage=get('gate-coverage');
+    if (!row) {
+      coverage.textContent=paper.value==='RA'?'Robotics and Automation begins in 2027. Its first previous-year mock will be possible once a paper and final key are published.':'No past paper is available for this branch in the archive.';
+      if (paper.value==='RA') get('gate-focus-info').append(makeLink('Official GATE downloads','https://gate2027.iitm.ac.in/download'));
+    } else if (controls.some(el=>!el.value)) {
+      coverage.textContent=controls.length===1?'Choose your section or session to start.':'Choose two different optional sections. The compulsory questions are included.';
+    } else if (!ready) {
+      coverage.textContent='This selection does not have a complete verified answer key.';
+    } else {
+      coverage.textContent='Your answers save on this device. The timer starts when you begin.';
+    }
+  }
+  const mockPaneKey='galticoach.gate.mock.pane';
+  function previousPane(q,row) {
+    try {
+      const saved=JSON.parse(sessionStorage.getItem(mockPaneKey));
+      if (saved?.edition===editionId(row) && saved.question===idOf(q) && saved.pane==='answers') return 'answers';
+    } catch { /* Storage is optional. */ }
+    return 'paper';
+  }
+  function showMockPane(name,focus=false) {
+    gatePanel.dataset.mockPane=name;
+    if(mockQuestion) {
+      try { sessionStorage.setItem(mockPaneKey,JSON.stringify({edition:editionId(mockQuestion.row),question:idOf(mockQuestion.q),pane:name})); } catch {}
+    }
+    get('gate-show-paper').setAttribute('aria-pressed',String(name==='paper'));
+    get('gate-show-answers').setAttribute('aria-pressed',String(name==='answers'));
+    if (focus && window.matchMedia('(max-width:800px)').matches) {
+      const target=name==='paper'?get('gate-document'):get('gate-mock-question');
+      target?.focus({preventScroll:true});
+      gatePanel.scrollIntoView({block:'start'});
+    }
+  }
+  function showMockQuestion(q,config,{focus=false}={}) {
+    const row=papersData.find(r=>editionId(r)===config.edition);
+    if (!row) return;
+    const changed=!mockQuestion || idOf(mockQuestion.q)!==idOf(q) || mockQuestion.row!==row;
+    mockQuestion={q,row};
+    get('gate-document-title').textContent=q.section+' · Question '+q.n;
+    const finished=mockRunner?.isFinished();
+    if(finished) get('gate-mobile-time').textContent='Review';
+    if(focus) showMockPane('paper',true);
+    else if(changed && !finished) showMockPane(previousPane(q,row));
+    if(finished && !focus) showMockPane('answers');
+    setDocument(q,row);
+  }
+  function startMock() {
+    const config=mockConfig();
+    const replace=mockRunner.hasAttempt() && !mockRunner.isFinished();
+    if (replace && !window.confirm('Starting this paper will replace your unfinished GATE mock and its saved answers. Start this paper?')) return;
+    mockQuestion=null;
+    try { sessionStorage.removeItem(mockPaneKey); } catch {}
+    setView('mock-session');showMockPane('paper');
+    if (!mockRunner.start(config,replace)) {setView('setup');updateSetup();return;}
+    if (window.matchMedia('(max-width:800px)').matches) gatePanel.scrollIntoView({block:'start'});
+    rememberGateRoute('#gate-mock');
+  }
+  function rememberGateRoute(hash) {
+    try { history.replaceState(null,'',hash); } catch { /* The local file view stays usable. */ }
+  }
+  function selectRow(row) {
+    if(!row)return;
+    paper.value=row.code.slice(0,2);changePaper(String(row.year),editionId(row));
+  }
+  function enterMock(row=null) {
+    if(!mockMode) practiceSelection={paper:paper.value,year:year.value,edition:edition.value,section:section.value};
+    mockMode=true;
+    const config=mockRunner.getConfig(), saved=config && papersData.find(r=>editionId(r)===config.edition);
+    const resume=saved && (!row || editionId(row)===config.edition);
+    selectRow(row || saved || sourceRow());
+    setView(resume?'mock-session':'setup');
+    if(resume){mockRunner.activate();}
+    else {mockRunner.deactivate();mockQuestion=null;updateSetup();setDocument(null);}
+  }
+  function leaveMock() {
+    mockRunner.deactivate();mockMode=false;mockQuestion=null;
+    if(practiceSelection) {
+      paper.value=practiceSelection.paper;changePaper(practiceSelection.year,practiceSelection.edition);
+      section.value=practiceSelection.section;
+    }
+    if(session && session.position<session.ids.length) renderQuestion();
+    else if(session) finish();
+    else {setView('setup');updateSetup();setDocument(null);}
+  }
+  mockRunner=window.GaltiGateMock.mount({
+    container:get('gate-mock-session'),resolveAttempt:resolveMock,showQuestion:showMockQuestion,
+    onExit:()=>{mockQuestion=null;setView('setup');updateSetup();setDocument(null);},
+    onTick:text=>{get('gate-mobile-time').textContent=text;}
+  });
+  get('gate-preview-toggle').addEventListener('click',()=>{
+    const open=gatePanel.classList.toggle('preview-open'), toggle=get('gate-preview-toggle');
+    toggle.setAttribute('aria-expanded',String(open));
+    toggle.textContent=open?'Hide paper preview':'Preview question paper';
+    refreshDocument();if(open)get('gate-document').focus();
+  });
+  smallScreen.addEventListener('change',()=>{if(mockMode && !gatePanel.hidden)refreshDocument();});
+  get('gate-mock-choices').addEventListener('change',updateSetup);
+  get('gate-show-paper').addEventListener('click',()=>showMockPane('paper',true));
+  get('gate-show-answers').addEventListener('click',()=>showMockPane('answers',true));
+  get('gate-mock-activity').addEventListener('click',()=>{if(!mockMode)enterMock();rememberGateRoute('#gate-mock');});
+  get('gate-practice-activity').addEventListener('click',()=>{if(mockMode)leaveMock();rememberGateRoute('#gate');});
+
   get('gate-start').addEventListener('click',()=>{
+    if(mockMode){ startMock(); return; }
     const selected=selectedSet();if(!selected.length)return;
     session={edition:edition.value,section:section.value,mode:mode.value,ids:selected.map(idOf),position:0,responses:[]};
     save();renderQuestion();get('gate-question').focus();
@@ -362,10 +543,18 @@
     if((await file.slice(0,5).text())!=='%PDF-') {e.target.setCustomValidity('Choose a PDF file.');e.target.reportValidity();e.target.setCustomValidity('');return;}
     if(localURL)URL.revokeObjectURL(localURL);
     localURL=URL.createObjectURL(file);
-    localEdition=session && session.position<session.ids.length ? sessionEdition(session,session.position) : edition.value;
-    setDocument(session&&session.position<session.ids.length?currentQ():null);
+    localEdition=mockMode ? edition.value : session && session.position<session.ids.length ? sessionEdition(session,session.position) : edition.value;
+    refreshDocument();
   });
-  new MutationObserver(()=>{if(!get('gate-panel').hidden)setDocument(session&&session.position<session.ids.length?currentQ():null);}).observe(get('gate-panel'),{attributes:true,attributeFilter:['hidden']});
+  function refreshDocument() {
+    if(mockMode) setDocument(mockQuestion?.q,mockQuestion?.row);
+    else setDocument(session&&session.position<session.ids.length?currentQ():null);
+  }
+  new MutationObserver(()=>{
+    if(gatePanel.hidden){mockRunner.deactivate();return;}
+    if(mockMode && !get('gate-mock-session').hidden)mockRunner.activate();
+    else refreshDocument();
+  }).observe(gatePanel,{attributes:true,attributeFilter:['hidden']});
   function startTopic(refs,topicName) {
     if (!refs.length) return;
     clearLocal();
@@ -379,7 +568,14 @@
   }
   api.practiceReference=(ref,topicName)=>startTopic([ref],topicName);
   api.practiceTopic=(topic,code,options)=>startTopic(window.GaltiFrequentSet.select(topic,code,keys,options),topic.topic);
+  api.openMock=(y,code)=>{
+    const row=papersData.find(r=>r.year===y && r.code===code);if(!row)return;
+    get('gate-tab').click();rememberGateRoute('#gate-mock');enterMock(row);
+    if(get('gate-mock-session').hidden)paper.focus();
+  };
   api.openEdition=(y,code)=>{
+    if(mockMode)leaveMock();
+    rememberGateRoute('#gate');
     const row=papersData.find(r=>r.year===y&&r.code===code);if(!row)return;
     session=null;save();paper.value=code.slice(0,2);changePaper(String(y),editionId(row));
     if(!selectedSet().length && allQs().length)mode.value='beginner';
@@ -405,6 +601,8 @@
     }
   }catch{session=null;setView('setup');}
   function openPracticeLink() {
+    if(location.hash==='#gate-mock') {enterMock();return;}
+    if(mockMode && ['#gate','#gate-beginner','#gate-frequent'].includes(location.hash)) leaveMock();
     const target={'#gate-beginner':'beginner','#gate-frequent':'frequent'}[location.hash];
     if(target && !session) {
       mode.value=target;
@@ -431,9 +629,11 @@
       }
     }
     checkingService=false;
-    if (!session) updateSetup();
+    if (mockMode) {
+      if (get('gate-mock-session').hidden) updateSetup();
+    } else if (!session) updateSetup();
     else if (session.position===session.ids.length) finish();
-    setDocument(session&&session.position<session.ids.length?currentQ():null);
+    refreshDocument();
     window.dispatchEvent(new Event('gate-paper-service-ready'));
   }
   checkPaperService();

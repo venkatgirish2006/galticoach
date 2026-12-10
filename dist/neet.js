@@ -79,6 +79,11 @@
         <button type="button" id="neet-practice-tab" aria-pressed="false">Beginner tests</button>
         <button type="button" id="neet-mock-tab" aria-pressed="false">Mock test</button>
       </div>
+      <div class="gate-mobile-switch neet-mobile-switch" role="group" aria-label="NEET test view">
+        <button id="neet-show-paper" type="button" aria-controls="neet-document" aria-pressed="false">Question paper</button>
+        <button id="neet-show-answers" type="button" aria-pressed="true">Answer sheet</button>
+        <span id="neet-mobile-time" aria-label="Time remaining"></span>
+      </div>
       <div class="neet-grid">
         <section id="neet-library" class="panel neet-card">
           <h2>Previous NEET-UG papers</h2>
@@ -154,6 +159,47 @@
     const storageKey = 'galticoach.neet.practice.v1';
     let view = 'library', test = null, libraryPreview = false, subjectTopics = [];
     let doc = null, displayPage = 1, localId = '', localUrl = '';
+    let phoneQuestion = null;
+    const smallScreen = window.matchMedia('(max-width:800px)');
+    function phonePane(name, focus=false) {
+      if (!phoneQuestion) return;
+      panel.dataset.neetPane = name;
+      get('neet-show-paper').setAttribute('aria-pressed',String(name==='paper'));
+      get('neet-show-answers').setAttribute('aria-pressed',String(name==='answers'));
+      if (focus && smallScreen.matches) {
+        const target = name === 'paper' ? 'neet-document-title' : view === 'mock' ? 'neet-mock-question' : 'neet-question-title';
+        get(target)?.focus({preventScroll:true});
+        panel.querySelector('.neet-mobile-switch').scrollIntoView({block:'start'});
+      }
+    }
+    function documentLabel(ed,page) {
+      const active = phoneQuestion?.edition.id===ed.id && phoneQuestion.page===page;
+      get('neet-document-label').textContent = ed.year + ' · Booklet ' + ed.code +
+        (active ? ' · Q' + phoneQuestion.number : '') + ' · PDF page ' + page;
+    }
+    function phoneTest(next) {
+      const previous = phoneQuestion;
+      const changed = next?.id !== previous?.id;
+      phoneQuestion = next;
+      panel.classList.toggle('neet-phone-test',!!next);
+      get('neet-show-answers').setAttribute('aria-controls',view==='mock'?'neet-mock':'neet-practice');
+      if (!next) {
+        delete panel.dataset.neetPane;
+        get('neet-mobile-time').textContent='';
+      } else if (changed) {
+        phonePane(next.showAnswers?'answers':'paper');
+        documentLabel(next.edition,next.page);
+        get('neet-mobile-time').textContent=next.review?'Review':'';
+        if (previous && smallScreen.matches && !panel.hidden) panel.querySelector('.neet-mobile-switch').scrollIntoView({block:'start'});
+      }
+    }
+    get('neet-show-paper').addEventListener('click',() => {
+      if (!phoneQuestion) return;
+      phonePane('paper');
+      showDocument(phoneQuestion.edition,phoneQuestion.page);
+      phonePane('paper',true);
+    });
+    get('neet-show-answers').addEventListener('click',() => phonePane('answers',true));
     const year = get('neet-library-year'), editionSelect = get('neet-library-edition');
     const subject = get('neet-subject'), topicSelect = get('neet-topic'), mode = get('neet-test-mode');
     get('neet-library-coverage').textContent = editions.length ?
@@ -254,11 +300,12 @@
       window.GaltiNeetReader?.clear();
       doc = null;
     }
-    function showDocument(ed, page) {
+    function showDocument(ed, page, focus=false) {
       if (!ed || panel.hidden) return;
+      if (focus && phoneQuestion) phonePane('paper');
       if (localId && localId !== ed.id) releaseLocal();
       doc = ed; displayPage = page;
-      get('neet-document-label').textContent = ed.year + ' · Booklet ' + ed.code + ' · PDF page ' + page;
+      documentLabel(ed,page);
       get('neet-document').hidden = false; panel.classList.add('neet-with-document');
       get('neet-file-label').textContent = 'Choose the ' + ed.year + ' ' + ed.code + ' booklet from your device';
       get('neet-back-to-answer').hidden = view === 'mock' ? !get('neet-mock-question') :
@@ -330,22 +377,25 @@
       get('neet-setup').hidden = !!test;
       get('neet-attempt').hidden = !test || isResult;
       get('neet-result').hidden = !isResult;
-      if (!test) { hideDocument(); return; }
-      if (isResult) { renderResults(); return; }
+      if (!test) { phoneTest(null); hideDocument(); return; }
+      if (isResult) { phoneTest(null); renderResults(); return; }
       const container = get('neet-attempt'); container.replaceChildren();
       const ref = refs.get(test.ids[test.position]), q = ref.question;
       container.append(node('p',(test.position+1) + ' of ' + test.ids.length + ' · ' + q.subject + ' · ' + q.topic,'neet-progress'));
       const title=node('h2','Question ' + q.n + ' · ' + ref.edition.year + ' ' + ref.edition.code);
       title.tabIndex=-1; title.id='neet-question-title'; container.append(title);
       const guided=test.mode==='guided', content=questionFor(ref,test.mode);
+      const answered=test.responses.length>test.position;
+      phoneTest(guided ? null : {id:'practice/'+questionId(ref),edition:ref.edition,page:q.page,number:q.n,showAnswers:answered});
       if (guided) {
         title.textContent='GaltiCoach practice';
         container.append(node('p','Topic reference: ' + shortRef(ref),'neet-note'));
       }
       if (content.prompt) container.append(node('p',content.prompt,'neet-intro'));
       const jump=button((guided?'Read topic reference on PDF page ':'Read question on PDF page ') + q.page,()=>{
-        showDocument(ref.edition,q.page);get('neet-document-title').focus();
+        showDocument(ref.edition,q.page,true);get('neet-document-title').focus();
       },'text-button');
+      if (!guided) jump.classList.add('neet-question-link');
       container.append(jump);
       const locked = test.responses.length > test.position;
       const field = node('fieldset',undefined,'neet-options');
@@ -404,8 +454,12 @@
       });
       box.append(list,button('Choose another test',leaveTest,'primary-button'));
     }
-    const mock = window.GaltiNeetMock?.mount({container:get('neet-mock'), editions, showDocument, hideDocument});
+    const mock = window.GaltiNeetMock?.mount({
+      container:get('neet-mock'), editions, showDocument, hideDocument,
+      onQuestion:phoneTest, onTick:time=>{ get('neet-mobile-time').textContent=time; }
+    });
     function setView(nextView) {
+      if (view!==nextView) phoneTest(null);
       view=nextView;
       get('neet-library-tab').setAttribute('aria-pressed',String(view==='library'));
       get('neet-practice-tab').setAttribute('aria-pressed',String(view==='practice'));

@@ -24,6 +24,12 @@ Open **NEET prep**. **Past papers** lists booklets by year, language and code. T
 
 **Mock test** uses a complete 180-question booklet, its exam order and the matching final key. The selected mock runs for three hours. The question palette lets you move between questions and return to flagged answers before submitting.
 
+## Take a timed GATE mock
+
+Open **GATE prep → Timed mock**, then choose your branch, year and edition. For papers with electives or combined sessions, select the sections you would sit. The 201 paper editions from 2021–2026 support 413 valid combinations. Each timed mock has 65 original questions, three hours and 100 available marks. Robotics and Automation joins GATE in 2027 and has no historical edition in this archive.
+
+On a phone, **Question paper** opens the original PDF at the numbered question. **Answer sheet** returns to the choices or numerical entry. The clock stays visible in either view. Responses and review flags are saved in the browser. Submit early or let the timer expire to see raw marks and check the final key.
+
 ## Write a GATE test
 
 Open **GATE prep** and choose a paper code, exam year, edition and section. The 2027 catalogue has 30 papers. Robotics and Automation is new in 2027, so its entry links to IIT Madras’s sample. Earlier Textile Engineering papers remain accessible under TF.
@@ -34,7 +40,7 @@ Open **GATE prep** and choose a paper code, exam year, edition and section. The 
 - **Build my own test** lets you pick questions by number or enter a range such as `12, 18-20, 41`. For papers with duplicate numbering, select the intended session or section.
 - **Full verified set** uses the verified keys for the selected section or edition. Scores reflect the questions in that practice set. Review your responses and the published key after the attempt.
 
-Use **Past papers** to filter 201 original editions from 2021–2026. The built-in reader displays the original pages, including scanned papers. Use Previous, Next, a page number or Zoom to navigate. For pages with extractable text, expand **Read page as text** for a larger, wrapping version. During a test, the reader opens the page containing the current question when its position is known. **Download PDF** saves the selected paper. **Practise this paper** opens its matching questions and answer key in GATE prep. For earlier years the official archive also provides subject ZIP files. Missing or ambiguous key entries and marks-to-all rows are left out of automatic grading. Many 2021 keys are scans, so only individually checked questions are gradable in that year. See [the source and scoring notes](data/GATE.md).
+Use **Past papers** to filter 201 original editions from 2021–2026. The built-in reader displays the original pages, including scanned papers. Use Previous, Next, a page number or Zoom to navigate. For pages with extractable text, expand **Read page as text** for a larger, wrapping version. During a test, the reader opens the page containing the current question when its position is known. **Download PDF** saves the selected paper. **Practise this paper** opens its matching questions and answer key in GATE prep. For earlier years the official archive also provides subject ZIP files. The shorter practice modes use their original verified key subset. The timed mocks include the complete scoring records, including the scanned 2021 keys and marks-to-all questions. See [the source and scoring notes](data/GATE.md).
 
 ## Scan and solve
 

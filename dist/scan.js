@@ -74,9 +74,9 @@
     const neet = tab.id === 'neet-tab';
     const past = tab === tabs[3];
     const gate = tab === tabs[2] || past;
-    byId('page-title').textContent = neet ? 'NEET-UG practice' : past ? 'Past papers' : gate ? 'GATE practice' : 'Study workspace';
+    byId('page-title').textContent = neet ? 'NEET-UG practice' : past ? 'Past papers' : gate ? (byId('gate-mock-activity')?.getAttribute('aria-pressed')==='true'?'GATE mock tests':'GATE practice') : 'Study workspace';
     byId('study-band').textContent = neet ? 'Medical entrance practice' : gate ? 'Engineering entrance practice' : 'Class 9 to Inter 2';
-    byId('activity-intro').textContent = neet ? 'Choose a past paper, or practise a topic that appeared in more than one exam year.' : past ? 'Find previous GATE papers and answer keys for your chosen subject.' : gate ? 'Practise with actual questions from past GATE papers and check your answers against the official key.' :
+    byId('activity-intro').textContent = neet ? 'Choose a past paper, or practise a topic that appeared in more than one exam year.' : past ? 'Find previous GATE papers and answer keys for your chosen subject.' : gate ? 'Choose a previous paper for a timed mock or practise individual questions.' :
       'Scan a maths or science question from your paper. Explore school topics, Inter BiPC and NEET-style practice.';
     drawSketch(neet ? 'biology' : gate ? 'gate' : practice ? 'maths' : subject);
     if (tab !== tabs[0]) {
@@ -396,7 +396,7 @@
     const savedTab = sessionStorage.getItem(tabStorageKey);
     initialTab = tabs.find(tab => tab.id === savedTab) || tabs[0];
   } catch { /* The first visit opens the scan workspace. */ }
-  const routes = {'#neet': 'neet-tab', '#neet-papers': 'neet-tab', '#neet-beginner': 'neet-tab', '#neet-mock': 'neet-tab', '#gate': 'gate-tab', '#gate-beginner': 'gate-tab', '#gate-frequent': 'gate-tab', '#past-papers': 'past-tab', '#scan': 'scan-tab', '#algebra': 'practice-tab'};
+  const routes = {'#neet': 'neet-tab', '#neet-papers': 'neet-tab', '#neet-beginner': 'neet-tab', '#neet-mock': 'neet-tab', '#gate': 'gate-tab', '#gate-mock': 'gate-tab', '#gate-beginner': 'gate-tab', '#gate-frequent': 'gate-tab', '#past-papers': 'past-tab', '#scan': 'scan-tab', '#algebra': 'practice-tab'};
   switchTab(byId(routes[location.hash]) || initialTab);
   window.addEventListener('hashchange', () => {
     const destination = byId(routes[location.hash]);

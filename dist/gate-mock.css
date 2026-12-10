@@ -1,0 +1,47 @@
+#gate-mock-session { min-width: 0; }
+.gate-mock-head, .gate-mock-actions { display: flex; align-items: baseline; flex-wrap: wrap; gap: .5rem 1rem; }
+.gate-mock-head { justify-content: space-between; }
+.gate-mock-clock, .gate-mock-note { color: var(--muted); font-size: .9rem; }
+.gate-mock-clock strong { display: block; font-variant-numeric: tabular-nums; font-size: 1.25rem; color: var(--deep-plum); }
+#gate-mock-title, #gate-mock-count { margin: .5rem 0; }
+#gate-mock-question { margin-top: 1rem; }
+#gate-mock-meta, #gate-mock-read { margin-top: .35rem; }
+#gate-mock-options { margin: 1rem 0 .5rem; }
+#gate-mock-options fieldset { margin: 0; padding: .55rem .8rem; border: 1px solid var(--line); border-radius: .6rem; }
+#gate-mock-options label { display: flex; align-items: center; gap: .55rem; margin: 0; padding: .5rem .15rem; }
+#gate-mock-options input[type="radio"], #gate-mock-options input[type="checkbox"] { width: auto; margin: 0; accent-color: var(--plum); }
+#gate-mock-nat { width: min(100%,18rem); min-height: 2.6rem; padding: .4rem .6rem; font: inherit; color: var(--ink); border: 1px solid var(--line); border-radius: .4rem; }
+#gate-mock-nat[aria-invalid="true"] { border-color: #9c471f; }
+.gate-mock-actions { margin: .8rem 0; }
+#gate-mock-jump { margin: 1rem 0; }
+#gate-mock-jump summary { color: var(--plum); font-weight: 600; cursor: pointer; }
+#gate-mock-palette { margin-top: .55rem; max-height: min(19rem,50vh); overflow-y: auto; padding: .2rem; }
+#gate-mock-palette p { margin: .45rem 0; font-weight: 650; }
+.gate-mock-palette-grid { display: grid; grid-template-columns: repeat(auto-fill,minmax(2.7rem,1fr)); gap: .4rem; }
+.gate-mock-palette-grid button { min-height: 2.55rem; position: relative; padding: .3rem; font: inherit; border: 1px solid var(--line); border-radius: 6px; color: var(--ink); background: white; cursor: pointer; }
+.gate-mock-palette-grid button:is([data-status="Answered"],[data-status="Correct"],[data-status="Full credit"]) { background: #e7f5ed; color: #28573c; border-color: #a4cab1; }
+.gate-mock-palette-grid button[data-status="Incorrect"] { background: #f9ece9; color: #743e32; }
+.gate-mock-palette-grid button[aria-current="true"] { box-shadow: inset 0 0 0 2px var(--plum); font-weight: 700; }
+.gate-mock-palette-grid button.is-flagged::after { content: ''; position: absolute; top: .15rem; right: .15rem; width: .45rem; height: .45rem; background: #905014; border-radius: 100%; }
+#gate-mock-confirm, .gate-mock-feedback { padding: .75rem; border-left: 3px solid var(--plum); background: #f6f2f8; }
+#gate-mock-confirm p, .gate-mock-feedback p { margin: .35rem 0; }
+#gate-mock-confirm button { margin: .5rem .55rem 0 0; }
+#gate-mock-saved, .gate-mock-feedback { margin: .75rem 0; }
+#gate-mock-score { font-size: 1.6rem; font-weight: 700; color: var(--deep-plum); }
+#gate-mock-question, #gate-mock-score { scroll-margin-block-start: calc(var(--gate-mock-sticky-offset,0px) + 4.5rem); }
+#gate-mock-session :is(button, summary, a):focus-visible, #gate-mock-options label:has(input:focus-visible) { outline: 2px solid var(--plum); outline-offset: 2px; }
+#gate-mock-options .gate-mock-choice-grid { display: grid; gap: .35rem; grid-template-columns: repeat(2,minmax(0,1fr)); }
+#gate-mock-options .gate-mock-choice-grid label { min-height: 44px; padding: .4rem .65rem; cursor: pointer; border: 1px solid var(--line); border-radius: .45rem; }
+#gate-mock-options .gate-mock-choice-grid label:has(input:checked) { background: #f2edf7; border-color: var(--plum); }
+@media (max-width:800px) {
+  .gate-mock-head { position: sticky; top: var(--gate-mock-sticky-offset,0px); z-index: 2; align-items: center; padding: .35rem 0; background: white; border-bottom: 1px solid var(--line); }
+  .gate-mock-head h2 { margin: 0; font-size: clamp(1.05rem,4.7vw,1.35rem); }
+  .gate-mock-clock { text-align: end; font-size: .8rem; }
+  .gate-mock-clock strong { font-size: 1.1rem; }
+  #gate-mock-session :is(button,summary), #gate-mock-nat { min-height: 44px; }
+  #gate-mock-jump summary { align-content: center; }
+  .gate-mock-actions { gap: .35rem .85rem; margin: .45rem 0; }
+  #gate-mock-palette { overscroll-behavior: contain; }
+  .gate-mock-palette-grid { grid-template-columns: repeat(auto-fill,minmax(44px,1fr)); }
+  #gate-mock-session :is(h2,h3,p), #gate-mock-sources a { overflow-wrap: anywhere; }
+}

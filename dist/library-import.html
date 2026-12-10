@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Official PDF library · GaltiCoach</title>
+  <link rel="stylesheet" href="/styles.css"><script defer src="/library-import.js"></script>
+</head>
+<body><main class="workspace"><section class="panel">
+  <h1>Import official GATE PDFs</h1>
+  <p>Choose the verified archive files. Each file must match the published edition’s recorded checksum before it is saved.</p>
+  <label for="pdf-files">Official paper and answer-key files</label>
+  <input id="pdf-files" type="file" multiple accept=".pdf,application/pdf">
+  <details><summary>Files still needed in the library</summary><pre id="needed-files">Loading…</pre></details>
+  <p id="import-status" role="status">Choose files to begin.</p>
+  <ul id="import-errors"></ul>
+  <a href="/#past-papers">Open the paper library</a>
+</section></main></body></html>

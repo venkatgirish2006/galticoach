@@ -1,0 +1,1110 @@
+{
+  "AE": {
+    "sha256": "63addc6ff46670471757435d90c1bff401be4dd6da1e1da6c9b467aa6f0c035a",
+    "review": "Page 1, subject section after General Aptitude. Printed Q. 1–5 (the 2021 printed subject numbering restarts at 1).",
+    "rows": [
+      {
+        "n": "1",
+        "section": "AE",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "D"
+      },
+      {
+        "n": "2",
+        "section": "AE",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "B"
+      },
+      {
+        "n": "3",
+        "section": "AE",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "B"
+      },
+      {
+        "n": "4",
+        "section": "AE",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "A"
+      },
+      {
+        "n": "5",
+        "section": "AE",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "B"
+      }
+    ]
+  },
+  "AG": {
+    "sha256": "fcafc37956be97e158c49f1b027ce323df5d8adb2ac1fa9ded7e87eda4d2ad8f",
+    "review": "Page 1, subject section after General Aptitude. Printed Q. 1–5 (the 2021 printed subject numbering restarts at 1).",
+    "rows": [
+      {
+        "n": "1",
+        "section": "AG",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "C"
+      },
+      {
+        "n": "2",
+        "section": "AG",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "B"
+      },
+      {
+        "n": "3",
+        "section": "AG",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "A"
+      },
+      {
+        "n": "4",
+        "section": "AG",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "C"
+      },
+      {
+        "n": "5",
+        "section": "AG",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "B"
+      }
+    ]
+  },
+  "AR": {
+    "sha256": "1b8c8f60ad823a2ee39fad132626984cee42d5d60be81ebba18b7513b1c0f91c",
+    "review": "Page 1, subject section after General Aptitude. Printed Q. 1–5 (the 2021 printed subject numbering restarts at 1).",
+    "rows": [
+      {
+        "n": "1",
+        "section": "AR",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "A"
+      },
+      {
+        "n": "2",
+        "section": "AR",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "A"
+      },
+      {
+        "n": "4",
+        "section": "AR",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "B"
+      },
+      {
+        "n": "5",
+        "section": "AR",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "A"
+      }
+    ]
+  },
+  "BM": {
+    "sha256": "69a46a984a9e9cec4f3a3b157e592e946b2e4b107db495ea2e367e878ce13d98",
+    "review": "Page 1, subject section after General Aptitude. Printed Q. 1–5 (the 2021 printed subject numbering restarts at 1).",
+    "rows": [
+      {
+        "n": "1",
+        "section": "BM",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "A"
+      },
+      {
+        "n": "2",
+        "section": "BM",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "B"
+      },
+      {
+        "n": "3",
+        "section": "BM",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "B"
+      },
+      {
+        "n": "4",
+        "section": "BM",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "A"
+      },
+      {
+        "n": "5",
+        "section": "BM",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "C"
+      }
+    ]
+  },
+  "BT": {
+    "sha256": "5e544cacd045a3f12b624542f8213b93932ebf44faff1cbb3d4fa41b86ad1be6",
+    "review": "Page 1, subject section after General Aptitude. Printed Q. 1–5 (the 2021 printed subject numbering restarts at 1).",
+    "rows": [
+      {
+        "n": "1",
+        "section": "BT",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "D"
+      },
+      {
+        "n": "2",
+        "section": "BT",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "A"
+      },
+      {
+        "n": "3",
+        "section": "BT",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "B"
+      },
+      {
+        "n": "4",
+        "section": "BT",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "A"
+      },
+      {
+        "n": "5",
+        "section": "BT",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "D"
+      }
+    ]
+  },
+  "CE": {
+    "sha256": "4da79125f69bbb2fd99b495e9c5b6dd76746b2c041445c4988e0372cdbe8e5df",
+    "review": "Page 1, subject section after General Aptitude. Printed Q. 1–5 (the 2021 printed subject numbering restarts at 1).",
+    "rows": [
+      {
+        "n": "1",
+        "section": "CE-1 · CE",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "B"
+      },
+      {
+        "n": "2",
+        "section": "CE-1 · CE",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "D"
+      },
+      {
+        "n": "3",
+        "section": "CE-1 · CE",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "D"
+      },
+      {
+        "n": "4",
+        "section": "CE-1 · CE",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "B"
+      },
+      {
+        "n": "5",
+        "section": "CE-1 · CE",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "A"
+      }
+    ]
+  },
+  "CH": {
+    "sha256": "14edd654342e8b715d451f2867f4cf0acb3b9aef084dee9fef39701b36631423",
+    "review": "Page 1, subject section after General Aptitude. Printed Q. 1–5 (the 2021 printed subject numbering restarts at 1).",
+    "rows": [
+      {
+        "n": "1",
+        "section": "CH",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "D"
+      },
+      {
+        "n": "2",
+        "section": "CH",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "B"
+      },
+      {
+        "n": "3",
+        "section": "CH",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "A"
+      },
+      {
+        "n": "4",
+        "section": "CH",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "A"
+      },
+      {
+        "n": "5",
+        "section": "CH",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "B"
+      }
+    ]
+  },
+  "CS": {
+    "sha256": "856c52ae348b6b0583fdb1ee3d7664e9d5752bc50068ca6b33d334b2c453edd4",
+    "review": "Page 1, subject section after General Aptitude. Printed Q. 1–5 (the 2021 printed subject numbering restarts at 1).",
+    "rows": [
+      {
+        "n": "1",
+        "section": "CS-1 · CS",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "C"
+      },
+      {
+        "n": "2",
+        "section": "CS-1 · CS",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "C"
+      },
+      {
+        "n": "3",
+        "section": "CS-1 · CS",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "D"
+      },
+      {
+        "n": "4",
+        "section": "CS-1 · CS",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "C"
+      },
+      {
+        "n": "5",
+        "section": "CS-1 · CS",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "C"
+      }
+    ]
+  },
+  "CY": {
+    "sha256": "919c961fbf93817d23bfc3eb7967230461a2e05c8bc6f1f69754fdf4dbef1468",
+    "review": "Page 1, subject section after General Aptitude. Printed Q. 1–5 (the 2021 printed subject numbering restarts at 1).",
+    "rows": [
+      {
+        "n": "1",
+        "section": "CY",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "C"
+      },
+      {
+        "n": "2",
+        "section": "CY",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "A"
+      },
+      {
+        "n": "3",
+        "section": "CY",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "C"
+      },
+      {
+        "n": "4",
+        "section": "CY",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "A"
+      },
+      {
+        "n": "5",
+        "section": "CY",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "A"
+      }
+    ]
+  },
+  "EC": {
+    "sha256": "e3efdfbe87b7492a3ba5325fc4e615879ba8107057be935bffdf0c98f2bb8fe3",
+    "review": "Page 1, subject section after General Aptitude. Printed Q. 1–5 (the 2021 printed subject numbering restarts at 1).",
+    "rows": [
+      {
+        "n": "1",
+        "section": "EC",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "A"
+      },
+      {
+        "n": "2",
+        "section": "EC",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "B"
+      },
+      {
+        "n": "3",
+        "section": "EC",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "B"
+      },
+      {
+        "n": "4",
+        "section": "EC",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "B"
+      },
+      {
+        "n": "5",
+        "section": "EC",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "C"
+      }
+    ]
+  },
+  "EE": {
+    "sha256": "7e9a81806327d1085206e0873f088f2a2086126f128f1cfa60b016e0f333b151",
+    "review": "Page 1, subject section after General Aptitude. Printed Q. 1–5 (the 2021 printed subject numbering restarts at 1).",
+    "rows": [
+      {
+        "n": "1",
+        "section": "EE",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "B"
+      },
+      {
+        "n": "2",
+        "section": "EE",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "D"
+      },
+      {
+        "n": "3",
+        "section": "EE",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "C"
+      },
+      {
+        "n": "4",
+        "section": "EE",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "B"
+      },
+      {
+        "n": "5",
+        "section": "EE",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "A"
+      }
+    ]
+  },
+  "ES": {
+    "sha256": "2b18db88d704419ad273c6b0da38b41ad807c782b8f3f7da0f34d2606da4ac63",
+    "review": "Page 1, subject section after General Aptitude. Printed Q. 1–5 (the 2021 printed subject numbering restarts at 1).",
+    "rows": [
+      {
+        "n": "1",
+        "section": "ES",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "B"
+      },
+      {
+        "n": "2",
+        "section": "ES",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "A"
+      },
+      {
+        "n": "3",
+        "section": "ES",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "B"
+      },
+      {
+        "n": "4",
+        "section": "ES",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "C"
+      },
+      {
+        "n": "5",
+        "section": "ES",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "C"
+      }
+    ]
+  },
+  "EY": {
+    "sha256": "35d9a576593baa57f31d7c73de93c4e4bbd98cfc663f9f9ea2b070b78228e2d6",
+    "review": "Page 1, subject section after General Aptitude. Printed Q. 1–5 (the 2021 printed subject numbering restarts at 1).",
+    "rows": [
+      {
+        "n": "1",
+        "section": "EY",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "A"
+      },
+      {
+        "n": "2",
+        "section": "EY",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "B"
+      },
+      {
+        "n": "3",
+        "section": "EY",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "A"
+      },
+      {
+        "n": "4",
+        "section": "EY",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "C"
+      },
+      {
+        "n": "5",
+        "section": "EY",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "C"
+      }
+    ]
+  },
+  "GG": {
+    "sha256": "72ad533be52c28b85d458e232a923bff13c5768d9fa1f49b3ca90c57b9af1d46",
+    "review": "Page 1, subject section after General Aptitude. Printed Q. 1–5 (the 2021 printed subject numbering restarts at 1).",
+    "rows": [
+      {
+        "n": "1",
+        "section": "GG-G2",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "C"
+      },
+      {
+        "n": "2",
+        "section": "GG-G2",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "C"
+      },
+      {
+        "n": "3",
+        "section": "GG-G2",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "B"
+      },
+      {
+        "n": "4",
+        "section": "GG-G2",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "A"
+      },
+      {
+        "n": "5",
+        "section": "GG-G2",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "A"
+      }
+    ]
+  },
+  "IN": {
+    "sha256": "99cf7e341abf0291d9aedfcb1ad82c5caa835092620ea33470a2133be19fc128",
+    "review": "Page 1, subject section after General Aptitude. Printed Q. 1–5 (the 2021 printed subject numbering restarts at 1).",
+    "rows": [
+      {
+        "n": "1",
+        "section": "IN",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "A"
+      },
+      {
+        "n": "2",
+        "section": "IN",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "C"
+      },
+      {
+        "n": "3",
+        "section": "IN",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "A"
+      },
+      {
+        "n": "4",
+        "section": "IN",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "C"
+      },
+      {
+        "n": "5",
+        "section": "IN",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "D"
+      }
+    ]
+  },
+  "MA": {
+    "sha256": "fbc6bf328fe62d3fab36c7b14d72cbfb8d75ec5cd5ecb3baf3a25108741fed3a",
+    "review": "Page 1, subject section after General Aptitude. Printed Q. 1–5 (the 2021 printed subject numbering restarts at 1).",
+    "rows": [
+      {
+        "n": "1",
+        "section": "MA",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "D"
+      },
+      {
+        "n": "2",
+        "section": "MA",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "B"
+      },
+      {
+        "n": "3",
+        "section": "MA",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "C"
+      },
+      {
+        "n": "4",
+        "section": "MA",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "D"
+      },
+      {
+        "n": "5",
+        "section": "MA",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "C"
+      }
+    ]
+  },
+  "ME": {
+    "sha256": "ed2c5dc23053d93cc080b26677c612aed96de5add11ac87af989fb63ca2ef862",
+    "review": "Page 1, subject section after General Aptitude. Printed Q. 1–5 (the 2021 printed subject numbering restarts at 1).",
+    "rows": [
+      {
+        "n": "1",
+        "section": "ME-1 · ME",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "C"
+      },
+      {
+        "n": "2",
+        "section": "ME-1 · ME",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "C"
+      },
+      {
+        "n": "3",
+        "section": "ME-1 · ME",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "D"
+      },
+      {
+        "n": "4",
+        "section": "ME-1 · ME",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "A"
+      },
+      {
+        "n": "5",
+        "section": "ME-1 · ME",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "D"
+      }
+    ]
+  },
+  "MN": {
+    "sha256": "4283724a1427626922b13bc906522d071e492f1efed381d4e63ccc8b363d56f3",
+    "review": "Page 1, subject section after General Aptitude. Printed Q. 1–5 (the 2021 printed subject numbering restarts at 1).",
+    "rows": [
+      {
+        "n": "1",
+        "section": "MN",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "D"
+      },
+      {
+        "n": "2",
+        "section": "MN",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "C"
+      },
+      {
+        "n": "3",
+        "section": "MN",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "D"
+      },
+      {
+        "n": "4",
+        "section": "MN",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "A"
+      },
+      {
+        "n": "5",
+        "section": "MN",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "B"
+      }
+    ]
+  },
+  "MT": {
+    "sha256": "a5ac7b0737422bb543f932cdb79623b6e3c33ff1569a5b0e3916421296bf32ab",
+    "review": "Page 1, subject section after General Aptitude. Printed Q. 1–5 (the 2021 printed subject numbering restarts at 1).",
+    "rows": [
+      {
+        "n": "1",
+        "section": "MT",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "C"
+      },
+      {
+        "n": "2",
+        "section": "MT",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "B"
+      },
+      {
+        "n": "3",
+        "section": "MT",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "A"
+      },
+      {
+        "n": "4",
+        "section": "MT",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "D"
+      },
+      {
+        "n": "5",
+        "section": "MT",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "D"
+      }
+    ]
+  },
+  "PE": {
+    "sha256": "c97e8623c327f93b010bda65c8828a9beccabcbea4c65344c14a71122cdde7e1",
+    "review": "Page 1, subject section after General Aptitude. Printed Q. 1–5 (the 2021 printed subject numbering restarts at 1).",
+    "rows": [
+      {
+        "n": "1",
+        "section": "PE",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "C"
+      },
+      {
+        "n": "2",
+        "section": "PE",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "C"
+      },
+      {
+        "n": "3",
+        "section": "PE",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "C"
+      },
+      {
+        "n": "4",
+        "section": "PE",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "C"
+      }
+    ]
+  },
+  "PH": {
+    "sha256": "c6a61d82d1e447c5f99851e083f5e80314690bebdc975091f7e596fb1da5fd2a",
+    "review": "Page 1, subject section after General Aptitude. Printed Q. 1–5 (the 2021 printed subject numbering restarts at 1).",
+    "rows": [
+      {
+        "n": "1",
+        "section": "PH",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "A"
+      },
+      {
+        "n": "2",
+        "section": "PH",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "A"
+      },
+      {
+        "n": "3",
+        "section": "PH",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "B"
+      },
+      {
+        "n": "4",
+        "section": "PH",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "A"
+      },
+      {
+        "n": "5",
+        "section": "PH",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "C"
+      }
+    ]
+  },
+  "PI": {
+    "sha256": "11226e1e085220055ac7a7900b3bcdcfe9606617f7e7c52f7638387df22513b9",
+    "review": "Page 1, subject section after General Aptitude. Printed Q. 1–5 (the 2021 printed subject numbering restarts at 1).",
+    "rows": [
+      {
+        "n": "1",
+        "section": "PI",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "C"
+      },
+      {
+        "n": "2",
+        "section": "PI",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "A"
+      },
+      {
+        "n": "3",
+        "section": "PI",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "C"
+      },
+      {
+        "n": "4",
+        "section": "PI",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "B"
+      },
+      {
+        "n": "5",
+        "section": "PI",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "D"
+      }
+    ]
+  },
+  "ST": {
+    "sha256": "e60e497921e9e177b6f5c34a53f336d807a73e4ceecfa025c7a667be48dbf23d",
+    "review": "Page 1, subject section after General Aptitude. Printed Q. 1–5 (the 2021 printed subject numbering restarts at 1).",
+    "rows": [
+      {
+        "n": "1",
+        "section": "ST",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "A"
+      },
+      {
+        "n": "2",
+        "section": "ST",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "C"
+      },
+      {
+        "n": "3",
+        "section": "ST",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "A"
+      },
+      {
+        "n": "4",
+        "section": "ST",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "B"
+      },
+      {
+        "n": "5",
+        "section": "ST",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "A"
+      }
+    ]
+  },
+  "TF": {
+    "sha256": "8b310cbb2db27c14cb0936289113687b87a9b42d78e9e861044e8c0fa914b5f9",
+    "review": "Page 1, subject section after General Aptitude. Printed Q. 1–5 (the 2021 printed subject numbering restarts at 1).",
+    "rows": [
+      {
+        "n": "1",
+        "section": "TF",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "B"
+      },
+      {
+        "n": "2",
+        "section": "TF",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "C"
+      },
+      {
+        "n": "3",
+        "section": "TF",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "C"
+      },
+      {
+        "n": "4",
+        "section": "TF",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "D"
+      },
+      {
+        "n": "5",
+        "section": "TF",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "B"
+      }
+    ]
+  },
+  "XE": {
+    "sha256": "fc85a74b0b20049a125d0f3dd007af68b37367dbfd6d89f452d399bd4351e558",
+    "review": "Page 1, subject section after General Aptitude. Printed Q. 1–5 (the 2021 printed subject numbering restarts at 1).",
+    "rows": [
+      {
+        "n": "1",
+        "section": "XE-A",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "D"
+      },
+      {
+        "n": "2",
+        "section": "XE-A",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "C"
+      },
+      {
+        "n": "3",
+        "section": "XE-A",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "B"
+      },
+      {
+        "n": "4",
+        "section": "XE-A",
+        "type": "NAT",
+        "marks": 1,
+        "answer": [
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "n": "5",
+        "section": "XE-A",
+        "type": "NAT",
+        "marks": 1,
+        "answer": [
+          0.5,
+          0.5
+        ]
+      }
+    ]
+  },
+  "XH": {
+    "sha256": "7fa8fe5d5a43ce82be853cfc25cea4f6cf9e65611ec3a94b7931e3fbc9ce04c8",
+    "review": "Page 1, subject section after General Aptitude. Printed Q. 1–5 (the 2021 printed subject numbering restarts at 1).",
+    "rows": [
+      {
+        "n": "1",
+        "section": "XH-C1 · XH-B1",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "C"
+      },
+      {
+        "n": "2",
+        "section": "XH-C1 · XH-B1",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "C"
+      },
+      {
+        "n": "3",
+        "section": "XH-C1 · XH-B1",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "C"
+      },
+      {
+        "n": "4",
+        "section": "XH-C1 · XH-B1",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "D"
+      },
+      {
+        "n": "5",
+        "section": "XH-C1 · XH-B1",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "C"
+      }
+    ]
+  },
+  "XL": {
+    "sha256": "7d656863d9dd009a6172e79e432aa095c6db908496d664f6966680b0b7eb0cb8",
+    "review": "Page 1, subject section after General Aptitude. Printed Q. 1–5 (the 2021 printed subject numbering restarts at 1).",
+    "rows": [
+      {
+        "n": "1",
+        "section": "XL-P",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "C"
+      },
+      {
+        "n": "2",
+        "section": "XL-P",
+        "type": "MCQ",
+        "marks": 1,
+        "answer": "A"
+      },
+      {
+        "n": "3",
+        "section": "XL-P",
+        "type": "NAT",
+        "marks": 1,
+        "answer": [
+          6,
+          6
+        ]
+      },
+      {
+        "n": "4",
+        "section": "XL-P",
+        "type": "NAT",
+        "marks": 1,
+        "answer": [
+          -0.86,
+          -0.84
+        ]
+      },
+      {
+        "n": "5",
+        "section": "XL-P",
+        "type": "NAT",
+        "marks": 1,
+        "answer": [
+          5,
+          5
+        ]
+      }
+    ]
+  }
+}

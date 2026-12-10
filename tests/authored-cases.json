@@ -1,0 +1,22 @@
+[
+  {"previous":"7x - 2x + 8 = 28","next":"9x + 8 = 28","expected":"coefficients"},
+  {"previous":"12 = -x + 6x + 2","next":"12 = 7x + 2","expected":"coefficients"},
+  {"previous":"3(x+1) + 2x = 18","next":"6x + 3 = 18","expected":"coefficients"},
+  {"previous":"0.8x + 0.5x - 1 = 12","next":"0.13x - 1 = 12","expected":"coefficients"},
+  {"previous":"x + 12 - 5 = 15","next":"x + 17 = 15","expected":"constants"},
+  {"previous":"4x = 15 - 8 + 2","next":"4x = 5","expected":"constants"},
+  {"previous":"5 = x - 2.5 - 1.5","next":"5 = x - 1","expected":"constants"},
+  {"previous":"x + (8 - 3) + 4 = 20","next":"x + 8 = 20","expected":"constants"},
+  {"previous":"-7x = 28","next":"x = 4","expected":"division"},
+  {"previous":"18 = 12x","next":"3 = x","expected":"division"},
+  {"previous":"0.25x = 2","next":"x = 0.5","expected":"division"},
+  {"previous":"(3/2)x = 9","next":"x = 13.5","expected":"division"},
+  {"previous":"3x + 8 = 17","next":"3x = 17","expected":"abstain"},
+  {"previous":"2(x - 5) = 12","next":"2x - 5 = 12","expected":"abstain"},
+  {"previous":"x - 6 = 10","next":"x = 4","expected":"abstain"},
+  {"previous":"3x + 7 = 19","next":"2x - 9 = 6","expected":"abstain"},
+  {"previous":"3x - x + 9 = 15","next":"2x = 6","expected":"abstain"},
+  {"previous":"0.25x = 2","next":"8 = x","expected":"abstain"},
+  {"previous":"3(x+1) = 12","next":"3x + = 12","expected":"abstain"},
+  {"previous":"2x+4=12","next":"2x+4=12","expected":"abstain"}
+]

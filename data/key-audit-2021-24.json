@@ -1,0 +1,1455 @@
+{
+  "2024|AE": {
+    "sha256": "adf7a8f782216cd5251fcecfaf40b13fb94ae8246fa18c70a72a50df171b0a70",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/2024/AEFinalAnswerKey.pdf",
+    "graded": 65,
+    "excluded": []
+  },
+  "2024|IN": {
+    "sha256": "9e445e0292e6d79d48b748698d9ad1ee79201601af37114780cc3268896f0ed2",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/2024/INFinalAnswerKey.pdf",
+    "graded": 65,
+    "excluded": []
+  },
+  "2024|AG": {
+    "sha256": "cf5fae3e575a01fbdbf3dead5167aeee174bc05096a8800a301bd113c66d4425",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/2024/AGFinalAnswerKey.pdf",
+    "graded": 64,
+    "excluded": [
+      {
+        "section": "AG",
+        "n": "65",
+        "sourceAnswer": "MTA"
+      }
+    ]
+  },
+  "2024|MA": {
+    "sha256": "b5ffe14897d46e21e202c27ca5ef3c544e2127955d75bdf5918055cae0d0cc13",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/2024/MAFinalAnswerKey.pdf",
+    "graded": 65,
+    "excluded": []
+  },
+  "2024|AR": {
+    "sha256": "30904655c076e3e33277f02c535d869b2afaf11c1ae2e1ade362a4f0c4062e44",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/2024/ARFinalAnswerKey.pdf",
+    "graded": 79,
+    "excluded": [
+      {
+        "section": "AR",
+        "n": "42",
+        "sourceAnswer": "A;B;C OR A;B;C;D"
+      },
+      {
+        "section": "AR-B1",
+        "n": "55",
+        "sourceAnswer": "MTA"
+      }
+    ]
+  },
+  "2024|ME": {
+    "sha256": "82963c09a53785d7f5462a22a69f7263e79d4c5b19bc2a0f455bba5378265ede",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/2024/MEFinalAnswerKey.pdf",
+    "graded": 60,
+    "excluded": [
+      {
+        "section": "GA",
+        "n": "7",
+        "sourceAnswer": "MTA"
+      },
+      {
+        "section": "GA",
+        "n": "10",
+        "sourceAnswer": "MTA"
+      },
+      {
+        "section": "ME",
+        "n": "19",
+        "sourceAnswer": "MTA"
+      },
+      {
+        "section": "ME",
+        "n": "34",
+        "sourceAnswer": "MTA"
+      },
+      {
+        "section": "ME",
+        "n": "63",
+        "sourceAnswer": "MTA"
+      }
+    ]
+  },
+  "2024|BM": {
+    "sha256": "47e5ccd531f0ba92624e5a050826c6d1407af36bbac466baf0021deb887ef18a",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/2024/BMFinalAnswerKey.pdf",
+    "graded": 65,
+    "excluded": []
+  },
+  "2024|MN": {
+    "sha256": "e1c5d9a03238a1b4aac16e16dc4702ec521f51e81089c4be5f3f13c9a71e251b",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/2024/MNFinalAnswerKey.pdf",
+    "graded": 64,
+    "excluded": [
+      {
+        "section": "MN",
+        "n": "23",
+        "sourceAnswer": "MTA"
+      }
+    ]
+  },
+  "2024|BT": {
+    "sha256": "79b0df21a1625d7c214b6f3169a22ec65a681a63eca2e70d518c671ad45c2d41",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/2024/BTFinalAnswerKey.pdf",
+    "graded": 65,
+    "excluded": []
+  },
+  "2024|MT": {
+    "sha256": "66e4d53159849536e4235f01e2af85b9a9212e3096e34c767ce74b85d439ba97",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/2024/MTFinalAnswerKey.pdf",
+    "graded": 64,
+    "excluded": [
+      {
+        "section": "MT",
+        "n": "23",
+        "sourceAnswer": "MTA"
+      }
+    ]
+  },
+  "2024|CE-1": {
+    "sha256": "2a161dfa289c507f70f11118045aafdffa5133e07e2958f3b0823abf4fcc79b1",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/2024/CE1FinalAnswerKey.pdf",
+    "graded": 62,
+    "excluded": [
+      {
+        "section": "CE-1",
+        "n": "55",
+        "sourceAnswer": "0.09 to 0.11 OR 0.55 to 0.65"
+      },
+      {
+        "section": "CE-1",
+        "n": "61",
+        "sourceAnswer": "99 to 100 OR 154 to 156"
+      },
+      {
+        "section": "CE-1",
+        "n": "64",
+        "sourceAnswer": "MTA"
+      }
+    ]
+  },
+  "2024|NM": {
+    "sha256": "a2b310783a9c23509d6682b7c23e45841f053769e1e5dcf070d7954afc760251",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/2024/NMFinalAnswerKey.pdf",
+    "graded": 65,
+    "excluded": []
+  },
+  "2024|CE-2": {
+    "sha256": "46c4bbdeddc950ebdaf288349bb819b89d4e837489d8f66058eab6dc1b58a8eb",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/2024/CE2FinalAnswerKey.pdf",
+    "graded": 62,
+    "excluded": [
+      {
+        "section": "CE-2",
+        "n": "38",
+        "sourceAnswer": "MTA"
+      },
+      {
+        "section": "CE-2",
+        "n": "46",
+        "sourceAnswer": "A;C;D OR A;C"
+      },
+      {
+        "section": "CE-2",
+        "n": "54",
+        "sourceAnswer": "0.12 to 0.14 OR 12 to 14"
+      }
+    ]
+  },
+  "2024|PE": {
+    "sha256": "8b39fe98e16ea8cd403b86d3bbd828c3b8765b57400f47653cbc0b3ea0812db7",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/2024/PEFinalAnswerKey.pdf",
+    "graded": 65,
+    "excluded": []
+  },
+  "2024|CH": {
+    "sha256": "4b18cd6f8a92d4115c0ddcc42fd1ceaf6fedb024e0f4c79385ae48c43124d342",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/2024/CHFinalAnswerKey.pdf",
+    "graded": 65,
+    "excluded": []
+  },
+  "2024|PH": {
+    "sha256": "f55a76a30e7a35066c83f70ba88e387e3641c2e369609e2077aed5a1b81965a0",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/2024/PHFinalAnswerKey.pdf",
+    "graded": 63,
+    "excluded": [
+      {
+        "section": "GA",
+        "n": "7",
+        "sourceAnswer": "MTA"
+      },
+      {
+        "section": "GA",
+        "n": "10",
+        "sourceAnswer": "MTA"
+      }
+    ]
+  },
+  "2024|CS-1": {
+    "sha256": "f713276ef5a4cc59d6c5925ba7e4c72f6f669ab6866956cc45cb8f3e0f5817cf",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/2024/CS1FinalAnswerKey.pdf",
+    "graded": 65,
+    "excluded": []
+  },
+  "2024|PI": {
+    "sha256": "3fd78993793a44289aed11a715d187ee9d539f0cf59d98ae5b597493dd2e728c",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/2024/PIFinalAnswerKey.pdf",
+    "graded": 64,
+    "excluded": [
+      {
+        "section": "PI",
+        "n": "12",
+        "sourceAnswer": "MTA"
+      }
+    ]
+  },
+  "2024|CS-2": {
+    "sha256": "04ccb9fdda662d4c6674451525c73c5f599fce05ce6010f752a0803b5dad6948",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/2024/CS2FinalAnswerKey.pdf",
+    "graded": 65,
+    "excluded": []
+  },
+  "2024|ST": {
+    "sha256": "cce592b475a10a7d5e07a9e969e65b009f9b87416e6d9a6be9155b8b04ef50dd",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/2024/STFinalAnswerKey.pdf",
+    "graded": 65,
+    "excluded": []
+  },
+  "2024|CY": {
+    "sha256": "0f1ab6e2adeddbab3ac1cd6c82644ffebace15907aaa73f1a4f31cbc9ddc8c23",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/2024/CYFinalAnswerKey.pdf",
+    "graded": 64,
+    "excluded": [
+      {
+        "section": "CY",
+        "n": "11",
+        "sourceAnswer": "MTA"
+      }
+    ]
+  },
+  "2024|TF": {
+    "sha256": "e969bb6c57d3aed11be1de0307ed9ea5f7d9fcae830592ef6f2c426e2b6b1e66",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/2024/TFFinalAnswerKey.pdf",
+    "graded": 65,
+    "excluded": []
+  },
+  "2024|DA": {
+    "sha256": "3dc72f5afde9eb2e87607c98d9e057a61ccd9ff798b6fe1ad831d1cee3cdb69d",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/2024/DAFinalAnswerKey.pdf",
+    "graded": 64,
+    "excluded": [
+      {
+        "section": "DA",
+        "n": "59",
+        "sourceAnswer": "MTA"
+      }
+    ]
+  },
+  "2024|XE": {
+    "sha256": "f0da0a7d28234e2cc4fbfb4979c7a8b70b91421f2942b550782d8a1fd1aa5815",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/2024/XEFinalAnswerKey.pdf",
+    "graded": 175,
+    "excluded": []
+  },
+  "2024|EC": {
+    "sha256": "ea9da050f1ece5d8d640781a0e6e94758924d07d064e42a3499507c56a825c1a",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/2024/ECFinalAnswerKey.pdf",
+    "graded": 61,
+    "excluded": [
+      {
+        "section": "EC",
+        "n": "14",
+        "sourceAnswer": "MTA"
+      },
+      {
+        "section": "EC",
+        "n": "44",
+        "sourceAnswer": "MTA"
+      },
+      {
+        "section": "EC",
+        "n": "48",
+        "sourceAnswer": "MTA"
+      },
+      {
+        "section": "EC",
+        "n": "56",
+        "sourceAnswer": "A;D OR A;C;D"
+      }
+    ]
+  },
+  "2024|XH-C1": {
+    "sha256": "e00f12f9c4333e8f17ca225e760afd8ee707ba2164bdba90705f0fb5b0175d0d",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/2024/XH-C1FinalAnswerKey.pdf",
+    "graded": 65,
+    "excluded": []
+  },
+  "2024|EE": {
+    "sha256": "662beb396792ccb5906fee42f4aef83fe8b3535915c5c5e43a1abd8d084bd247",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/2024/EEFinalAnswerKey.pdf",
+    "graded": 63,
+    "excluded": [
+      {
+        "section": "GA",
+        "n": "7",
+        "sourceAnswer": "MTA"
+      },
+      {
+        "section": "EE",
+        "n": "18",
+        "sourceAnswer": "MTA"
+      }
+    ]
+  },
+  "2024|XH-C2": {
+    "sha256": "60c248515f9702ce6a44a0da4c9209f6e248f862fcc432c20d855499c9b2322b",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/2024/XH-C2FinalAnswerKey.pdf",
+    "graded": 65,
+    "excluded": []
+  },
+  "2024|ES": {
+    "sha256": "ab77a0ea56fed35b0dbfbba9c4699364256638a193379cd9a55b236289a4c35c",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/2024/ESFinalAnswerKey.pdf",
+    "graded": 65,
+    "excluded": []
+  },
+  "2024|XH-C3": {
+    "sha256": "b810c0caece78580c2a1ada55bedf59eae990f460a0c1ad109a7d109fd69cfd4",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/2024/XH-C3FinalAnswerKey.pdf",
+    "graded": 65,
+    "excluded": []
+  },
+  "2024|EY": {
+    "sha256": "e51420ce777d42688dfdf4bbd7c2697ba8c44b961316a46c42da7351732bb49d",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/2024/EYFinalAnswerKey.pdf",
+    "graded": 65,
+    "excluded": []
+  },
+  "2024|XH-C4": {
+    "sha256": "5c367eac9ff44dc8847328dc3f8f90062022fff82ddcbd293bb38f35613e854f",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/2024/XH-C4FinalAnswerKey.pdf",
+    "graded": 65,
+    "excluded": []
+  },
+  "2024|GE": {
+    "sha256": "e62b186d88e68ec83ca4ba82c19f323be0b3542f61362f65fa4e5ed101799a5d",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/2024/GEFinalAnswerKey.pdf",
+    "graded": 80,
+    "excluded": [
+      {
+        "section": "GA",
+        "n": "7",
+        "sourceAnswer": "MTA"
+      },
+      {
+        "section": "GA",
+        "n": "10",
+        "sourceAnswer": "MTA"
+      },
+      {
+        "section": "GE-B-SI",
+        "n": "62",
+        "sourceAnswer": "2.40 to 2.50 OR -2.50 to -2.40"
+      },
+      {
+        "section": "GE-B-SII",
+        "n": "82",
+        "sourceAnswer": "625 to 625 OR 640 to 640"
+      }
+    ]
+  },
+  "2024|XH-C5": {
+    "sha256": "b1006c5485b8c9fa4cff6083db7bf130384ef305fa513e998241f181fcebdf4f",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/2024/XH-C5FinalAnswerKey.pdf",
+    "graded": 65,
+    "excluded": []
+  },
+  "2024|GG-1": {
+    "sha256": "8a094f8fc93f2a4300d6310613eab6405512bd75f40bfe10588cd8c01119fbd2",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/2024/GG1FinalAnswerKey.pdf",
+    "graded": 65,
+    "excluded": []
+  },
+  "2024|XH-C6": {
+    "sha256": "9cc4ea6aad7413fbe633bf3fc394cc1776717f79a91be21662665658fddfd947",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/2024/XH-C6FinalAnswerKey.pdf",
+    "graded": 65,
+    "excluded": []
+  },
+  "2024|GG-2": {
+    "sha256": "b42992b58fc248cc2511d6c815441e5eba9284b31b505578d40b959f5d0e505b",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/2024/GG2FinalAnswerKey.pdf",
+    "graded": 65,
+    "excluded": []
+  },
+  "2024|XL": {
+    "sha256": "2c9aa4970cd4f33a27e05b09460ee3ab8396200ceb77197296f29d07b7f3ea8f",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/2024/XLFinalAnswerKey.pdf",
+    "graded": 122,
+    "excluded": []
+  },
+  "2023|AE": {
+    "sha256": "d747834d269ece433eb63f494c3faef1da933585da9aeb9cc79bd554c3ab94ef",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2023/AE_ANS_GATE2023.pdf",
+    "graded": 65,
+    "excluded": []
+  },
+  "2023|GG-1": {
+    "sha256": "ee4d728253b6f6180179808f8242de727b25866b3f435823714515f599496132",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2023/GG_G1_ANS_GATE2023.pdf",
+    "graded": 63,
+    "excluded": [
+      {
+        "section": "GA",
+        "n": "6",
+        "sourceAnswer": "MTA"
+      },
+      {
+        "section": "GG",
+        "n": "29",
+        "sourceAnswer": "MTA"
+      }
+    ]
+  },
+  "2023|AG": {
+    "sha256": "4a8c26b773644fec3901b9fbf18775a2d4575d14d9e7b237a9305ff4cf0b981d",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2023/AG_ANS_GATE2023.pdf",
+    "graded": 63,
+    "excluded": [
+      {
+        "section": "AG",
+        "n": "53",
+        "sourceAnswer": "3.15 to 3.25 OR 0.3 to 0.3"
+      },
+      {
+        "section": "AG",
+        "n": "65",
+        "sourceAnswer": "MTA"
+      }
+    ]
+  },
+  "2023|GG-2": {
+    "sha256": "f277517b3936d9e387b0cd892075fb26ecfc6af59219be8295821da4fb52c447",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2023/GG_G2_ANS_GATE2023.pdf",
+    "graded": 64,
+    "excluded": [
+      {
+        "section": "GA",
+        "n": "6",
+        "sourceAnswer": "MTA"
+      }
+    ]
+  },
+  "2023|AR": {
+    "sha256": "58cdc676cb50466284b9fee9471a6451d10bc3be6b05eb87ee6a09b8247608cf",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2023/AR_ANS_GATE2023.pdf",
+    "graded": 80,
+    "excluded": [
+      {
+        "section": "AR",
+        "n": "12",
+        "sourceAnswer": "MTA"
+      }
+    ]
+  },
+  "2023|IN": {
+    "sha256": "3119cf353558fc429e8589ae8ac48d157d43f04164943ee36fc2f82f0eddb7cf",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2023/IN_ANS_GATE2023.pdf",
+    "graded": 64,
+    "excluded": [
+      {
+        "section": "GA",
+        "n": "6",
+        "sourceAnswer": "MTA"
+      }
+    ]
+  },
+  "2023|BM": {
+    "sha256": "36b208399a8c432804b52bd7e74b16c3c71be53537f99c0a466802673b322a5d",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2023/BM_ANS_GATE2023.pdf",
+    "graded": 64,
+    "excluded": [
+      {
+        "section": "BM",
+        "n": "64",
+        "sourceAnswer": "-1 to -1 OR 1 to 1"
+      }
+    ]
+  },
+  "2023|MA": {
+    "sha256": "f98af3cddc88fb376f0922f47a23e524c250663407e710d77daee46c75562540",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2023/MA_ANS_GATE2023.pdf",
+    "graded": 64,
+    "excluded": [
+      {
+        "section": "GA",
+        "n": "6",
+        "sourceAnswer": "MTA"
+      }
+    ]
+  },
+  "2023|BT": {
+    "sha256": "ba0d21b04dab3d98ff3852c8194c3b078732bf1012e9af8ed87865e616faa1a2",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2023/BT_ANS_GATE2023.pdf",
+    "graded": 65,
+    "excluded": []
+  },
+  "2023|ME": {
+    "sha256": "cf8c5ea657ba42dc23f4574e1aa895c5b17009ec1adfc66ca56702cdc6b8044b",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2023/ME_ANS_GATE2023.pdf",
+    "graded": 64,
+    "excluded": [
+      {
+        "section": "ME",
+        "n": "55",
+        "sourceAnswer": "MTA"
+      }
+    ]
+  },
+  "2023|CE-1": {
+    "sha256": "613e8ebcb46efa41b47619584d22fc67904f83b94a0196b69c63078490b0d698",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2023/CE1_ANS_GATE2023.pdf",
+    "graded": 62,
+    "excluded": [
+      {
+        "section": "CE-1",
+        "n": "17",
+        "sourceAnswer": "MTA"
+      },
+      {
+        "section": "CE-1",
+        "n": "35",
+        "sourceAnswer": "15 to 15 OR 26 to 27"
+      },
+      {
+        "section": "CE-1",
+        "n": "59",
+        "sourceAnswer": "MTA"
+      }
+    ]
+  },
+  "2023|MN": {
+    "sha256": "2f0cbde2c13eb3e2f5b32e226ec07c5c2bd56d32e875209e33addf167c44d7a1",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2023/MN_ANS_GATE2023.pdf",
+    "graded": 64,
+    "excluded": [
+      {
+        "section": "MN",
+        "n": "34",
+        "sourceAnswer": "315.0 to 315.0 OR 630.0 OR 630.0"
+      }
+    ]
+  },
+  "2023|CE-2": {
+    "sha256": "bbccbaee4e68f2a7742001fcd72a4f291c26b95927dc74b6c31bab5f1a20c770",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2023/CE2_ANS_GATE2023.pdf",
+    "graded": 65,
+    "excluded": []
+  },
+  "2023|MT": {
+    "sha256": "310fbddf4b14980a9a56597cee89ff9cd129ae24b9182ff95bca5970f12c3931",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2023/MT_ANS_GATE2023.pdf",
+    "graded": 65,
+    "excluded": []
+  },
+  "2023|CH": {
+    "sha256": "f746b86933ab6732e94bded8859337377ee7b85b1b74106862ce3771c4cf866b",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2023/CH_ANS_GATE2023.pdf",
+    "graded": 63,
+    "excluded": [
+      {
+        "section": "CH",
+        "n": "57",
+        "sourceAnswer": "0.002 to 0.004 OR 0.981 to 0.983"
+      },
+      {
+        "section": "CH",
+        "n": "63",
+        "sourceAnswer": "-4.8 to -4.6 OR 4.6 to 4.8"
+      }
+    ]
+  },
+  "2023|NM": {
+    "sha256": "73c18bacf3a4fab640d93ad49bd1ed422bc0f977c8d9369019b3a44e7de6e289",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2023/NM_ANS_GATE2023.pdf",
+    "graded": 65,
+    "excluded": []
+  },
+  "2023|CS": {
+    "sha256": "80fae0c7c43c6ee3c8b467e2187a1ff3d2984b377aa03940b0d143867a18dc60",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2023/CS_ANS_GATE2023.pdf",
+    "graded": 62,
+    "excluded": [
+      {
+        "section": "GA",
+        "n": "2",
+        "sourceAnswer": "MTA"
+      },
+      {
+        "section": "CS",
+        "n": "27",
+        "sourceAnswer": "A, C, D or C, D"
+      },
+      {
+        "section": "CS",
+        "n": "30",
+        "sourceAnswer": "2 to 2 OR 4 to 4"
+      }
+    ]
+  },
+  "2023|PE": {
+    "sha256": "df6e91e140d678526915d7a0b1770288e699c149b19f3c2c3354a5aa295a78ad",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2023/PE_ANS_GATE2023.pdf",
+    "graded": 64,
+    "excluded": [
+      {
+        "section": "GA",
+        "n": "6",
+        "sourceAnswer": "MTA"
+      }
+    ]
+  },
+  "2023|CY": {
+    "sha256": "d13fd3d757d600cd9446e81eb17bc367b7a51fa27d5055cfe177f59a7e8c06dc",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2023/CY_ANS_GATE2023.pdf",
+    "graded": 65,
+    "excluded": []
+  },
+  "2023|PH": {
+    "sha256": "2290efebafb96f1be33b7d1bd2af37ed931c3840a659de25b73bb6674940d52f",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2023/PH_ANS_GATE2023.pdf",
+    "graded": 61,
+    "excluded": [
+      {
+        "section": "PH",
+        "n": "11",
+        "sourceAnswer": "MTA"
+      },
+      {
+        "section": "PH",
+        "n": "15",
+        "sourceAnswer": "MTA"
+      },
+      {
+        "section": "PH",
+        "n": "41",
+        "sourceAnswer": "MTA"
+      },
+      {
+        "section": "PH",
+        "n": "59",
+        "sourceAnswer": "MTA"
+      }
+    ]
+  },
+  "2023|EC": {
+    "sha256": "6925765c563b40105e153a95ed652c7c4d7d95056d9b6197d629372cb3784513",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2023/EC_ANS_GATE2023.pdf",
+    "graded": 62,
+    "excluded": [
+      {
+        "section": "EC",
+        "n": "22",
+        "sourceAnswer": "MTA"
+      },
+      {
+        "section": "EC",
+        "n": "46",
+        "sourceAnswer": "MTA"
+      },
+      {
+        "section": "EC",
+        "n": "63",
+        "sourceAnswer": "250 to 250 OR 500 to 500"
+      }
+    ]
+  },
+  "2023|PI": {
+    "sha256": "e19f47d069c3eb02c5b7a2e6437596c9fea2a143cf7f9988459579192c57f95c",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2023/PI_ANS_GATE2023.pdf",
+    "graded": 63,
+    "excluded": [
+      {
+        "section": "PI",
+        "n": "11",
+        "sourceAnswer": "MTA"
+      },
+      {
+        "section": "PI",
+        "n": "50",
+        "sourceAnswer": "71 to 76 OR 1150 to 1210"
+      }
+    ]
+  },
+  "2023|EE": {
+    "sha256": "0de485479bd3aa968afa26124f37ebce15f1a3945c175fce20e6353c4e89eb0a",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2023/EE_ANS_GATE2023.pdf",
+    "graded": 64,
+    "excluded": [
+      {
+        "section": "EE",
+        "n": "43",
+        "sourceAnswer": "MTA"
+      }
+    ]
+  },
+  "2023|ST": {
+    "sha256": "ce658fce60d57015a0a32374b9d6959edbe5d0983118c0bb0513cbcae512bf53",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2023/ST_ANS_GATE2023.pdf",
+    "graded": 65,
+    "excluded": []
+  },
+  "2023|ES": {
+    "sha256": "88a1318949c76792f4080e41d0748ab1dea0b1a160f912b7cdd55ee9b42fd141",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2023/ES_ANS_GATE2023.pdf",
+    "graded": 65,
+    "excluded": []
+  },
+  "2023|TF": {
+    "sha256": "b6ed8de8dc1caf5011f2c35ca72d88320dedd650e223da8d701f19e89fd98b76",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2023/TF_ANS_GATE2023.pdf",
+    "graded": 64,
+    "excluded": [
+      {
+        "section": "TF",
+        "n": "29",
+        "sourceAnswer": "0.05 to 0.07 OR -0.07 to -0.05"
+      }
+    ]
+  },
+  "2023|EY": {
+    "sha256": "f189a8d65615d6bab34d35d13b284ac477ba331f251fcc9c20fa6ca1d9ee4e2f",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2023/EY_ANS_GATE2023.pdf",
+    "graded": 65,
+    "excluded": []
+  },
+  "2023|XE": {
+    "sha256": "0f3259cc425c0748aeb54f1a90867dfe2f12ea963ca7a44dc49a2a436ba1a5a8",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2023/XE_ANS_GATE2023.pdf",
+    "graded": 173,
+    "excluded": [
+      {
+        "section": "GA",
+        "n": "6",
+        "sourceAnswer": "MTA"
+      },
+      {
+        "section": "XE-F",
+        "n": "126",
+        "sourceAnswer": "0.8 to 1.0 OR 3.0 to 3.0"
+      }
+    ]
+  },
+  "2023|GE": {
+    "sha256": "0916c4ccab3377bbd5d7e6769306c3719a74a996a8db6dda973d4b94e7bb2070",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2023/GE_ANS_GATE2023.pdf",
+    "graded": 83,
+    "excluded": [
+      {
+        "section": "GE-B-SII",
+        "n": "81",
+        "sourceAnswer": "2.71 to 2.73 OR 0.42 to 0.44"
+      }
+    ]
+  },
+  "2023|XH": {
+    "sha256": "a1255deff4f5f034ed30ed707c5e6aeb0782bb1d07e777b51105343321d244bb",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2023/XH_ANS_GATE2023.pdf",
+    "graded": 389,
+    "excluded": [
+      {
+        "section": "XH-C1",
+        "n": "28",
+        "sourceAnswer": "MTA"
+      }
+    ]
+  },
+  "2023|XL": {
+    "sha256": "06b4b123e05701b533e012210580b8eb4639c247e682aaaa8066a6b39f01e25f",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2023/XL_ANS_GATE2023.pdf",
+    "graded": 119,
+    "excluded": [
+      {
+        "section": "GA",
+        "n": "6",
+        "sourceAnswer": "MTA"
+      },
+      {
+        "section": "XL-U",
+        "n": "112",
+        "sourceAnswer": "MTA"
+      },
+      {
+        "section": "XL-U",
+        "n": "113",
+        "sourceAnswer": "MTA"
+      }
+    ]
+  },
+  "2022|AE": {
+    "sha256": "e0c4983ed7eb811b2116f1d034f756030f091bd51bf29965f52f0cfdc19a26b3",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2022/ae_2022.pdf",
+    "graded": 62,
+    "excluded": [
+      {
+        "section": "GA",
+        "n": "5",
+        "sourceAnswer": "B OR C"
+      },
+      {
+        "section": "AE",
+        "n": "55",
+        "sourceAnswer": "49 to 51 OR -51 to -49"
+      },
+      {
+        "section": "AE",
+        "n": "65",
+        "sourceAnswer": "6 or greater than 6"
+      }
+    ]
+  },
+  "2022|IN": {
+    "sha256": "8c71a6f4c58be3cd11c5eeeebae052ecf80de5b5a0bfa6a987417532c6dca6c8",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2022/in_2022.pdf",
+    "graded": 65,
+    "excluded": []
+  },
+  "2022|AG": {
+    "sha256": "a90b86e48226b6f795bea1ff9fe05e8dd5b288dc3076e60f0b46c441144d0d70",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2022/ag_2022.pdf",
+    "graded": 65,
+    "excluded": []
+  },
+  "2022|MA": {
+    "sha256": "466c579b390999a3a5d0283c7902c64ddb9e4c4431de7f05f39a6198391c4609",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2022/ma_2022.pdf",
+    "graded": 65,
+    "excluded": []
+  },
+  "2022|AR": {
+    "sha256": "4b2f38f243be12b66a3665c7613c65bb4e6818ddf5bd3e213b575375e3f7d9a1",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2022/ar_2022.pdf",
+    "graded": 79,
+    "excluded": [
+      {
+        "section": "GA",
+        "n": "10",
+        "sourceAnswer": "MTA"
+      },
+      {
+        "section": "AR",
+        "n": "65",
+        "sourceAnswer": "-2.20 to -1.50 OR 1.50 to 2.20"
+      }
+    ]
+  },
+  "2022|ME": {
+    "sha256": "4feb36f5c727a9b18187abfbd33bff78f2ed0cb50c4e1634497d6db3929704d8",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2022/me-merged_2022.pdf",
+    "graded": 126,
+    "excluded": [
+      {
+        "section": "ME-1 · GA",
+        "n": "10",
+        "sourceAnswer": "MTA"
+      },
+      {
+        "section": "ME-1 · ME",
+        "n": "29",
+        "sourceAnswer": "A,B,D OR A, B"
+      },
+      {
+        "section": "ME-2 · GA",
+        "n": "5",
+        "sourceAnswer": "B OR C"
+      },
+      {
+        "section": "ME-2 · ME",
+        "n": "27",
+        "sourceAnswer": "A,B OR B"
+      }
+    ]
+  },
+  "2022|BM": {
+    "sha256": "cd4c2bbfba02440dcca3210a766e1b440618b9daf71a44139e6518e892fb7340",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2022/bm_2022.pdf",
+    "graded": 65,
+    "excluded": []
+  },
+  "2022|MN": {
+    "sha256": "83bcd58e31d2e4977dd07ce8d05c86ac416f018cdbc5535c2f5c9cafff117551",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2022/mn_2022.pdf",
+    "graded": 65,
+    "excluded": []
+  },
+  "2022|BT": {
+    "sha256": "cf3e39792d3eb0c7cf77a7c380e4247fb439b2fd2a3b1c1a2c827da739ae508b",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2022/bt_2022.pdf",
+    "graded": 64,
+    "excluded": [
+      {
+        "section": "GA",
+        "n": "10",
+        "sourceAnswer": "MTA"
+      }
+    ]
+  },
+  "2022|MT": {
+    "sha256": "b7558c134efacfdeee5309f04a13c3bab48608d763f35b7ca419a4595d0a5268",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2022/mt_2022.pdf",
+    "graded": 65,
+    "excluded": []
+  },
+  "2022|CE": {
+    "sha256": "e05028402f84652bf039b52995ae13217d835870da1c816fea927e8404bdfccd",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/2022/ce_2022.pdf",
+    "graded": 125,
+    "excluded": [
+      {
+        "section": "CE-1 · GA",
+        "n": "10",
+        "sourceAnswer": "MTA"
+      },
+      {
+        "section": "CE-1 · CE",
+        "n": "13",
+        "sourceAnswer": "A OR B"
+      },
+      {
+        "section": "CE-1 · CE",
+        "n": "34",
+        "sourceAnswer": "MTA"
+      },
+      {
+        "section": "CE-1 · CE",
+        "n": "46",
+        "sourceAnswer": "A, C OR A, B, C"
+      },
+      {
+        "section": "CE-2 · CE",
+        "n": "12",
+        "sourceAnswer": "MTA"
+      }
+    ]
+  },
+  "2022|NM": {
+    "sha256": "48c8c6d2f4ddaeb89c8c65731858c7d13d0c4fb70b439ef7e0164cec402b96a6",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2022/nm_2022.pdf",
+    "graded": 65,
+    "excluded": []
+  },
+  "2022|CH": {
+    "sha256": "7c38b14caa9387818cf360cea6ebda6dee57fba56cde5deacd32afee5a23ad69",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2022/ch_2022.pdf",
+    "graded": 63,
+    "excluded": [
+      {
+        "section": "CH",
+        "n": "51",
+        "sourceAnswer": "87.0 to 88.0 OR 161.7 to 163.2"
+      },
+      {
+        "section": "CH",
+        "n": "59",
+        "sourceAnswer": "-4 to -4 OR 4 to 4"
+      }
+    ]
+  },
+  "2022|PE": {
+    "sha256": "100dccdc5e68f4b97447f29616245349b28ab926bd4b4b270e1a04fb4aedc8ea",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2022/pe_2022.pdf",
+    "graded": 61,
+    "excluded": [
+      {
+        "section": "GA",
+        "n": "10",
+        "sourceAnswer": "MTA"
+      },
+      {
+        "section": "PE",
+        "n": "30",
+        "sourceAnswer": "MTA"
+      },
+      {
+        "section": "PE",
+        "n": "58",
+        "sourceAnswer": "MTA"
+      },
+      {
+        "section": "PE",
+        "n": "64",
+        "sourceAnswer": "MTA"
+      }
+    ]
+  },
+  "2022|CS": {
+    "sha256": "ee00149bd2d2ddc1b7489113ba1e7db72317ca77e8ca5b438f4dd852016457b4",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2022/cs_2022.pdf",
+    "graded": 65,
+    "excluded": []
+  },
+  "2022|PH": {
+    "sha256": "e6d8b3fd5978e0b9b3fbc021d27544c4991e1fd945fa1542f475c0484565cc85",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2022/ph_2022.pdf",
+    "graded": 64,
+    "excluded": [
+      {
+        "section": "GA",
+        "n": "10",
+        "sourceAnswer": "MTA"
+      }
+    ]
+  },
+  "2022|CY": {
+    "sha256": "ef8040f56652500008263c541c19a15e441c2ee16e672bc26342acc71ec6fe0b",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2022/cy_2022.pdf",
+    "graded": 64,
+    "excluded": [
+      {
+        "section": "CY",
+        "n": "53",
+        "sourceAnswer": "A, C, D OR A, C"
+      }
+    ]
+  },
+  "2022|PI": {
+    "sha256": "5b7af38b37895f65e0c0a8cb7f4ebd40bbf04e6b28626c534605834738e873c6",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2022/pi_2022.pdf",
+    "graded": 65,
+    "excluded": []
+  },
+  "2022|EC": {
+    "sha256": "c06771669161b1268352c9d1f8b5b17cdc36445fdc6dd2adf8b027b97da53b96",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2022/ec_2022.pdf",
+    "graded": 64,
+    "excluded": [
+      {
+        "section": "EC",
+        "n": "52",
+        "sourceAnswer": "MTA"
+      }
+    ]
+  },
+  "2022|ST": {
+    "sha256": "66d635d66b27af7bf2b7cdfed0920df22a7b487759934b6e95a8db82592eb55d",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2022/st_2022.pdf",
+    "graded": 65,
+    "excluded": []
+  },
+  "2022|EE": {
+    "sha256": "3450bf7c02e1ee3173d067d70ae8f2ac50184f4fdc726d3cad143dbc571068d2",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2022/ee_2022.pdf",
+    "graded": 62,
+    "excluded": [
+      {
+        "section": "EE",
+        "n": "11",
+        "sourceAnswer": "B OR D"
+      },
+      {
+        "section": "EE",
+        "n": "56",
+        "sourceAnswer": "188 to 192 OR 198 to 202"
+      },
+      {
+        "section": "EE",
+        "n": "63",
+        "sourceAnswer": "675 to 700 OR 1725 to 1740"
+      }
+    ]
+  },
+  "2022|TF": {
+    "sha256": "4d9beb11c77949f533bf3188f2d35ac11656711c4ed2093e36b583a812b8cafa",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2022/tf_2022.pdf",
+    "graded": 63,
+    "excluded": [
+      {
+        "section": "TF",
+        "n": "12",
+        "sourceAnswer": "MTA"
+      },
+      {
+        "section": "TF",
+        "n": "13",
+        "sourceAnswer": "A OR D"
+      }
+    ]
+  },
+  "2022|ES": {
+    "sha256": "6ca9dfa58c2e28bbc159e05e01e28af4286aede10364a36700f310f075be7c38",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2022/es_2022.pdf",
+    "graded": 64,
+    "excluded": [
+      {
+        "section": "ES",
+        "n": "27",
+        "sourceAnswer": "A OR D"
+      }
+    ]
+  },
+  "2022|XE": {
+    "sha256": "1844936b2dffc8e5cb2c027cf4a96caf76b714d1b0a9fa782bcd9af4862f4ccf",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2022/xe_2022.pdf",
+    "graded": 174,
+    "excluded": [
+      {
+        "section": "XE-B",
+        "n": "37",
+        "sourceAnswer": "MTA"
+      }
+    ]
+  },
+  "2022|EY": {
+    "sha256": "6924a4eb97ace8dc21e592095b2d087628e0d33578c434577aa2c1ce777f7f3e",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2022/ey_2022.pdf",
+    "graded": 64,
+    "excluded": [
+      {
+        "section": "GA",
+        "n": "10",
+        "sourceAnswer": "MTA"
+      }
+    ]
+  },
+  "2022|XH": {
+    "sha256": "a8d04e55762d336c628ec3fa4185e6f912f46e7f5a11e04278ac5386bd961377",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/2022/xh_2022.pdf",
+    "graded": 375,
+    "excluded": [
+      {
+        "section": "XH-C1 · XH-B1",
+        "n": "22",
+        "sourceAnswer": "A OR D"
+      },
+      {
+        "section": "XH-C1 · XH-B1",
+        "n": "24",
+        "sourceAnswer": "A, D OR A, B, D"
+      },
+      {
+        "section": "XH-C2 · XH-B1",
+        "n": "22",
+        "sourceAnswer": "A OR D"
+      },
+      {
+        "section": "XH-C2 · XH-B1",
+        "n": "24",
+        "sourceAnswer": "A, D OR A, B, D"
+      },
+      {
+        "section": "XH-C3 · XH-B1",
+        "n": "22",
+        "sourceAnswer": "A OR D"
+      },
+      {
+        "section": "XH-C3 · XH-B1",
+        "n": "24",
+        "sourceAnswer": "A, D OR A, B, D"
+      },
+      {
+        "section": "XH-C3",
+        "n": "28",
+        "sourceAnswer": "MTA"
+      },
+      {
+        "section": "XH-C4 · XH-B1",
+        "n": "22",
+        "sourceAnswer": "A OR D"
+      },
+      {
+        "section": "XH-C4 · XH-B1",
+        "n": "24",
+        "sourceAnswer": "A, D OR A, B, D"
+      },
+      {
+        "section": "XH-C4",
+        "n": "58",
+        "sourceAnswer": "A,B OR A, B, C"
+      },
+      {
+        "section": "XH-C5 · XH-B1",
+        "n": "22",
+        "sourceAnswer": "A OR D"
+      },
+      {
+        "section": "XH-C5 · XH-B1",
+        "n": "24",
+        "sourceAnswer": "A, D OR A, B, D"
+      },
+      {
+        "section": "XH-C5",
+        "n": "59",
+        "sourceAnswer": "A OR A,C"
+      },
+      {
+        "section": "XH-C6 · XH-B1",
+        "n": "22",
+        "sourceAnswer": "A OR D"
+      },
+      {
+        "section": "XH-C6 · XH-B1",
+        "n": "24",
+        "sourceAnswer": "A, D OR A, B, D"
+      }
+    ]
+  },
+  "2022|GE": {
+    "sha256": "058e02eb0686a5e045025cddfe82ac6aaa427357b178e4f705554249fa7ca11a",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2022/ge_2022.pdf",
+    "graded": 83,
+    "excluded": [
+      {
+        "section": "GA",
+        "n": "5",
+        "sourceAnswer": "B OR C"
+      }
+    ]
+  },
+  "2022|XL": {
+    "sha256": "b4e11410fc76be323035d3a159b42a9c0a87c004606ed39fafe4359e49cc1d00",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2022/xl_2022.pdf",
+    "graded": 122,
+    "excluded": []
+  },
+  "2022|GG": {
+    "sha256": "fa0750233fa129676f861d781a326ddd5fcd7c26e7bf62b843ef553a837aaaa3",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2022/gg-merged_2022.pdf",
+    "graded": 128,
+    "excluded": [
+      {
+        "section": "GG-1 · GG",
+        "n": "36",
+        "sourceAnswer": "A, C, D OR A, C"
+      },
+      {
+        "section": "GG-1 · GG",
+        "n": "57",
+        "sourceAnswer": "A, B, C OR A,B"
+      }
+    ]
+  },
+  "2021|AE": {
+    "sha256": "63addc6ff46670471757435d90c1bff401be4dd6da1e1da6c9b467aa6f0c035a",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2021/ae_2021.pdf",
+    "graded": 5,
+    "excluded": [
+      "Only individually reviewed rows from this scanned final key appear."
+    ]
+  },
+  "2021|IN": {
+    "sha256": "99cf7e341abf0291d9aedfcb1ad82c5caa835092620ea33470a2133be19fc128",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2021/in_2021.pdf",
+    "graded": 5,
+    "excluded": [
+      "Only individually reviewed rows from this scanned final key appear."
+    ]
+  },
+  "2021|AG": {
+    "sha256": "fcafc37956be97e158c49f1b027ce323df5d8adb2ac1fa9ded7e87eda4d2ad8f",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2021/ag_2021.pdf",
+    "graded": 5,
+    "excluded": [
+      "Only individually reviewed rows from this scanned final key appear."
+    ]
+  },
+  "2021|MA": {
+    "sha256": "fbc6bf328fe62d3fab36c7b14d72cbfb8d75ec5cd5ecb3baf3a25108741fed3a",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2021/ma_2021.pdf",
+    "graded": 5,
+    "excluded": [
+      "Only individually reviewed rows from this scanned final key appear."
+    ]
+  },
+  "2021|AR": {
+    "sha256": "1b8c8f60ad823a2ee39fad132626984cee42d5d60be81ebba18b7513b1c0f91c",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2021/ar_2021.pdf",
+    "graded": 4,
+    "excluded": [
+      "Only individually reviewed rows from this scanned final key appear."
+    ]
+  },
+  "2021|ME": {
+    "sha256": "ed2c5dc23053d93cc080b26677c612aed96de5add11ac87af989fb63ca2ef862",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2021/me_merged_2021.pdf",
+    "graded": 5,
+    "excluded": [
+      "Only individually reviewed rows from this scanned final key appear."
+    ]
+  },
+  "2021|BM": {
+    "sha256": "69a46a984a9e9cec4f3a3b157e592e946b2e4b107db495ea2e367e878ce13d98",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2021/bm_2021.pdf",
+    "graded": 5,
+    "excluded": [
+      "Only individually reviewed rows from this scanned final key appear."
+    ]
+  },
+  "2021|MN": {
+    "sha256": "4283724a1427626922b13bc906522d071e492f1efed381d4e63ccc8b363d56f3",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2021/mn_2021.pdf",
+    "graded": 5,
+    "excluded": [
+      "Only individually reviewed rows from this scanned final key appear."
+    ]
+  },
+  "2021|BT": {
+    "sha256": "5e544cacd045a3f12b624542f8213b93932ebf44faff1cbb3d4fa41b86ad1be6",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2021/bt_2021.pdf",
+    "graded": 5,
+    "excluded": [
+      "Only individually reviewed rows from this scanned final key appear."
+    ]
+  },
+  "2021|MT": {
+    "sha256": "a5ac7b0737422bb543f932cdb79623b6e3c33ff1569a5b0e3916421296bf32ab",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2021/mt_2021.pdf",
+    "graded": 5,
+    "excluded": [
+      "Only individually reviewed rows from this scanned final key appear."
+    ]
+  },
+  "2021|CE": {
+    "sha256": "4da79125f69bbb2fd99b495e9c5b6dd76746b2c041445c4988e0372cdbe8e5df",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2021/ce_merged_2021.pdf",
+    "graded": 5,
+    "excluded": [
+      "Only individually reviewed rows from this scanned final key appear."
+    ]
+  },
+  "2021|PE": {
+    "sha256": "c97e8623c327f93b010bda65c8828a9beccabcbea4c65344c14a71122cdde7e1",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2021/pe_2021.pdf",
+    "graded": 4,
+    "excluded": [
+      "Only individually reviewed rows from this scanned final key appear."
+    ]
+  },
+  "2021|CH": {
+    "sha256": "14edd654342e8b715d451f2867f4cf0acb3b9aef084dee9fef39701b36631423",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2021/ch_2021.pdf",
+    "graded": 5,
+    "excluded": [
+      "Only individually reviewed rows from this scanned final key appear."
+    ]
+  },
+  "2021|PH": {
+    "sha256": "c6a61d82d1e447c5f99851e083f5e80314690bebdc975091f7e596fb1da5fd2a",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2021/ph_2021.pdf",
+    "graded": 5,
+    "excluded": [
+      "Only individually reviewed rows from this scanned final key appear."
+    ]
+  },
+  "2021|CS": {
+    "sha256": "856c52ae348b6b0583fdb1ee3d7664e9d5752bc50068ca6b33d334b2c453edd4",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2021/cs_merged_2021.pdf",
+    "graded": 5,
+    "excluded": [
+      "Only individually reviewed rows from this scanned final key appear."
+    ]
+  },
+  "2021|PI": {
+    "sha256": "11226e1e085220055ac7a7900b3bcdcfe9606617f7e7c52f7638387df22513b9",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2021/pi_2021.pdf",
+    "graded": 5,
+    "excluded": [
+      "Only individually reviewed rows from this scanned final key appear."
+    ]
+  },
+  "2021|CY": {
+    "sha256": "919c961fbf93817d23bfc3eb7967230461a2e05c8bc6f1f69754fdf4dbef1468",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2021/cy_2021.pdf",
+    "graded": 5,
+    "excluded": [
+      "Only individually reviewed rows from this scanned final key appear."
+    ]
+  },
+  "2021|ST": {
+    "sha256": "e60e497921e9e177b6f5c34a53f336d807a73e4ceecfa025c7a667be48dbf23d",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2021/st_2021.pdf",
+    "graded": 5,
+    "excluded": [
+      "Only individually reviewed rows from this scanned final key appear."
+    ]
+  },
+  "2021|EC": {
+    "sha256": "e3efdfbe87b7492a3ba5325fc4e615879ba8107057be935bffdf0c98f2bb8fe3",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2021/ec_2021.pdf",
+    "graded": 5,
+    "excluded": [
+      "Only individually reviewed rows from this scanned final key appear."
+    ]
+  },
+  "2021|TF": {
+    "sha256": "8b310cbb2db27c14cb0936289113687b87a9b42d78e9e861044e8c0fa914b5f9",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2021/tf_2021.pdf",
+    "graded": 5,
+    "excluded": [
+      "Only individually reviewed rows from this scanned final key appear."
+    ]
+  },
+  "2021|EE": {
+    "sha256": "7e9a81806327d1085206e0873f088f2a2086126f128f1cfa60b016e0f333b151",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2021/ee_2021.pdf",
+    "graded": 5,
+    "excluded": [
+      "Only individually reviewed rows from this scanned final key appear."
+    ]
+  },
+  "2021|XE": {
+    "sha256": "fc85a74b0b20049a125d0f3dd007af68b37367dbfd6d89f452d399bd4351e558",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2021/xe_2021_merged.pdf",
+    "graded": 5,
+    "excluded": [
+      "Only individually reviewed rows from this scanned final key appear."
+    ]
+  },
+  "2021|ES": {
+    "sha256": "2b18db88d704419ad273c6b0da38b41ad807c782b8f3f7da0f34d2606da4ac63",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2021/es_2021.pdf",
+    "graded": 5,
+    "excluded": [
+      "Only individually reviewed rows from this scanned final key appear."
+    ]
+  },
+  "2021|XH": {
+    "sha256": "7fa8fe5d5a43ce82be853cfc25cea4f6cf9e65611ec3a94b7931e3fbc9ce04c8",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2021/xh-2021_merged.pdf",
+    "graded": 5,
+    "excluded": [
+      "Only individually reviewed rows from this scanned final key appear."
+    ]
+  },
+  "2021|EY": {
+    "sha256": "35d9a576593baa57f31d7c73de93c4e4bbd98cfc663f9f9ea2b070b78228e2d6",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2021/ey_2021.pdf",
+    "graded": 5,
+    "excluded": [
+      "Only individually reviewed rows from this scanned final key appear."
+    ]
+  },
+  "2021|XL": {
+    "sha256": "7d656863d9dd009a6172e79e432aa095c6db908496d664f6966680b0b7eb0cb8",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2021/xl-2021_merged.pdf",
+    "graded": 5,
+    "excluded": [
+      "Only individually reviewed rows from this scanned final key appear."
+    ]
+  },
+  "2021|GG": {
+    "sha256": "72ad533be52c28b85d458e232a923bff13c5768d9fa1f49b3ca90c57b9af1d46",
+    "keySource": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2021/gg_2021.pdf",
+    "graded": 5,
+    "excluded": [
+      "Only individually reviewed rows from this scanned final key appear."
+    ]
+  }
+}

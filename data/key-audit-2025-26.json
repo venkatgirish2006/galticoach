@@ -1,0 +1,1889 @@
+{
+  "2026|AE": {
+    "edition": "2026|AE",
+    "session": "2",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2026/Keys/AE_Keys.pdf",
+    "sha256": "73b23646b81d56622051329be8fbc88cab97f40556093a7ad9baca5bca32f572",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 63,
+    "publishedBySection": {
+      "GA": 10,
+      "AE": 55
+    },
+    "scorableByType": {
+      "MCQ": 29,
+      "MSQ": 13,
+      "NAT": 21
+    },
+    "excluded": [
+      {
+        "n": "35",
+        "section": "AE",
+        "type": "NAT",
+        "marks": 1,
+        "page": 1,
+        "printed": "MTA*",
+        "reason": "Marks to all"
+      },
+      {
+        "n": "46",
+        "section": "AE",
+        "type": "MSQ",
+        "marks": 2,
+        "page": 2,
+        "printed": "MTA*",
+        "reason": "Marks to all"
+      }
+    ],
+    "multipleAcceptedAnswers": []
+  },
+  "2026|IN": {
+    "edition": "2026|IN",
+    "session": "1",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2026/Keys/IN_Keys.pdf",
+    "sha256": "382fdae50983632013846146ede6c023f28b62cf16177a1b02474a0393d94838",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 63,
+    "publishedBySection": {
+      "GA": 10,
+      "IN": 55
+    },
+    "scorableByType": {
+      "MCQ": 44,
+      "MSQ": 5,
+      "NAT": 14
+    },
+    "excluded": [
+      {
+        "n": "15",
+        "section": "IN",
+        "type": "MCQ",
+        "marks": 1,
+        "page": 1,
+        "printed": "MTA*",
+        "reason": "Marks to all"
+      },
+      {
+        "n": "55",
+        "section": "IN",
+        "type": "MSQ",
+        "marks": 2,
+        "page": 2,
+        "printed": "MTA*",
+        "reason": "Marks to all"
+      }
+    ],
+    "multipleAcceptedAnswers": []
+  },
+  "2026|AG": {
+    "edition": "2026|AG",
+    "session": "1",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2026/Keys/AG_Keys.pdf",
+    "sha256": "8dc9fa169bce9930b32a8a95bac818f274e91671e74fafc50d179c6da339a347",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "AG": 55
+    },
+    "scorableByType": {
+      "MCQ": 44,
+      "NAT": 21
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  },
+  "2026|MA": {
+    "edition": "2026|MA",
+    "session": "1",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2026/Keys/MA_Keys.pdf",
+    "sha256": "6674bfa9892a439e0daf27ec38d2afcbe4e32ebba4acbe61bbae2918e4f68615",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "MA": 55
+    },
+    "scorableByType": {
+      "MCQ": 32,
+      "MSQ": 14,
+      "NAT": 19
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  },
+  "2026|AR": {
+    "edition": "2026|AR",
+    "session": "8",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2026/Keys/AR_Keys.pdf",
+    "sha256": "9fe1623e371021941481e23fda20411111e843fe7d21bce930298d6175f9d095",
+    "pages": 2,
+    "publishedRows": 81,
+    "scorableRows": 81,
+    "publishedBySection": {
+      "GA": 10,
+      "AR": 39,
+      "AR-B1": 16,
+      "AR-B2": 16
+    },
+    "scorableByType": {
+      "MCQ": 36,
+      "MSQ": 21,
+      "NAT": 24
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  },
+  "2026|ME": {
+    "edition": "2026|ME",
+    "session": "6",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2026/Keys/ME_Keys.pdf",
+    "sha256": "e6eb2cb84fec93c3b90dedda247aedd6ce7db91cddb87b881ed9433f1bd13c32",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "ME": 55
+    },
+    "scorableByType": {
+      "MCQ": 45,
+      "NAT": 20
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": [
+      {
+        "n": "52",
+        "section": "ME",
+        "page": 2,
+        "printed": "-0.61 to -0.57 OR 0.57 to 0.61"
+      }
+    ]
+  },
+  "2026|BM": {
+    "edition": "2026|BM",
+    "session": "6",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2026/Keys/BM_Keys.pdf",
+    "sha256": "60ffd5c376132f5e5b5a280227e88d9419f627b434b53f17dddbe93966d10272",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "BM": 55
+    },
+    "scorableByType": {
+      "MCQ": 47,
+      "NAT": 14,
+      "MSQ": 4
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  },
+  "2026|MN": {
+    "edition": "2026|MN",
+    "session": "1",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2026/Keys/MN_Keys.pdf",
+    "sha256": "c268d586a2b98c2475b4326f308a9ee094b4c26e6455fbedde7a9a6345d7c393",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 64,
+    "publishedBySection": {
+      "GA": 10,
+      "MN": 55
+    },
+    "scorableByType": {
+      "MCQ": 36,
+      "MSQ": 1,
+      "NAT": 27
+    },
+    "excluded": [
+      {
+        "n": "44",
+        "section": "MN",
+        "type": "MCQ",
+        "marks": 2,
+        "page": 2,
+        "printed": "MTA*",
+        "reason": "Marks to all"
+      }
+    ],
+    "multipleAcceptedAnswers": [
+      {
+        "n": "50",
+        "section": "MN",
+        "page": 2,
+        "printed": "3.10 to 3.40 OR 12.60 to 12.64"
+      }
+    ]
+  },
+  "2026|BT": {
+    "edition": "2026|BT",
+    "session": "2",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2026/Keys/BT_Keys.pdf",
+    "sha256": "6217ff1b718a162b546025b960dbf02925d3792e64f3c2d14c3906886709bdbd",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "BT": 55
+    },
+    "scorableByType": {
+      "MCQ": 31,
+      "MSQ": 14,
+      "NAT": 20
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  },
+  "2026|MT": {
+    "edition": "2026|MT",
+    "session": "6",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2026/Keys/MT_Keys.pdf",
+    "sha256": "2702e1618384549278b76d2fe82d02e7d30fcebd56f105bdaee5adc3be2d0784",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "MT": 55
+    },
+    "scorableByType": {
+      "MCQ": 36,
+      "MSQ": 3,
+      "NAT": 26
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": [
+      {
+        "n": "57",
+        "section": "MT",
+        "page": 2,
+        "printed": "4 to 4 OR 8 to 8"
+      }
+    ]
+  },
+  "2026|CE-1": {
+    "edition": "2026|CE-1",
+    "session": "5",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2026/Keys/CE1_Keys.pdf",
+    "sha256": "2c987f8ce3d388dc053a9be4e564327c61794ca548136e8736087ca792a554a7",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 64,
+    "publishedBySection": {
+      "GA": 10,
+      "CE-1": 55
+    },
+    "scorableByType": {
+      "MCQ": 30,
+      "MSQ": 6,
+      "NAT": 28
+    },
+    "excluded": [
+      {
+        "n": "19",
+        "section": "CE-1",
+        "type": "MCQ",
+        "marks": 1,
+        "page": 1,
+        "printed": "MTA*",
+        "reason": "Marks to all"
+      }
+    ],
+    "multipleAcceptedAnswers": [
+      {
+        "n": "62",
+        "section": "CE-1",
+        "page": 2,
+        "printed": "-5 to -5 OR 5 to 5"
+      }
+    ]
+  },
+  "2026|NM": {
+    "edition": "2026|NM",
+    "session": "4",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2026/Keys/NM_Keys.pdf",
+    "sha256": "7ce1deb8f15e0914a51f7048826f66ea4a654bef99b5801ad42db0349f20a96e",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "NM": 55
+    },
+    "scorableByType": {
+      "MCQ": 33,
+      "MSQ": 16,
+      "NAT": 16
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  },
+  "2026|CE-2": {
+    "edition": "2026|CE-2",
+    "session": "6",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2026/Keys/CE2_Keys.pdf",
+    "sha256": "ec11c0f2afe97f2d8814a532a54e511c2ee72b8a2f609c95e4630aab2bdeb400",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "CE-2": 55
+    },
+    "scorableByType": {
+      "MCQ": 36,
+      "MSQ": 4,
+      "NAT": 25
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  },
+  "2026|PE": {
+    "edition": "2026|PE",
+    "session": "4",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2026/Keys/PE_Keys.pdf",
+    "sha256": "395121936ddae8f2307239034307448c6e95dbfcc0ca6ca9f1b747bd50becff7",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "PE": 55
+    },
+    "scorableByType": {
+      "MCQ": 31,
+      "MSQ": 16,
+      "NAT": 18
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  },
+  "2026|CH": {
+    "edition": "2026|CH",
+    "session": "2",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2026/Keys/CH_Keys.pdf",
+    "sha256": "9b26e941b6bcb247a79df9590246a3ba91e801868c51e2b61374fb51d0cc3ed2",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "CH": 55
+    },
+    "scorableByType": {
+      "MCQ": 39,
+      "MSQ": 5,
+      "NAT": 21
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  },
+  "2026|PH": {
+    "edition": "2026|PH",
+    "session": "2",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2026/Keys/PH_Keys.pdf",
+    "sha256": "ecd21cc77abcf6b2744b5d030900c027dcfece45bee044032d5c2f95b37e50c4",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "PH": 55
+    },
+    "scorableByType": {
+      "MCQ": 37,
+      "MSQ": 11,
+      "NAT": 17
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  },
+  "2026|CS-1": {
+    "edition": "2026|CS-1",
+    "session": "3",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2026/Keys/CS1_Keys.pdf",
+    "sha256": "7386d012225f9feb7dad1c9ab20c7f7bfc60b2ec91a1f768a49f5bd5bb9b2f28",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "CS-1": 55
+    },
+    "scorableByType": {
+      "MCQ": 28,
+      "MSQ": 24,
+      "NAT": 13
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  },
+  "2026|PI": {
+    "edition": "2026|PI",
+    "session": "5",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2026/Keys/PI_Keys.pdf",
+    "sha256": "5fac373fdc0ab494946ca1b9a6643d9fa2f1981cda3ac00ea344b1e34d3efa5a",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "PI": 55
+    },
+    "scorableByType": {
+      "MCQ": 33,
+      "MSQ": 12,
+      "NAT": 20
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  },
+  "2026|CS-2": {
+    "edition": "2026|CS-2",
+    "session": "4",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2026/Keys/CS2_Keys.pdf",
+    "sha256": "21cf19f9d4d5b1e93f87e0c8dd1dfe8edd06c1f4c8b3d4fc68b9d2529ea77f22",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "CS-2": 55
+    },
+    "scorableByType": {
+      "MCQ": 35,
+      "MSQ": 11,
+      "NAT": 19
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  },
+  "2026|ST": {
+    "edition": "2026|ST",
+    "session": "3",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2026/Keys/ST_Keys.pdf",
+    "sha256": "99ffbae0010c4508c363bb665c05e63a15dc93ad8e65718d548f1789f1987f18",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "ST": 55
+    },
+    "scorableByType": {
+      "MCQ": 35,
+      "MSQ": 13,
+      "NAT": 17
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  },
+  "2026|CY": {
+    "edition": "2026|CY",
+    "session": "2",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2026/Keys/CY_Keys.pdf",
+    "sha256": "3a209bd7c1113e7d73b7f6b7bec6264888751fc315805e97cb4be5b3d5c04f0b",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "CY": 55
+    },
+    "scorableByType": {
+      "MCQ": 32,
+      "MSQ": 17,
+      "NAT": 16
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  },
+  "2026|TF": {
+    "edition": "2026|TF",
+    "session": "1",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2026/Keys/TF_Keys.pdf",
+    "sha256": "00852d3dcc42673ca03059376f542880df06da3d32188a21270ebc21be7ed07d",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "TF": 55
+    },
+    "scorableByType": {
+      "MCQ": 34,
+      "MSQ": 13,
+      "NAT": 18
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  },
+  "2026|DA": {
+    "edition": "2026|DA",
+    "session": "8",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2026/Keys/DA_Keys.pdf",
+    "sha256": "f94cf2caf46e84cd06cc1591f375403b04466f8fa71e64ca87b49804d1e8dceb",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "DA": 55
+    },
+    "scorableByType": {
+      "MCQ": 33,
+      "MSQ": 14,
+      "NAT": 18
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  },
+  "2026|XE": {
+    "edition": "2026|XE",
+    "session": "1",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2026/Keys/XE_Keys.pdf",
+    "sha256": "2fab52ceb86e9e37b7d2f36bfbf7663e45903ca8e134deecbc058d6c60835061",
+    "pages": 5,
+    "publishedRows": 197,
+    "scorableRows": 197,
+    "publishedBySection": {
+      "GA": 10,
+      "XE-A": 11,
+      "XE-B": 22,
+      "XE-C": 22,
+      "XE-D": 22,
+      "XE-E": 22,
+      "XE-F": 22,
+      "XE-G": 22,
+      "XE-H": 22,
+      "XE-I": 22
+    },
+    "scorableByType": {
+      "MCQ": 96,
+      "MSQ": 33,
+      "NAT": 68
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  },
+  "2026|EC": {
+    "edition": "2026|EC",
+    "session": "7",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2026/Keys/EC_Keys.pdf",
+    "sha256": "adffe8de60903b5a74c2c8e7344ee541eea855edacc313f81cb8bf02a4486bd4",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "EC": 55
+    },
+    "scorableByType": {
+      "MCQ": 42,
+      "MSQ": 10,
+      "NAT": 13
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": [
+      {
+        "n": "64",
+        "section": "EC",
+        "page": 2,
+        "printed": "-36.50 to -34.50 OR 34.50 to 36.50"
+      }
+    ]
+  },
+  "2026|XH-C1": {
+    "edition": "2026|XH-C1",
+    "session": "2",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2026/Keys/XHC1_Keys.pdf",
+    "sha256": "92035afc9b07b2070d15ed21912ae278ebf7f5f4002103547c1ca8964b2f7b57",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "XH-B1": 16,
+      "XH-C1": 39
+    },
+    "scorableByType": {
+      "MCQ": 36,
+      "MSQ": 15,
+      "NAT": 14
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": [
+      {
+        "n": "61",
+        "section": "XH-C1",
+        "page": 2,
+        "printed": "187.0 to 188.0 OR 0 to 0"
+      }
+    ]
+  },
+  "2026|EE": {
+    "edition": "2026|EE",
+    "session": "5",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2026/Keys/EE_Keys.pdf",
+    "sha256": "355c6a0e07c59f99f181775c8efcc2d0604f420f41d1056a77170c49061d224c",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 64,
+    "publishedBySection": {
+      "GA": 10,
+      "EE": 55
+    },
+    "scorableByType": {
+      "MCQ": 47,
+      "MSQ": 5,
+      "NAT": 12
+    },
+    "excluded": [
+      {
+        "n": "58",
+        "section": "EE",
+        "type": "NAT",
+        "marks": 2,
+        "page": 2,
+        "printed": "MTA*",
+        "reason": "Marks to all"
+      }
+    ],
+    "multipleAcceptedAnswers": []
+  },
+  "2026|XH-C2": {
+    "edition": "2026|XH-C2",
+    "session": "2",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2026/Keys/XHC2_Keys.pdf",
+    "sha256": "e441c3d097f97f3d582784c923516b69a3e794edb52952c6182948dc87e6906b",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 64,
+    "publishedBySection": {
+      "GA": 10,
+      "XH-B1": 16,
+      "XH-C2": 39
+    },
+    "scorableByType": {
+      "MCQ": 34,
+      "MSQ": 28,
+      "NAT": 2
+    },
+    "excluded": [
+      {
+        "n": "39",
+        "section": "XH-C2",
+        "type": "MSQ",
+        "marks": 1,
+        "page": 2,
+        "printed": "A;B:D",
+        "reason": "Ambiguous delimiter in the published MSQ key"
+      }
+    ],
+    "multipleAcceptedAnswers": []
+  },
+  "2026|ES": {
+    "edition": "2026|ES",
+    "session": "1",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2026/Keys/ES_Keys.pdf",
+    "sha256": "37c32f55f3af6db51cf47926b57d2e7c41c3a02e7bb72100b8122b69af59c9c0",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "ES": 55
+    },
+    "scorableByType": {
+      "MCQ": 33,
+      "MSQ": 11,
+      "NAT": 21
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  },
+  "2026|XH-C3": {
+    "edition": "2026|XH-C3",
+    "session": "2",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2026/Keys/XHC3_Keys.pdf",
+    "sha256": "355b30e27d44937a0ac2907f70d5a353ead686d5fc1b637b995d3015bc1604fb",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "XH-B1": 16,
+      "XH-C3": 39
+    },
+    "scorableByType": {
+      "MCQ": 37,
+      "MSQ": 24,
+      "NAT": 4
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  },
+  "2026|EY": {
+    "edition": "2026|EY",
+    "session": "4",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2026/Keys/EY_Keys.pdf",
+    "sha256": "e77b6a1b2568be05e8ad4bfee0cb7c6164ef0da3ffcaacf48fc4202ae56c72b8",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "EY": 55
+    },
+    "scorableByType": {
+      "MCQ": 45,
+      "MSQ": 14,
+      "NAT": 6
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  },
+  "2026|XH-C4": {
+    "edition": "2026|XH-C4",
+    "session": "2",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2026/Keys/XHC4_Keys.pdf",
+    "sha256": "0bd345a83d2346ff6afef83344a7228746f83c5c804f6dca09d9902cf6b3b5d4",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "XH-B1": 16,
+      "XH-C4": 39
+    },
+    "scorableByType": {
+      "MCQ": 40,
+      "MSQ": 23,
+      "NAT": 2
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  },
+  "2026|GE": {
+    "edition": "2026|GE",
+    "session": "2",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2026/Keys/GE_Keys.pdf",
+    "sha256": "21cb0a9f73c7e196ea14e1862a008cc5a940982dfc560cc1933a3e184dc0ba17",
+    "pages": 3,
+    "publishedRows": 84,
+    "scorableRows": 83,
+    "publishedBySection": {
+      "GA": 10,
+      "GE-A": 36,
+      "GE-B-SI": 19,
+      "GE-B-SII": 19
+    },
+    "scorableByType": {
+      "MCQ": 48,
+      "MSQ": 18,
+      "NAT": 17
+    },
+    "excluded": [
+      {
+        "n": "31",
+        "section": "GE-A",
+        "type": "MCQ",
+        "marks": 2,
+        "page": 1,
+        "printed": "MTA*",
+        "reason": "Marks to all"
+      }
+    ],
+    "multipleAcceptedAnswers": []
+  },
+  "2026|XH-C5": {
+    "edition": "2026|XH-C5",
+    "session": "2",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2026/Keys/XHC5_Keys.pdf",
+    "sha256": "187b72cfebf01250f3fa463af91b450eb8bcb38d176056991358bf48de302723",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "XH-B1": 16,
+      "XH-C5": 39
+    },
+    "scorableByType": {
+      "MCQ": 39,
+      "MSQ": 24,
+      "NAT": 2
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  },
+  "2026|GG-1": {
+    "edition": "2026|GG-1",
+    "session": "1",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2026/Keys/GG1_Keys.pdf",
+    "sha256": "cfafeedeefb9ed18b958fc2f45aa4849a206133b3bcacb77a4ac04114f74e835",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "GG": 16,
+      "GG1": 39
+    },
+    "scorableByType": {
+      "MCQ": 31,
+      "MSQ": 18,
+      "NAT": 16
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  },
+  "2026|XH-C6": {
+    "edition": "2026|XH-C6",
+    "session": "2",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2026/Keys/XHC6_Keys.pdf",
+    "sha256": "7a8323d67059d9d9ec832e7ee86266e9cd28cb06e571b81a51b86291178148f8",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "XH-B1": 16,
+      "XH-C6": 39
+    },
+    "scorableByType": {
+      "MCQ": 41,
+      "MSQ": 22,
+      "NAT": 2
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  },
+  "2026|GG-2": {
+    "edition": "2026|GG-2",
+    "session": "1",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2026/Keys/GG2_Keys.pdf",
+    "sha256": "5a9fd732793ad10cddc29e31c7b94cff83d81ca9b2e2defd1828c605601696b2",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "GG": 16,
+      "GG2": 39
+    },
+    "scorableByType": {
+      "MCQ": 30,
+      "MSQ": 16,
+      "NAT": 19
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  },
+  "2026|XL": {
+    "edition": "2026|XL",
+    "session": "1",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2026/Keys/XL_Keys.pdf",
+    "sha256": "311844e9c8df4afce15792def76de42cfc84bb98c44501d24b6673d4b0686a37",
+    "pages": 3,
+    "publishedRows": 122,
+    "scorableRows": 121,
+    "publishedBySection": {
+      "GA": 10,
+      "XL-P": 17,
+      "XL-Q": 19,
+      "XL-R": 19,
+      "XL-S": 19,
+      "XL-T": 19,
+      "XL-U": 19
+    },
+    "scorableByType": {
+      "MCQ": 72,
+      "MSQ": 32,
+      "NAT": 17
+    },
+    "excluded": [
+      {
+        "n": "46",
+        "section": "XL-Q",
+        "type": "NAT",
+        "marks": 2,
+        "page": 2,
+        "printed": "MTA*",
+        "reason": "Marks to all"
+      }
+    ],
+    "multipleAcceptedAnswers": []
+  },
+  "2025|AE": {
+    "edition": "2025|AE",
+    "session": "5",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2025_Key/AE_Keys.pdf",
+    "sha256": "72e49bdb2174d6eee146821005dc4dab2f20dfecf6e018a9c6ca86cd9ac734e6",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "AE": 55
+    },
+    "scorableByType": {
+      "MCQ": 35,
+      "NAT": 28,
+      "MSQ": 2
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  },
+  "2025|IN": {
+    "edition": "2025|IN",
+    "session": "2",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2025_Key/IN_Keys.pdf",
+    "sha256": "a1c0674f54353c97fdd5d58bf17344bc281ba55086f16e20e232504d43147f7d",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 64,
+    "publishedBySection": {
+      "GA": 10,
+      "IN": 55
+    },
+    "scorableByType": {
+      "MCQ": 43,
+      "MSQ": 4,
+      "NAT": 17
+    },
+    "excluded": [
+      {
+        "n": "59",
+        "section": "IN",
+        "type": "NAT",
+        "marks": 2,
+        "page": 2,
+        "printed": "MTA*",
+        "reason": "Marks to all"
+      }
+    ],
+    "multipleAcceptedAnswers": []
+  },
+  "2025|AG": {
+    "edition": "2025|AG",
+    "session": "1",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2025_Key/AG_Keys.pdf",
+    "sha256": "7b1bc8f52e69ebad6895e0c9cc052f99950e0b9b2bf79576aca08acb1f7214b6",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "AG": 55
+    },
+    "scorableByType": {
+      "MCQ": 27,
+      "MSQ": 8,
+      "NAT": 30
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  },
+  "2025|MA": {
+    "edition": "2025|MA",
+    "session": "1",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2025_Key/MA_Keys.pdf",
+    "sha256": "99aa0eaad08f6df68b0175d6c2314db4d84044434b66e44fd5b75339d9ed935e",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "MA": 55
+    },
+    "scorableByType": {
+      "MCQ": 34,
+      "MSQ": 17,
+      "NAT": 14
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  },
+  "2025|AR": {
+    "edition": "2025|AR",
+    "session": "3",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2025_Key/AR_Keys.pdf",
+    "sha256": "c090c7ff40476ab9bad33ea8dfcae57fb4fbf0a426e91ea549894c5c1e73ceba",
+    "pages": 3,
+    "publishedRows": 81,
+    "scorableRows": 79,
+    "publishedBySection": {
+      "GA": 10,
+      "AR": 39,
+      "AR-B1": 16,
+      "AR-B2": 16
+    },
+    "scorableByType": {
+      "MCQ": 49,
+      "MSQ": 10,
+      "NAT": 20
+    },
+    "excluded": [
+      {
+        "n": "37",
+        "section": "AR",
+        "type": "MSQ",
+        "marks": 2,
+        "page": 2,
+        "printed": "MTA*",
+        "reason": "Marks to all"
+      },
+      {
+        "n": "52",
+        "section": "AR-B1",
+        "type": "MCQ",
+        "marks": 1,
+        "page": 2,
+        "printed": "MTA*",
+        "reason": "Marks to all"
+      }
+    ],
+    "multipleAcceptedAnswers": []
+  },
+  "2025|ME": {
+    "edition": "2025|ME",
+    "session": "3",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2025_Key/ME_Keys.pdf",
+    "sha256": "b434d7c27aef0c6e40f89973ed22cd4e299fab26b5a48f7eaa1fc35df075d3bc",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "ME": 55
+    },
+    "scorableByType": {
+      "MCQ": 38,
+      "NAT": 26,
+      "MSQ": 1
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": [
+      {
+        "n": "56",
+        "section": "ME",
+        "page": 2,
+        "printed": "-0.29 to -0.25 OR 0.25 to 0.29"
+      },
+      {
+        "n": "61",
+        "section": "ME",
+        "page": 2,
+        "printed": "12.00 to 14.20 OR 18.00 to 28.40 OR 32.00 to 34.20"
+      }
+    ]
+  },
+  "2025|BM": {
+    "edition": "2025|BM",
+    "session": "6",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2025_Key/BM_Keys.pdf",
+    "sha256": "398749ee0a1b8d49601e9eaee68502f658b0adddc571ebc5ff2d14bf127c8b3a",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 64,
+    "publishedBySection": {
+      "GA": 10,
+      "BM": 55
+    },
+    "scorableByType": {
+      "MCQ": 40,
+      "MSQ": 9,
+      "NAT": 15
+    },
+    "excluded": [
+      {
+        "n": "8",
+        "section": "GA",
+        "type": "MCQ",
+        "marks": 2,
+        "page": 1,
+        "printed": "MTA*",
+        "reason": "Marks to all"
+      }
+    ],
+    "multipleAcceptedAnswers": []
+  },
+  "2025|MN": {
+    "edition": "2025|MN",
+    "session": "8",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2025_Key/MN_Keys.pdf",
+    "sha256": "b54b33f5162e979795c2d7109634bb1a68f280c1af2fe93c43b4afb45e54f1ba",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "MN": 55
+    },
+    "scorableByType": {
+      "MCQ": 31,
+      "NAT": 33,
+      "MSQ": 1
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  },
+  "2025|BT": {
+    "edition": "2025|BT",
+    "session": "7",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2025_Key/BT_Keys.pdf",
+    "sha256": "a1be102065d14964394c8cf1a7d05c0b1c986ae1f1f13aa1dfea1684813cca0e",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "BT": 55
+    },
+    "scorableByType": {
+      "MCQ": 33,
+      "MSQ": 15,
+      "NAT": 17
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  },
+  "2025|MT": {
+    "edition": "2025|MT",
+    "session": "2",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2025_Key/MT_Keys.pdf",
+    "sha256": "dded728c176fdac6969580b6807b94e1df6df4d6cfbbad18a9fcb6af5f691553",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "MT": 55
+    },
+    "scorableByType": {
+      "MCQ": 32,
+      "MSQ": 11,
+      "NAT": 22
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  },
+  "2025|CE-1": {
+    "edition": "2025|CE-1",
+    "session": "7",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2025_Key/CE1_Keys.pdf",
+    "sha256": "2aaf91e7c238fcf0ba9af180c26402473a81be116a409e510007ca1b9939053a",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "CE-1": 55
+    },
+    "scorableByType": {
+      "MCQ": 32,
+      "MSQ": 11,
+      "NAT": 22
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  },
+  "2025|NM": {
+    "edition": "2025|NM",
+    "session": "2",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2025_Key/NM_Keys.pdf",
+    "sha256": "462a28b2457a3285ff23abb7b377259829d000eab631ef5d331d3e396478db28",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "NM": 55
+    },
+    "scorableByType": {
+      "MCQ": 37,
+      "MSQ": 6,
+      "NAT": 22
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  },
+  "2025|CE-2": {
+    "edition": "2025|CE-2",
+    "session": "8",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2025_Key/CE2_Keys.pdf",
+    "sha256": "cf3b9e893ddd1a1149446f7f93b4aa187fd43db8fa90e8e4edc133df98d16eef",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "CE-2": 55
+    },
+    "scorableByType": {
+      "MCQ": 28,
+      "MSQ": 15,
+      "NAT": 22
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  },
+  "2025|PE": {
+    "edition": "2025|PE",
+    "session": "3",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2025_Key/PE_Keys.pdf",
+    "sha256": "098ef52684dea2fe7f1dace83462d4c2c488bd0f453f9061b64742665a5f3566",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "PE": 55
+    },
+    "scorableByType": {
+      "MCQ": 33,
+      "MSQ": 11,
+      "NAT": 21
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  },
+  "2025|CH": {
+    "edition": "2025|CH",
+    "session": "7",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2025_Key/CH_Keys.pdf",
+    "sha256": "eeb3a4bb601215e7ea6260c102f93474ec164a43f4d82726bb6bd38b16ad606c",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "CH": 55
+    },
+    "scorableByType": {
+      "MCQ": 36,
+      "MSQ": 4,
+      "NAT": 25
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": [
+      {
+        "n": "35",
+        "section": "CH",
+        "page": 2,
+        "printed": "0.04 to 0.05 OR 0.16 to 0.18"
+      }
+    ]
+  },
+  "2025|PH": {
+    "edition": "2025|PH",
+    "session": "7",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2025_Key/PH_Keys.pdf",
+    "sha256": "ba5da6cfa6aca545fab7b6052cda99f3dd668d5441399cfd8e92722e3683c42d",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "PH": 55
+    },
+    "scorableByType": {
+      "MCQ": 34,
+      "MSQ": 18,
+      "NAT": 13
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  },
+  "2025|CS-1": {
+    "edition": "2025|CS-1",
+    "session": "1",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2025_Key/CS1_Keys.pdf",
+    "sha256": "5de4a3171f8e9629832f2080b178e802fc81945e44826ac45e82c635d9959f2e",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "CS-1": 55
+    },
+    "scorableByType": {
+      "MCQ": 30,
+      "MSQ": 13,
+      "NAT": 22
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  },
+  "2025|PI": {
+    "edition": "2025|PI",
+    "session": "5",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2025_Key/PI_Keys.pdf",
+    "sha256": "0c07e88c1526fad0b1f4beb1bf7d5ce99d3e7671b7e9c1253b2b28131cae273c",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "PI": 55
+    },
+    "scorableByType": {
+      "MCQ": 34,
+      "NAT": 30,
+      "MSQ": 1
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  },
+  "2025|CS-2": {
+    "edition": "2025|CS-2",
+    "session": "2",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2025_Key/CS2_Keys.pdf",
+    "sha256": "cd046a9c634aad151adff94bae3addbcb846fb8ab78710e415c684b4b8bb966a",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "CS-2": 55
+    },
+    "scorableByType": {
+      "MCQ": 32,
+      "MSQ": 18,
+      "NAT": 15
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  },
+  "2025|ST": {
+    "edition": "2025|ST",
+    "session": "8",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2025_Key/ST_Keys.pdf",
+    "sha256": "01366346adb115cb9c48538d3c1696b7c96ddd8babb4f3c759a7cc3d3e5588de",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "ST": 55
+    },
+    "scorableByType": {
+      "MCQ": 35,
+      "NAT": 22,
+      "MSQ": 8
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  },
+  "2025|CY": {
+    "edition": "2025|CY",
+    "session": "5",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2025_Key/CY_Keys.pdf",
+    "sha256": "e6f0b13e831ae95290879fb488cd2cbe97b29717e1fd8983f37d305f44b86137",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "CY": 55
+    },
+    "scorableByType": {
+      "MCQ": 31,
+      "MSQ": 20,
+      "NAT": 14
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  },
+  "2025|TF": {
+    "edition": "2025|TF",
+    "session": "2",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2025_Key/TF_Keys.pdf",
+    "sha256": "adb4c97b98d5f3b888ba022682843d63ee1f7dfef88d2c0469b50bc79f959951",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 64,
+    "publishedBySection": {
+      "GA": 10,
+      "TF": 55
+    },
+    "scorableByType": {
+      "MCQ": 32,
+      "MSQ": 14,
+      "NAT": 18
+    },
+    "excluded": [
+      {
+        "n": "12",
+        "section": "TF",
+        "type": "MCQ",
+        "marks": 1,
+        "page": 1,
+        "printed": "MTA*",
+        "reason": "Marks to all"
+      }
+    ],
+    "multipleAcceptedAnswers": [
+      {
+        "n": "49",
+        "section": "TF",
+        "page": 2,
+        "printed": "D OR A;D"
+      }
+    ]
+  },
+  "2025|DA": {
+    "edition": "2025|DA",
+    "session": "5",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2025_Key/DA_Keys.pdf",
+    "sha256": "081f108d4a2d617895b6859a9e715504391c87f9a6f13593548869d71b33dc40",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "DA": 55
+    },
+    "scorableByType": {
+      "MCQ": 35,
+      "MSQ": 18,
+      "NAT": 12
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  },
+  "2025|XE": {
+    "edition": "2025|XE",
+    "session": "8",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2025_Key/XE_Keys.pdf",
+    "sha256": "33b553c2f2c816186cbaa526ef882aee103e321cb7421f75271a641ca3a4e3e2",
+    "pages": 5,
+    "publishedRows": 175,
+    "scorableRows": 175,
+    "publishedBySection": {
+      "GA": 10,
+      "XE-A": 11,
+      "XE-B": 22,
+      "XE-C": 22,
+      "XE-D": 22,
+      "XE-E": 22,
+      "XE-F": 22,
+      "XE-G": 22,
+      "XE-H": 22
+    },
+    "scorableByType": {
+      "MCQ": 89,
+      "NAT": 63,
+      "MSQ": 23
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  },
+  "2025|EC": {
+    "edition": "2025|EC",
+    "session": "6",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2025_Key/EC_Keys.pdf",
+    "sha256": "f6e9dab5223ac39b40ea829a0b036dafe4d73d91b2020de8f617e3104203ef04",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 64,
+    "publishedBySection": {
+      "GA": 10,
+      "EC": 55
+    },
+    "scorableByType": {
+      "MCQ": 38,
+      "MSQ": 14,
+      "NAT": 12
+    },
+    "excluded": [
+      {
+        "n": "8",
+        "section": "GA",
+        "type": "MCQ",
+        "marks": 2,
+        "page": 1,
+        "printed": "MTA*",
+        "reason": "Marks to all"
+      }
+    ],
+    "multipleAcceptedAnswers": []
+  },
+  "2025|XH-C1": {
+    "edition": "2025|XH-C1",
+    "session": "6",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2025_Key/XHC1_Keys.pdf",
+    "sha256": "0a5166a6a9224da59fd52f3884f8ad081e0a915b63237bac9ecbbd03d28229a2",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 64,
+    "publishedBySection": {
+      "GA": 10,
+      "XH-B1": 16,
+      "XH-C1": 39
+    },
+    "scorableByType": {
+      "MCQ": 33,
+      "NAT": 18,
+      "MSQ": 13
+    },
+    "excluded": [
+      {
+        "n": "8",
+        "section": "GA",
+        "type": "MCQ",
+        "marks": 2,
+        "page": 1,
+        "printed": "MTA*",
+        "reason": "Marks to all"
+      }
+    ],
+    "multipleAcceptedAnswers": []
+  },
+  "2025|EE": {
+    "edition": "2025|EE",
+    "session": "4",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2025_Key/EE_Keys.pdf",
+    "sha256": "c1c1e0e1cff77344827809b3838893095116e3b120f0df17faa679ac89a2aedc",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "EE": 55
+    },
+    "scorableByType": {
+      "MCQ": 42,
+      "MSQ": 4,
+      "NAT": 19
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": [
+      {
+        "n": "59",
+        "section": "EE",
+        "page": 2,
+        "printed": "-2.00 to -1.94 OR 1.94 to 2.00"
+      }
+    ]
+  },
+  "2025|XH-C2": {
+    "edition": "2025|XH-C2",
+    "session": "6",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2025_Key/XHC2_Keys.pdf",
+    "sha256": "24d38d797040561a8a9568c8461d66af4338c6c0bc33cf4b40c85b48811ce65d",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 64,
+    "publishedBySection": {
+      "GA": 10,
+      "XH-B1": 16,
+      "XH-C2": 39
+    },
+    "scorableByType": {
+      "MCQ": 31,
+      "NAT": 3,
+      "MSQ": 30
+    },
+    "excluded": [
+      {
+        "n": "8",
+        "section": "GA",
+        "type": "MCQ",
+        "marks": 2,
+        "page": 1,
+        "printed": "MTA*",
+        "reason": "Marks to all"
+      }
+    ],
+    "multipleAcceptedAnswers": []
+  },
+  "2025|ES": {
+    "edition": "2025|ES",
+    "session": "5",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2025_Key/ES_Keys.pdf",
+    "sha256": "1bea68214e29a07a49a8c018c40717018561236262d7741f6b7e52c022f89776",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "ES": 55
+    },
+    "scorableByType": {
+      "MCQ": 30,
+      "MSQ": 14,
+      "NAT": 21
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  },
+  "2025|XH-C3": {
+    "edition": "2025|XH-C3",
+    "session": "6",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2025_Key/XHC3_Keys.pdf",
+    "sha256": "dd37f6e176372e50ccc2dfa016fd72515cfb60b98ba35071b65742ebbaf6fecb",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 64,
+    "publishedBySection": {
+      "GA": 10,
+      "XH-B1": 16,
+      "XH-C3": 39
+    },
+    "scorableByType": {
+      "MCQ": 39,
+      "NAT": 4,
+      "MSQ": 21
+    },
+    "excluded": [
+      {
+        "n": "8",
+        "section": "GA",
+        "type": "MCQ",
+        "marks": 2,
+        "page": 1,
+        "printed": "MTA*",
+        "reason": "Marks to all"
+      }
+    ],
+    "multipleAcceptedAnswers": []
+  },
+  "2025|EY": {
+    "edition": "2025|EY",
+    "session": "6",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2025_Key/EY_Keys.pdf",
+    "sha256": "fdb019a0fcb450ef1a6e8cd53613f5171793e0f88021b0cf05dd738bc89a1b81",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 64,
+    "publishedBySection": {
+      "GA": 10,
+      "EY": 55
+    },
+    "scorableByType": {
+      "MCQ": 42,
+      "MSQ": 18,
+      "NAT": 4
+    },
+    "excluded": [
+      {
+        "n": "8",
+        "section": "GA",
+        "type": "MCQ",
+        "marks": 2,
+        "page": 1,
+        "printed": "MTA*",
+        "reason": "Marks to all"
+      }
+    ],
+    "multipleAcceptedAnswers": []
+  },
+  "2025|XH-C4": {
+    "edition": "2025|XH-C4",
+    "session": "6",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2025_Key/XHC4_Keys.pdf",
+    "sha256": "b0161229a1dc4819a7b83ae56361e06de7527d425353333adec339180ff62ba0",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 64,
+    "publishedBySection": {
+      "GA": 10,
+      "XH-B1": 16,
+      "XH-C4": 39
+    },
+    "scorableByType": {
+      "MCQ": 43,
+      "NAT": 3,
+      "MSQ": 18
+    },
+    "excluded": [
+      {
+        "n": "8",
+        "section": "GA",
+        "type": "MCQ",
+        "marks": 2,
+        "page": 1,
+        "printed": "MTA*",
+        "reason": "Marks to all"
+      }
+    ],
+    "multipleAcceptedAnswers": []
+  },
+  "2025|GE": {
+    "edition": "2025|GE",
+    "session": "6",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2025_Key/GE_Keys.pdf",
+    "sha256": "ec3cbccba5bd022f510300ae3c772b0eb382201612c87dfda36dcc2c0a12198d",
+    "pages": 3,
+    "publishedRows": 84,
+    "scorableRows": 83,
+    "publishedBySection": {
+      "GA": 10,
+      "GE-A": 36,
+      "GE-B-SI": 19,
+      "GE-B-SII": 19
+    },
+    "scorableByType": {
+      "MCQ": 49,
+      "MSQ": 11,
+      "NAT": 23
+    },
+    "excluded": [
+      {
+        "n": "8",
+        "section": "GA",
+        "type": "MCQ",
+        "marks": 2,
+        "page": 1,
+        "printed": "MTA*",
+        "reason": "Marks to all"
+      }
+    ],
+    "multipleAcceptedAnswers": []
+  },
+  "2025|XH-C5": {
+    "edition": "2025|XH-C5",
+    "session": "6",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2025_Key/XHC5_Keys.pdf",
+    "sha256": "8c56e98360c454f2b79c5b4290fc5f0ab18fbb766468e42fa41f1d99701a4724",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 64,
+    "publishedBySection": {
+      "GA": 10,
+      "XH-B1": 16,
+      "XH-C5": 39
+    },
+    "scorableByType": {
+      "MCQ": 43,
+      "NAT": 5,
+      "MSQ": 16
+    },
+    "excluded": [
+      {
+        "n": "8",
+        "section": "GA",
+        "type": "MCQ",
+        "marks": 2,
+        "page": 1,
+        "printed": "MTA*",
+        "reason": "Marks to all"
+      }
+    ],
+    "multipleAcceptedAnswers": [
+      {
+        "n": "42",
+        "section": "XH-C5",
+        "page": 2,
+        "printed": "A;D OR C;D"
+      }
+    ]
+  },
+  "2025|GG-1": {
+    "edition": "2025|GG-1",
+    "session": "7",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2025_Key/GG1_Keys.pdf",
+    "sha256": "381e61928cbf2d9950bf23a1ebbac0d47c32ca9ba8cdf8487569057bb17b1cb7",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "GG": 16,
+      "GG1": 39
+    },
+    "scorableByType": {
+      "MCQ": 34,
+      "MSQ": 18,
+      "NAT": 13
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  },
+  "2025|XH-C6": {
+    "edition": "2025|XH-C6",
+    "session": "6",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2025_Key/XHC6_Keys.pdf",
+    "sha256": "d2f150c7c8b2c7ddaba46fc085a68ace4a2051a6648e51c41b881c4a3a6fd3d0",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 64,
+    "publishedBySection": {
+      "GA": 10,
+      "XH-B1": 16,
+      "XH-C6": 39
+    },
+    "scorableByType": {
+      "MCQ": 43,
+      "NAT": 3,
+      "MSQ": 18
+    },
+    "excluded": [
+      {
+        "n": "8",
+        "section": "GA",
+        "type": "MCQ",
+        "marks": 2,
+        "page": 1,
+        "printed": "MTA*",
+        "reason": "Marks to all"
+      }
+    ],
+    "multipleAcceptedAnswers": []
+  },
+  "2025|GG-2": {
+    "edition": "2025|GG-2",
+    "session": "7",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2025_Key/GG2_Keys.pdf",
+    "sha256": "814a17275960d0a09ad76fe51e91bd70cdb64e8c74f82888b0afbf06814c929f",
+    "pages": 2,
+    "publishedRows": 65,
+    "scorableRows": 65,
+    "publishedBySection": {
+      "GA": 10,
+      "GG": 16,
+      "GG2": 39
+    },
+    "scorableByType": {
+      "MCQ": 37,
+      "MSQ": 15,
+      "NAT": 13
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  },
+  "2025|XL": {
+    "edition": "2025|XL",
+    "session": "8",
+    "source": "https://gate2027.iitm.ac.in/static/doc/download/2025_Key/XL_Keys.pdf",
+    "sha256": "bd3debcb5ae40a090583a89ba217cb1fa009b303cd865dc0daa4e6c17bf69f42",
+    "pages": 4,
+    "publishedRows": 122,
+    "scorableRows": 122,
+    "publishedBySection": {
+      "GA": 10,
+      "XL-P": 17,
+      "XL-Q": 19,
+      "XL-R": 19,
+      "XL-S": 19,
+      "XL-T": 19,
+      "XL-U": 19
+    },
+    "scorableByType": {
+      "MCQ": 74,
+      "MSQ": 30,
+      "NAT": 18
+    },
+    "excluded": [],
+    "multipleAcceptedAnswers": []
+  }
+}

@@ -1,0 +1,480 @@
+{"id":"dm-v1-medium-linear1d-000001","equation":"24 = 1601*x - 1605*x","answer":"-6","source_question":"Solve 24 = 1601*c - 1605*c for c."}
+{"id":"dm-v1-medium-linear1d-000002","equation":"657 = -220*x + 1086*x + 22307","answer":"-25","source_question":"Solve 657 = -220*t + 1086*t + 22307 for t."}
+{"id":"dm-v1-medium-linear1d-000003","equation":"-11*x - 263*x + 3162 = -88*x","answer":"17","source_question":"Solve -11*y - 263*y + 3162 = -88*y for y."}
+{"id":"dm-v1-medium-linear1d-000004","equation":"0 = -11*x - 4148 + 4225","answer":"7","source_question":"Solve 0 = -11*b - 4148 + 4225 for b."}
+{"id":"dm-v1-medium-linear1d-000005","equation":"65*x - 361 + 881 = 0","answer":"-8","source_question":"Solve 65*l - 361 + 881 = 0 for l."}
+{"id":"dm-v1-medium-linear1d-000006","equation":"367 = 299*x + 965 + 5681","answer":"-21","source_question":"Solve 367 = 299*y + 965 + 5681 for y."}
+{"id":"dm-v1-medium-linear1d-000007","equation":"-9745*x + 184 = -9724*x - 47","answer":"11","source_question":"Solve -9745*w + 184 = -9724*w - 47 for w."}
+{"id":"dm-v1-medium-linear1d-000008","equation":"-388*x + 131 = -373*x + 416","answer":"-19","source_question":"Solve -388*h + 131 = -373*h + 416 for h."}
+{"id":"dm-v1-medium-linear1d-000009","equation":"33*x - 36*x = 51","answer":"-17","source_question":"Solve 33*f - 36*f = 51 for f."}
+{"id":"dm-v1-medium-linear1d-000010","equation":"1862 - 541 = -640*x - 1239","answer":"-4","source_question":"Solve 1862 - 541 = -640*y - 1239 for y."}
+{"id":"dm-v1-medium-linear1d-000011","equation":"-1032 = -14*x - 1158","answer":"-9","source_question":"Solve -1032 = -14*z - 1158 for z."}
+{"id":"dm-v1-medium-linear1d-000012","equation":"-41*x - 15*x + 451 = -15*x","answer":"11","source_question":"Solve -41*x - 15*x + 451 = -15*x for x."}
+{"id":"dm-v1-medium-linear1d-000013","equation":"14*x + 0*x + 15 = -x","answer":"-1","source_question":"Solve 14*h + 0*h + 15 = -h for h."}
+{"id":"dm-v1-medium-linear1d-000014","equation":"50*x + 1 = -20*x - 69","answer":"-1","source_question":"Solve 50*w + 1 = -20*w - 69 for w."}
+{"id":"dm-v1-medium-linear1d-000015","equation":"0 = 225*x + 171*x + 153 - 549","answer":"1","source_question":"Solve 0 = 225*i + 171*i + 153 - 549 for i."}
+{"id":"dm-v1-medium-linear1d-000016","equation":"-154*x = -2268 - 1428","answer":"24","source_question":"Solve -154*l = -2268 - 1428 for l."}
+{"id":"dm-v1-medium-linear1d-000017","equation":"-819 = -129*x + 784 + 74","answer":"13","source_question":"Solve -819 = -129*f + 784 + 74 for f."}
+{"id":"dm-v1-medium-linear1d-000018","equation":"-19*x + 650 = 270","answer":"20","source_question":"Solve -19*v + 650 = 270 for v."}
+{"id":"dm-v1-medium-linear1d-000019","equation":"-52*x - 95 = 82*x + 39","answer":"-1","source_question":"Solve -52*a - 95 = 82*a + 39 for a."}
+{"id":"dm-v1-medium-linear1d-000020","equation":"-577*x = -1604*x - 36972","answer":"-36","source_question":"Solve -577*o = -1604*o - 36972 for o."}
+{"id":"dm-v1-medium-linear1d-000021","equation":"43*x + 50*x + 46 = 70*x","answer":"-2","source_question":"Solve 43*y + 50*y + 46 = 70*y for y."}
+{"id":"dm-v1-medium-linear1d-000022","equation":"-113*x + 629 - 105 = 18*x","answer":"4","source_question":"Solve -113*k + 629 - 105 = 18*k for k."}
+{"id":"dm-v1-medium-linear1d-000023","equation":"234*x = 442 + 3068","answer":"15","source_question":"Solve 234*h = 442 + 3068 for h."}
+{"id":"dm-v1-medium-linear1d-000024","equation":"51*x + 671 + 43 = 0","answer":"-14","source_question":"Solve 51*f + 671 + 43 = 0 for f."}
+{"id":"dm-v1-medium-linear1d-000025","equation":"912*x + 36818 = -651*x + 3995","answer":"-21","source_question":"Solve 912*n + 36818 = -651*n + 3995 for n."}
+{"id":"dm-v1-medium-linear1d-000026","equation":"258 = -4*x - 253 + 527","answer":"4","source_question":"Solve 258 = -4*z - 253 + 527 for z."}
+{"id":"dm-v1-medium-linear1d-000027","equation":"0 = 160*x + 12050 - 9330","answer":"-17","source_question":"Solve 0 = 160*i + 12050 - 9330 for i."}
+{"id":"dm-v1-medium-linear1d-000028","equation":"-16*x + 18*x - 11*x - 63 = 0","answer":"-7","source_question":"Solve -16*q + 18*q - 11*q - 63 = 0 for q."}
+{"id":"dm-v1-medium-linear1d-000029","equation":"-11*x + 274 - 407 = 8*x","answer":"-7","source_question":"Solve -11*z + 274 - 407 = 8*z for z."}
+{"id":"dm-v1-medium-linear1d-000030","equation":"72 = -25*x + x","answer":"-3","source_question":"Solve 72 = -25*n + n for n."}
+{"id":"dm-v1-medium-linear1d-000031","equation":"-122*x - 525 = -47*x","answer":"-7","source_question":"Solve -122*k - 525 = -47*k for k."}
+{"id":"dm-v1-medium-linear1d-000032","equation":"0 = 19*x + 67 + 26 + 2","answer":"-5","source_question":"Solve 0 = 19*q + 67 + 26 + 2 for q."}
+{"id":"dm-v1-medium-linear1d-000033","equation":"239*x - 6537 + 641 = -29*x","answer":"22","source_question":"Solve 239*l - 6537 + 641 = -29*l for l."}
+{"id":"dm-v1-medium-linear1d-000034","equation":"-24 - 1 = 17*x + 9","answer":"-2","source_question":"Solve -24 - 1 = 17*q + 9 for q."}
+{"id":"dm-v1-medium-linear1d-000035","equation":"205906*x - 205989*x = 415","answer":"-5","source_question":"Solve 205906*z - 205989*z = 415 for z."}
+{"id":"dm-v1-medium-linear1d-000036","equation":"-1461*x + 944*x = 10857","answer":"-21","source_question":"Solve -1461*b + 944*b = 10857 for b."}
+{"id":"dm-v1-medium-linear1d-000037","equation":"-10*x = -5*x + 5*x","answer":"0","source_question":"Solve -10*t = -5*t + 5*t for t."}
+{"id":"dm-v1-medium-linear1d-000038","equation":"870286*x + 816 = 870320*x","answer":"24","source_question":"Solve 870286*x + 816 = 870320*x for x."}
+{"id":"dm-v1-medium-linear1d-000039","equation":"-488*x + 531*x - 35 - 309 = 0","answer":"8","source_question":"Solve -488*g + 531*g - 35 - 309 = 0 for g."}
+{"id":"dm-v1-medium-linear1d-000040","equation":"0 = -6*x - 8*x + 134 - 22","answer":"8","source_question":"Solve 0 = -6*f - 8*f + 134 - 22 for f."}
+{"id":"dm-v1-medium-linear1d-000041","equation":"35 = 9*x - 33 - 13","answer":"9","source_question":"Solve 35 = 9*i - 33 - 13 for i."}
+{"id":"dm-v1-medium-linear1d-000042","equation":"2133*x = 1594*x + 21021","answer":"39","source_question":"Solve 2133*w = 1594*w + 21021 for w."}
+{"id":"dm-v1-medium-linear1d-000043","equation":"-31*x + 28*x + 21 = 0","answer":"7","source_question":"Solve -31*y + 28*y + 21 = 0 for y."}
+{"id":"dm-v1-medium-linear1d-000044","equation":"37*x + 270 + 228 = 239","answer":"-7","source_question":"Solve 37*w + 270 + 228 = 239 for w."}
+{"id":"dm-v1-medium-linear1d-000045","equation":"-3563 - 771 = -351*x + 580","answer":"14","source_question":"Solve -3563 - 771 = -351*a + 580 for a."}
+{"id":"dm-v1-medium-linear1d-000046","equation":"-7*x - 31 + 38 = 0","answer":"1","source_question":"Solve -7*j - 31 + 38 = 0 for j."}
+{"id":"dm-v1-medium-linear1d-000047","equation":"-88*x - 49*x = 338 - 749","answer":"3","source_question":"Solve -88*w - 49*w = 338 - 749 for w."}
+{"id":"dm-v1-medium-linear1d-000048","equation":"0 = -91*x - 722 + 702 - 2164","answer":"-24","source_question":"Solve 0 = -91*x - 722 + 702 - 2164 for x."}
+{"id":"dm-v1-medium-linear1d-000049","equation":"-4217*x + 3779*x = -13140","answer":"30","source_question":"Solve -4217*m + 3779*m = -13140 for m."}
+{"id":"dm-v1-medium-linear1d-000050","equation":"0 = -699*x + 113*x + 10548","answer":"18","source_question":"Solve 0 = -699*z + 113*z + 10548 for z."}
+{"id":"dm-v1-medium-linear1d-000051","equation":"38*x - 46 = 340 + 70","answer":"12","source_question":"Solve 38*t - 46 = 340 + 70 for t."}
+{"id":"dm-v1-medium-linear1d-000052","equation":"-479*x - 20100 = -357*x + 682*x","answer":"-25","source_question":"Solve -479*m - 20100 = -357*m + 682*m for m."}
+{"id":"dm-v1-medium-linear1d-000053","equation":"-441 + 4379 = -323*x - 584","answer":"-14","source_question":"Solve -441 + 4379 = -323*n - 584 for n."}
+{"id":"dm-v1-medium-linear1d-000054","equation":"-235*x - 7800 = 285*x","answer":"-15","source_question":"Solve -235*j - 7800 = 285*j for j."}
+{"id":"dm-v1-medium-linear1d-000055","equation":"1494 = -176*x - 150*x + 77*x","answer":"-6","source_question":"Solve 1494 = -176*o - 150*o + 77*o for o."}
+{"id":"dm-v1-medium-linear1d-000056","equation":"-525*x + 566*x - 205 = 0","answer":"5","source_question":"Solve -525*u + 566*u - 205 = 0 for u."}
+{"id":"dm-v1-medium-linear1d-000057","equation":"347*x - 134*x + 426 = 0","answer":"-2","source_question":"Solve 347*c - 134*c + 426 = 0 for c."}
+{"id":"dm-v1-medium-linear1d-000058","equation":"-44*x - 12*x - 504 = 16*x","answer":"-7","source_question":"Solve -44*o - 12*o - 504 = 16*o for o."}
+{"id":"dm-v1-medium-linear1d-000059","equation":"-10*x + 5984 - 5964 = 0","answer":"2","source_question":"Solve -10*t + 5984 - 5964 = 0 for t."}
+{"id":"dm-v1-medium-linear1d-000060","equation":"37 - 49 = 5*x + 48","answer":"-12","source_question":"Solve 37 - 49 = 5*q + 48 for q."}
+{"id":"dm-v1-medium-linear1d-000061","equation":"50*x - 3 + 410 = 13*x","answer":"-11","source_question":"Solve 50*m - 3 + 410 = 13*m for m."}
+{"id":"dm-v1-medium-linear1d-000062","equation":"155*x = 363 - 983","answer":"-4","source_question":"Solve 155*u = 363 - 983 for u."}
+{"id":"dm-v1-medium-linear1d-000063","equation":"32*x + 47 = -34*x - 943","answer":"-15","source_question":"Solve 32*w + 47 = -34*w - 943 for w."}
+{"id":"dm-v1-medium-linear1d-000064","equation":"340*x + 590*x + 20646 = 264*x","answer":"-31","source_question":"Solve 340*n + 590*n + 20646 = 264*n for n."}
+{"id":"dm-v1-medium-linear1d-000065","equation":"-2076 = -230*x - 6","answer":"9","source_question":"Solve -2076 = -230*w - 6 for w."}
+{"id":"dm-v1-medium-linear1d-000066","equation":"-6709*x = -7192*x - 13041","answer":"-27","source_question":"Solve -6709*y = -7192*y - 13041 for y."}
+{"id":"dm-v1-medium-linear1d-000067","equation":"0 = -6873*x + 6872*x + 13","answer":"13","source_question":"Solve 0 = -6873*n + 6872*n + 13 for n."}
+{"id":"dm-v1-medium-linear1d-000068","equation":"-10*x - 277 = -327","answer":"5","source_question":"Solve -10*a - 277 = -327 for a."}
+{"id":"dm-v1-medium-linear1d-000069","equation":"37*x + 342 = -20*x","answer":"-6","source_question":"Solve 37*l + 342 = -20*l for l."}
+{"id":"dm-v1-medium-linear1d-000070","equation":"-15*x = 917 + 902 - 1864","answer":"3","source_question":"Solve -15*i = 917 + 902 - 1864 for i."}
+{"id":"dm-v1-medium-linear1d-000071","equation":"3863*x = 3867*x - 8","answer":"2","source_question":"Solve 3863*g = 3867*g - 8 for g."}
+{"id":"dm-v1-medium-linear1d-000072","equation":"69*x + 1740 = -105*x","answer":"-10","source_question":"Solve 69*i + 1740 = -105*i for i."}
+{"id":"dm-v1-medium-linear1d-000073","equation":"-812*x = -684*x - 1280","answer":"10","source_question":"Solve -812*n = -684*n - 1280 for n."}
+{"id":"dm-v1-medium-linear1d-000074","equation":"0 = 81*x - 177 - 957","answer":"14","source_question":"Solve 0 = 81*c - 177 - 957 for c."}
+{"id":"dm-v1-medium-linear1d-000075","equation":"0 = 844*x - 855*x - 132","answer":"-12","source_question":"Solve 0 = 844*c - 855*c - 132 for c."}
+{"id":"dm-v1-medium-linear1d-000076","equation":"-1499*x + 1556*x - 1197 = 0","answer":"21","source_question":"Solve -1499*i + 1556*i - 1197 = 0 for i."}
+{"id":"dm-v1-medium-linear1d-000077","equation":"-94*x - 672 = 362","answer":"-11","source_question":"Solve -94*u - 672 = 362 for u."}
+{"id":"dm-v1-medium-linear1d-000078","equation":"-177*x + 534*x = -4284","answer":"-12","source_question":"Solve -177*q + 534*q = -4284 for q."}
+{"id":"dm-v1-medium-linear1d-000079","equation":"-35*x - 748 = -23*x + 32*x","answer":"-17","source_question":"Solve -35*q - 748 = -23*q + 32*q for q."}
+{"id":"dm-v1-medium-linear1d-000080","equation":"314 + 135 = -93*x - 202","answer":"-7","source_question":"Solve 314 + 135 = -93*o - 202 for o."}
+{"id":"dm-v1-medium-linear1d-000081","equation":"1383*x = 704*x + 727*x + 816","answer":"-17","source_question":"Solve 1383*c = 704*c + 727*c + 816 for c."}
+{"id":"dm-v1-medium-linear1d-000082","equation":"332 = -30*x - 15*x + 62","answer":"-6","source_question":"Solve 332 = -30*m - 15*m + 62 for m."}
+{"id":"dm-v1-medium-linear1d-000083","equation":"-48*x + 48*x - 240 = -20*x","answer":"12","source_question":"Solve -48*z + 48*z - 240 = -20*z for z."}
+{"id":"dm-v1-medium-linear1d-000084","equation":"115*x + 200 = -200 - 750","answer":"-10","source_question":"Solve 115*v + 200 = -200 - 750 for v."}
+{"id":"dm-v1-medium-linear1d-000085","equation":"3318 = 548*x - 785*x","answer":"-14","source_question":"Solve 3318 = 548*q - 785*q for q."}
+{"id":"dm-v1-medium-linear1d-000086","equation":"-2268*x + 2567 + 5483 = -1918*x","answer":"23","source_question":"Solve -2268*o + 2567 + 5483 = -1918*o for o."}
+{"id":"dm-v1-medium-linear1d-000087","equation":"7*x = -73 + 38","answer":"-5","source_question":"Solve 7*n = -73 + 38 for n."}
+{"id":"dm-v1-medium-linear1d-000088","equation":"0 = 11*x - 2296 + 1156 + 909","answer":"21","source_question":"Solve 0 = 11*f - 2296 + 1156 + 909 for f."}
+{"id":"dm-v1-medium-linear1d-000089","equation":"0 = 3*x + 595 - 601","answer":"2","source_question":"Solve 0 = 3*s + 595 - 601 for s."}
+{"id":"dm-v1-medium-linear1d-000090","equation":"760*x - 766*x = 90","answer":"-15","source_question":"Solve 760*y - 766*y = 90 for y."}
+{"id":"dm-v1-medium-linear1d-000091","equation":"7*x + 675 = 752","answer":"11","source_question":"Solve 7*q + 675 = 752 for q."}
+{"id":"dm-v1-medium-linear1d-000092","equation":"7*x + 54*x + 585 = 16*x","answer":"-13","source_question":"Solve 7*b + 54*b + 585 = 16*b for b."}
+{"id":"dm-v1-medium-linear1d-000093","equation":"-46*x = 337 + 31","answer":"-8","source_question":"Solve -46*m = 337 + 31 for m."}
+{"id":"dm-v1-medium-linear1d-000094","equation":"145*x = 14*x - 524","answer":"-4","source_question":"Solve 145*j = 14*j - 524 for j."}
+{"id":"dm-v1-medium-linear1d-000095","equation":"31*x = 1192 - 1440","answer":"-8","source_question":"Solve 31*m = 1192 - 1440 for m."}
+{"id":"dm-v1-medium-linear1d-000096","equation":"75*x - 8*x = 20*x - 282","answer":"-6","source_question":"Solve 75*k - 8*k = 20*k - 282 for k."}
+{"id":"dm-v1-medium-linear1d-000097","equation":"-29*x + 2*x = -13*x + 98","answer":"-7","source_question":"Solve -29*v + 2*v = -13*v + 98 for v."}
+{"id":"dm-v1-medium-linear1d-000098","equation":"228*x + 2799 - 291 = 0","answer":"-11","source_question":"Solve 228*o + 2799 - 291 = 0 for o."}
+{"id":"dm-v1-medium-linear1d-000099","equation":"0 = 94*x + 264 + 864","answer":"-12","source_question":"Solve 0 = 94*d + 264 + 864 for d."}
+{"id":"dm-v1-medium-linear1d-000100","equation":"-6*x - 15*x = -111 + 300","answer":"-9","source_question":"Solve -6*s - 15*s = -111 + 300 for s."}
+{"id":"dm-v1-medium-linear1d-000101","equation":"7 = 9*x + 56 + 14","answer":"-7","source_question":"Solve 7 = 9*r + 56 + 14 for r."}
+{"id":"dm-v1-medium-linear1d-000102","equation":"2*x + 32 = 32 - 14","answer":"-7","source_question":"Solve 2*c + 32 = 32 - 14 for c."}
+{"id":"dm-v1-medium-linear1d-000103","equation":"-329 = 174*x + 1411","answer":"-10","source_question":"Solve -329 = 174*s + 1411 for s."}
+{"id":"dm-v1-medium-linear1d-000104","equation":"6980 - 6900 = 10*x","answer":"8","source_question":"Solve 6980 - 6900 = 10*g for g."}
+{"id":"dm-v1-medium-linear1d-000105","equation":"47*x + 10*x + 661 + 764 = 0","answer":"-25","source_question":"Solve 47*s + 10*s + 661 + 764 = 0 for s."}
+{"id":"dm-v1-medium-linear1d-000106","equation":"-30*x - 14*x - 132 = 0","answer":"-3","source_question":"Solve -30*c - 14*c - 132 = 0 for c."}
+{"id":"dm-v1-medium-linear1d-000107","equation":"-163*x - 1847 = 1482 - 558","answer":"-17","source_question":"Solve -163*g - 1847 = 1482 - 558 for g."}
+{"id":"dm-v1-medium-linear1d-000108","equation":"-39*x - 1651 = 88*x","answer":"-13","source_question":"Solve -39*h - 1651 = 88*h for h."}
+{"id":"dm-v1-medium-linear1d-000109","equation":"0 = 172*x + 753*x + 32*x + 23925","answer":"-25","source_question":"Solve 0 = 172*p + 753*p + 32*p + 23925 for p."}
+{"id":"dm-v1-medium-linear1d-000110","equation":"0 - 11 = -32*x + 85","answer":"3","source_question":"Solve 0 - 11 = -32*h + 85 for h."}
+{"id":"dm-v1-medium-linear1d-000111","equation":"-689 + 297 = 56*x","answer":"-7","source_question":"Solve -689 + 297 = 56*c for c."}
+{"id":"dm-v1-medium-linear1d-000112","equation":"-53*x + 90 = -68*x","answer":"-6","source_question":"Solve -53*h + 90 = -68*h for h."}
+{"id":"dm-v1-medium-linear1d-000113","equation":"0 = -123*x - 90891 + 89046","answer":"-15","source_question":"Solve 0 = -123*i - 90891 + 89046 for i."}
+{"id":"dm-v1-medium-linear1d-000114","equation":"0 = -61*x + x - 75*x - 540","answer":"-4","source_question":"Solve 0 = -61*b + b - 75*b - 540 for b."}
+{"id":"dm-v1-medium-linear1d-000115","equation":"-1177*x + 24508 = -11979","answer":"31","source_question":"Solve -1177*a + 24508 = -11979 for a."}
+{"id":"dm-v1-medium-linear1d-000116","equation":"-68*x + 848 = -15*x","answer":"16","source_question":"Solve -68*w + 848 = -15*w for w."}
+{"id":"dm-v1-medium-linear1d-000117","equation":"0 = -34027*x + 34066*x + 1287","answer":"-33","source_question":"Solve 0 = -34027*v + 34066*v + 1287 for v."}
+{"id":"dm-v1-medium-linear1d-000118","equation":"0 = -21*x - 202*x + 43*x + 180","answer":"1","source_question":"Solve 0 = -21*o - 202*o + 43*o + 180 for o."}
+{"id":"dm-v1-medium-linear1d-000119","equation":"-257*x + 985 = -909*x - 2275","answer":"-5","source_question":"Solve -257*o + 985 = -909*o - 2275 for o."}
+{"id":"dm-v1-medium-linear1d-000120","equation":"94 - 202 = -12*x","answer":"9","source_question":"Solve 94 - 202 = -12*q for q."}
+{"id":"dm-v1-medium-linear1d-000121","equation":"-68 = 44*x + 163 + 165","answer":"-9","source_question":"Solve -68 = 44*g + 163 + 165 for g."}
+{"id":"dm-v1-medium-linear1d-000122","equation":"160 + 92 = 36*x","answer":"7","source_question":"Solve 160 + 92 = 36*r for r."}
+{"id":"dm-v1-medium-linear1d-000123","equation":"-591*x = -441*x + 1800","answer":"-12","source_question":"Solve -591*z = -441*z + 1800 for z."}
+{"id":"dm-v1-medium-linear1d-000124","equation":"-11802*x = -11707*x - 93 + 473","answer":"-4","source_question":"Solve -11802*f = -11707*f - 93 + 473 for f."}
+{"id":"dm-v1-medium-linear1d-000125","equation":"0 = 4870*x - 4816*x + 540","answer":"-10","source_question":"Solve 0 = 4870*g - 4816*g + 540 for g."}
+{"id":"dm-v1-medium-linear1d-000126","equation":"16*x - 69*x = 97*x - 2700","answer":"18","source_question":"Solve 16*w - 69*w = 97*w - 2700 for w."}
+{"id":"dm-v1-medium-linear1d-000127","equation":"83*x - 74*x - 6 = 102","answer":"12","source_question":"Solve 83*a - 74*a - 6 = 102 for a."}
+{"id":"dm-v1-medium-linear1d-000128","equation":"0 = 33*x + 34*x + 670","answer":"-10","source_question":"Solve 0 = 33*h + 34*h + 670 for h."}
+{"id":"dm-v1-medium-linear1d-000129","equation":"-121 - 1076 = 134*x + 37*x","answer":"-7","source_question":"Solve -121 - 1076 = 134*h + 37*h for h."}
+{"id":"dm-v1-medium-linear1d-000130","equation":"-37 = 14*x - 51","answer":"1","source_question":"Solve -37 = 14*k - 51 for k."}
+{"id":"dm-v1-medium-linear1d-000131","equation":"-78*x = 264*x - 2052","answer":"6","source_question":"Solve -78*d = 264*d - 2052 for d."}
+{"id":"dm-v1-medium-linear1d-000132","equation":"0*x - 19*x + 2313 = 2313","answer":"0","source_question":"Solve 0*l - 19*l + 2313 = 2313 for l."}
+{"id":"dm-v1-medium-linear1d-000133","equation":"-4*x = -0*x + 8","answer":"-2","source_question":"Solve -4*y = -0*y + 8 for y."}
+{"id":"dm-v1-medium-linear1d-000134","equation":"49*x + 41*x = 6*x","answer":"0","source_question":"Solve 49*m + 41*m = 6*m for m."}
+{"id":"dm-v1-medium-linear1d-000135","equation":"7379 + 380 = -425*x - 741","answer":"-20","source_question":"Solve 7379 + 380 = -425*h - 741 for h."}
+{"id":"dm-v1-medium-linear1d-000136","equation":"161*x - 3386 = -1666 + 3110","answer":"30","source_question":"Solve 161*c - 3386 = -1666 + 3110 for c."}
+{"id":"dm-v1-medium-linear1d-000137","equation":"-213*x - 14*x = 127*x - 2832","answer":"8","source_question":"Solve -213*a - 14*a = 127*a - 2832 for a."}
+{"id":"dm-v1-medium-linear1d-000138","equation":"-29*x + 59*x = -28*x + 1160","answer":"20","source_question":"Solve -29*k + 59*k = -28*k + 1160 for k."}
+{"id":"dm-v1-medium-linear1d-000139","equation":"2532 + 4794 = 468*x + 306","answer":"15","source_question":"Solve 2532 + 4794 = 468*m + 306 for m."}
+{"id":"dm-v1-medium-linear1d-000140","equation":"x + 1809 = -117*x - 433","answer":"-19","source_question":"Solve t + 1809 = -117*t - 433 for t."}
+{"id":"dm-v1-medium-linear1d-000141","equation":"36*x = 49*x - 99*x + 258","answer":"3","source_question":"Solve 36*y = 49*y - 99*y + 258 for y."}
+{"id":"dm-v1-medium-linear1d-000142","equation":"266*x + 545*x = 17842","answer":"22","source_question":"Solve 266*h + 545*h = 17842 for h."}
+{"id":"dm-v1-medium-linear1d-000143","equation":"2195 - 501 = -454*x - 576","answer":"-5","source_question":"Solve 2195 - 501 = -454*j - 576 for j."}
+{"id":"dm-v1-medium-linear1d-000144","equation":"145*x - 107*x - 684 = 0","answer":"18","source_question":"Solve 145*p - 107*p - 684 = 0 for p."}
+{"id":"dm-v1-medium-linear1d-000145","equation":"487 = -302*x + 100*x - 321","answer":"-4","source_question":"Solve 487 = -302*o + 100*o - 321 for o."}
+{"id":"dm-v1-medium-linear1d-000146","equation":"1694 = -230*x + 76*x","answer":"-11","source_question":"Solve 1694 = -230*d + 76*d for d."}
+{"id":"dm-v1-medium-linear1d-000147","equation":"39449*x + 8 = 39441*x","answer":"-1","source_question":"Solve 39449*b + 8 = 39441*b for b."}
+{"id":"dm-v1-medium-linear1d-000148","equation":"-21401 = -1055*x - 301","answer":"20","source_question":"Solve -21401 = -1055*m - 301 for m."}
+{"id":"dm-v1-medium-linear1d-000149","equation":"-46*x - 180 + 220 = 178","answer":"-3","source_question":"Solve -46*t - 180 + 220 = 178 for t."}
+{"id":"dm-v1-medium-linear1d-000150","equation":"2121*x - 2012*x - 327 = 0","answer":"3","source_question":"Solve 2121*k - 2012*k - 327 = 0 for k."}
+{"id":"dm-v1-medium-linear1d-000151","equation":"-73*x = -172*x + 495","answer":"5","source_question":"Solve -73*o = -172*o + 495 for o."}
+{"id":"dm-v1-medium-linear1d-000152","equation":"-11*x - 32097 = 4*x - 31902","answer":"-13","source_question":"Solve -11*s - 32097 = 4*s - 31902 for s."}
+{"id":"dm-v1-medium-linear1d-000153","equation":"-22*x - 42*x = -83*x - 114","answer":"-6","source_question":"Solve -22*n - 42*n = -83*n - 114 for n."}
+{"id":"dm-v1-medium-linear1d-000154","equation":"-1705*x + 1729*x = -504","answer":"-21","source_question":"Solve -1705*u + 1729*u = -504 for u."}
+{"id":"dm-v1-medium-linear1d-000155","equation":"314*x - 1080 = 206*x","answer":"10","source_question":"Solve 314*m - 1080 = 206*m for m."}
+{"id":"dm-v1-medium-linear1d-000156","equation":"37*x + 1730 - 1841 = 0","answer":"3","source_question":"Solve 37*p + 1730 - 1841 = 0 for p."}
+{"id":"dm-v1-medium-linear1d-000157","equation":"67*x = 130*x + 252","answer":"-4","source_question":"Solve 67*c = 130*c + 252 for c."}
+{"id":"dm-v1-medium-linear1d-000158","equation":"914397 - 914098 = 13*x","answer":"23","source_question":"Solve 914397 - 914098 = 13*f for f."}
+{"id":"dm-v1-medium-linear1d-000159","equation":"5782 = -183*x + 10723","answer":"27","source_question":"Solve 5782 = -183*w + 10723 for w."}
+{"id":"dm-v1-medium-linear1d-000160","equation":"-297*x = 2121 + 2100 + 3798","answer":"-27","source_question":"Solve -297*h = 2121 + 2100 + 3798 for h."}
+{"id":"dm-v1-medium-linear1d-000161","equation":"-299*x - 444*x = 5052 - 25856","answer":"28","source_question":"Solve -299*x - 444*x = 5052 - 25856 for x."}
+{"id":"dm-v1-medium-linear1d-000162","equation":"-x - 1904 = -120*x","answer":"16","source_question":"Solve -z - 1904 = -120*z for z."}
+{"id":"dm-v1-medium-linear1d-000163","equation":"444 = -119*x + 45*x","answer":"-6","source_question":"Solve 444 = -119*d + 45*d for d."}
+{"id":"dm-v1-medium-linear1d-000164","equation":"-11*x + 192 = -50","answer":"22","source_question":"Solve -11*t + 192 = -50 for t."}
+{"id":"dm-v1-medium-linear1d-000165","equation":"99*x = -115*x - 57*x + 2710","answer":"10","source_question":"Solve 99*o = -115*o - 57*o + 2710 for o."}
+{"id":"dm-v1-medium-linear1d-000166","equation":"96*x - 20*x = 684","answer":"9","source_question":"Solve 96*h - 20*h = 684 for h."}
+{"id":"dm-v1-medium-linear1d-000167","equation":"133*x = -3*x + 4859 - 2003","answer":"21","source_question":"Solve 133*y = -3*y + 4859 - 2003 for y."}
+{"id":"dm-v1-medium-linear1d-000168","equation":"31756*x - 840 = 31726*x","answer":"28","source_question":"Solve 31756*t - 840 = 31726*t for t."}
+{"id":"dm-v1-medium-linear1d-000169","equation":"-31*x - 37*x = 21*x - 534","answer":"6","source_question":"Solve -31*v - 37*v = 21*v - 534 for v."}
+{"id":"dm-v1-medium-linear1d-000170","equation":"0 = 21*x - 489547 + 489253","answer":"14","source_question":"Solve 0 = 21*x - 489547 + 489253 for x."}
+{"id":"dm-v1-medium-linear1d-000171","equation":"159*x - 1596 = 206*x - 609","answer":"-21","source_question":"Solve 159*x - 1596 = 206*x - 609 for x."}
+{"id":"dm-v1-medium-linear1d-000172","equation":"0 = -6122*x + 6083*x + 1287","answer":"33","source_question":"Solve 0 = -6122*y + 6083*y + 1287 for y."}
+{"id":"dm-v1-medium-linear1d-000173","equation":"-9 = 8*x - 5 - 44","answer":"5","source_question":"Solve -9 = 8*n - 5 - 44 for n."}
+{"id":"dm-v1-medium-linear1d-000174","equation":"-2054 = -86*x - 764","answer":"15","source_question":"Solve -2054 = -86*q - 764 for q."}
+{"id":"dm-v1-medium-linear1d-000175","equation":"0 = 98*x + 101*x - 196*x","answer":"0","source_question":"Solve 0 = 98*u + 101*u - 196*u for u."}
+{"id":"dm-v1-medium-linear1d-000176","equation":"1092 = -29*x + 107*x","answer":"14","source_question":"Solve 1092 = -29*l + 107*l for l."}
+{"id":"dm-v1-medium-linear1d-000177","equation":"383 = 231*x - 598 - 636","answer":"7","source_question":"Solve 383 = 231*t - 598 - 636 for t."}
+{"id":"dm-v1-medium-linear1d-000178","equation":"-13*x = 18 - 187","answer":"13","source_question":"Solve -13*n = 18 - 187 for n."}
+{"id":"dm-v1-medium-linear1d-000179","equation":"-187*x - 12 = -181*x + 6","answer":"-3","source_question":"Solve -187*u - 12 = -181*u + 6 for u."}
+{"id":"dm-v1-medium-linear1d-000180","equation":"13463 - 4818 = -310*x - 145*x","answer":"-19","source_question":"Solve 13463 - 4818 = -310*k - 145*k for k."}
+{"id":"dm-v1-medium-linear1d-000181","equation":"-37*x + 72*x = -420","answer":"-12","source_question":"Solve -37*t + 72*t = -420 for t."}
+{"id":"dm-v1-medium-linear1d-000182","equation":"-212*x - 92*x - 18084 = 244*x","answer":"-33","source_question":"Solve -212*q - 92*q - 18084 = 244*q for q."}
+{"id":"dm-v1-medium-linear1d-000183","equation":"-17*x = 11 + 24 - 1","answer":"-2","source_question":"Solve -17*f = 11 + 24 - 1 for f."}
+{"id":"dm-v1-medium-linear1d-000184","equation":"185*x - 369*x + 185*x = 1","answer":"1","source_question":"Solve 185*l - 369*l + 185*l = 1 for l."}
+{"id":"dm-v1-medium-linear1d-000185","equation":"12*x - 49*x - 93 + 352 = 0","answer":"7","source_question":"Solve 12*q - 49*q - 93 + 352 = 0 for q."}
+{"id":"dm-v1-medium-linear1d-000186","equation":"-2135*x - 1558 = -2053*x","answer":"-19","source_question":"Solve -2135*h - 1558 = -2053*h for h."}
+{"id":"dm-v1-medium-linear1d-000187","equation":"4681*x - 110 = 4691*x","answer":"-11","source_question":"Solve 4681*n - 110 = 4691*n for n."}
+{"id":"dm-v1-medium-linear1d-000188","equation":"0 = -71*x - 122 - 20","answer":"-2","source_question":"Solve 0 = -71*l - 122 - 20 for l."}
+{"id":"dm-v1-medium-linear1d-000189","equation":"-442 = 385*x - 359*x","answer":"-17","source_question":"Solve -442 = 385*p - 359*p for p."}
+{"id":"dm-v1-medium-linear1d-000190","equation":"0 = 432*x - 426*x - 66","answer":"11","source_question":"Solve 0 = 432*y - 426*y - 66 for y."}
+{"id":"dm-v1-medium-linear1d-000191","equation":"2197*x + 208 = 2181*x","answer":"-13","source_question":"Solve 2197*s + 208 = 2181*s for s."}
+{"id":"dm-v1-medium-linear1d-000192","equation":"-40*x + 88 = 328","answer":"-6","source_question":"Solve -40*h + 88 = 328 for h."}
+{"id":"dm-v1-medium-linear1d-000193","equation":"-9*x - 24*x + 107 = -91","answer":"6","source_question":"Solve -9*k - 24*k + 107 = -91 for k."}
+{"id":"dm-v1-medium-linear1d-000194","equation":"0 = -85997*x + 86014*x + 238","answer":"-14","source_question":"Solve 0 = -85997*x + 86014*x + 238 for x."}
+{"id":"dm-v1-medium-linear1d-000195","equation":"1814*x - 1829*x = 105","answer":"-7","source_question":"Solve 1814*f - 1829*f = 105 for f."}
+{"id":"dm-v1-medium-linear1d-000196","equation":"85*x + 144 = 67*x","answer":"-8","source_question":"Solve 85*z + 144 = 67*z for z."}
+{"id":"dm-v1-medium-linear1d-000197","equation":"0 = -674*x + 987*x - 9077","answer":"29","source_question":"Solve 0 = -674*j + 987*j - 9077 for j."}
+{"id":"dm-v1-medium-linear1d-000198","equation":"8331 = -550*x + 36*x - 4519","answer":"-25","source_question":"Solve 8331 = -550*r + 36*r - 4519 for r."}
+{"id":"dm-v1-medium-linear1d-000199","equation":"121*x + 67*x = 243*x - 605","answer":"11","source_question":"Solve 121*f + 67*f = 243*f - 605 for f."}
+{"id":"dm-v1-medium-linear1d-000200","equation":"-30*x - 276 - 130 - 194 = 0","answer":"-20","source_question":"Solve -30*b - 276 - 130 - 194 = 0 for b."}
+{"id":"dm-v1-medium-linear1d-000201","equation":"-137*x = 332 + 184 + 169","answer":"-5","source_question":"Solve -137*v = 332 + 184 + 169 for v."}
+{"id":"dm-v1-medium-linear1d-000202","equation":"-707*x + 9923 = -10419 - 3696","answer":"34","source_question":"Solve -707*y + 9923 = -10419 - 3696 for y."}
+{"id":"dm-v1-medium-linear1d-000203","equation":"-3714*x = -3648*x - 66","answer":"1","source_question":"Solve -3714*u = -3648*u - 66 for u."}
+{"id":"dm-v1-medium-linear1d-000204","equation":"-114*x - 344 = -2100 - 1664","answer":"30","source_question":"Solve -114*f - 344 = -2100 - 1664 for f."}
+{"id":"dm-v1-medium-linear1d-000205","equation":"72*x + 1602 = 810","answer":"-11","source_question":"Solve 72*j + 1602 = 810 for j."}
+{"id":"dm-v1-medium-linear1d-000206","equation":"7*x - 2068 = 195*x","answer":"-11","source_question":"Solve 7*v - 2068 = 195*v for v."}
+{"id":"dm-v1-medium-linear1d-000207","equation":"5*x + 492 = -7*x + 432","answer":"-5","source_question":"Solve 5*f + 492 = -7*f + 432 for f."}
+{"id":"dm-v1-medium-linear1d-000208","equation":"-665*x = -649*x + 528","answer":"-33","source_question":"Solve -665*r = -649*r + 528 for r."}
+{"id":"dm-v1-medium-linear1d-000209","equation":"-114*x = 30 + 1452","answer":"-13","source_question":"Solve -114*u = 30 + 1452 for u."}
+{"id":"dm-v1-medium-linear1d-000210","equation":"124*x - 301*x + 2301 = 0","answer":"13","source_question":"Solve 124*v - 301*v + 2301 = 0 for v."}
+{"id":"dm-v1-medium-linear1d-000211","equation":"-641*x - 874 = -597*x - 170","answer":"-16","source_question":"Solve -641*v - 874 = -597*v - 170 for v."}
+{"id":"dm-v1-medium-linear1d-000212","equation":"49*x + 247 = -235 - 8","answer":"-10","source_question":"Solve 49*o + 247 = -235 - 8 for o."}
+{"id":"dm-v1-medium-linear1d-000213","equation":"12*x - 462 + 486 = 0","answer":"-2","source_question":"Solve 12*c - 462 + 486 = 0 for c."}
+{"id":"dm-v1-medium-linear1d-000214","equation":"76*x + 49 = 125*x","answer":"1","source_question":"Solve 76*b + 49 = 125*b for b."}
+{"id":"dm-v1-medium-linear1d-000215","equation":"48*x + 5*x + 212 = 0","answer":"-4","source_question":"Solve 48*q + 5*q + 212 = 0 for q."}
+{"id":"dm-v1-medium-linear1d-000216","equation":"-29*x - 890 = 41*x + 90","answer":"-14","source_question":"Solve -29*u - 890 = 41*u + 90 for u."}
+{"id":"dm-v1-medium-linear1d-000217","equation":"111*x + 1020 = 56*x + 85","answer":"-17","source_question":"Solve 111*j + 1020 = 56*j + 85 for j."}
+{"id":"dm-v1-medium-linear1d-000218","equation":"138*x - 162 = 219*x","answer":"-2","source_question":"Solve 138*o - 162 = 219*o for o."}
+{"id":"dm-v1-medium-linear1d-000219","equation":"0 = 68*x + 610 + 138","answer":"-11","source_question":"Solve 0 = 68*s + 610 + 138 for s."}
+{"id":"dm-v1-medium-linear1d-000220","equation":"38 = -96*x + 1861 + 289","answer":"22","source_question":"Solve 38 = -96*o + 1861 + 289 for o."}
+{"id":"dm-v1-medium-linear1d-000221","equation":"-17*x + 63*x - 293 = 121","answer":"9","source_question":"Solve -17*m + 63*m - 293 = 121 for m."}
+{"id":"dm-v1-medium-linear1d-000222","equation":"-405 - 1233 = -54*x - 180*x","answer":"7","source_question":"Solve -405 - 1233 = -54*l - 180*l for l."}
+{"id":"dm-v1-medium-linear1d-000223","equation":"-1279*x + 2302 = 58*x - 9731","answer":"9","source_question":"Solve -1279*o + 2302 = 58*o - 9731 for o."}
+{"id":"dm-v1-medium-linear1d-000224","equation":"0 = 5339*x - 5378*x + 234","answer":"6","source_question":"Solve 0 = 5339*z - 5378*z + 234 for z."}
+{"id":"dm-v1-medium-linear1d-000225","equation":"x - 2044 + 2048 = 0","answer":"-4","source_question":"Solve k - 2044 + 2048 = 0 for k."}
+{"id":"dm-v1-medium-linear1d-000226","equation":"3960 - 6825 - 6477 = -1557*x","answer":"6","source_question":"Solve 3960 - 6825 - 6477 = -1557*u for u."}
+{"id":"dm-v1-medium-linear1d-000227","equation":"-3*x + 8*x - 3078 = -3153","answer":"-15","source_question":"Solve -3*q + 8*q - 3078 = -3153 for q."}
+{"id":"dm-v1-medium-linear1d-000228","equation":"1220 - 332 = 41*x - 4*x","answer":"24","source_question":"Solve 1220 - 332 = 41*c - 4*c for c."}
+{"id":"dm-v1-medium-linear1d-000229","equation":"80221*x + 91 + 77 = 80193*x","answer":"-6","source_question":"Solve 80221*n + 91 + 77 = 80193*n for n."}
+{"id":"dm-v1-medium-linear1d-000230","equation":"142 - 370 = -51*x + 333","answer":"11","source_question":"Solve 142 - 370 = -51*p + 333 for p."}
+{"id":"dm-v1-medium-linear1d-000231","equation":"108*x - 112*x + 88 = 0","answer":"22","source_question":"Solve 108*p - 112*p + 88 = 0 for p."}
+{"id":"dm-v1-medium-linear1d-000232","equation":"1338 = -88*x + 112 - 710","answer":"-22","source_question":"Solve 1338 = -88*m + 112 - 710 for m."}
+{"id":"dm-v1-medium-linear1d-000233","equation":"12*x + 18 + 60 = -54","answer":"-11","source_question":"Solve 12*c + 18 + 60 = -54 for c."}
+{"id":"dm-v1-medium-linear1d-000234","equation":"-805 = -31*x - 247","answer":"18","source_question":"Solve -805 = -31*q - 247 for q."}
+{"id":"dm-v1-medium-linear1d-000235","equation":"15*x - 21 = -24 + 168","answer":"11","source_question":"Solve 15*l - 21 = -24 + 168 for l."}
+{"id":"dm-v1-medium-linear1d-000236","equation":"-22*x + 393 = -2*x + 153","answer":"12","source_question":"Solve -22*s + 393 = -2*s + 153 for s."}
+{"id":"dm-v1-medium-linear1d-000237","equation":"-4168*x + 4122*x = 460","answer":"-10","source_question":"Solve -4168*q + 4122*q = 460 for q."}
+{"id":"dm-v1-medium-linear1d-000238","equation":"-1334*x = -367*x + 395*x + 39498","answer":"-29","source_question":"Solve -1334*x = -367*x + 395*x + 39498 for x."}
+{"id":"dm-v1-medium-linear1d-000239","equation":"0 = 258*x - 242*x + 32","answer":"-2","source_question":"Solve 0 = 258*z - 242*z + 32 for z."}
+{"id":"dm-v1-medium-linear1d-000240","equation":"-884*x = -845*x + 429","answer":"-11","source_question":"Solve -884*b = -845*b + 429 for b."}
+{"id":"dm-v1-medium-linear1d-000241","equation":"0 = -34*x - 57*x + 71*x + 580","answer":"29","source_question":"Solve 0 = -34*s - 57*s + 71*s + 580 for s."}
+{"id":"dm-v1-medium-linear1d-000242","equation":"-31*x = 15*x - 15*x - 155","answer":"5","source_question":"Solve -31*t = 15*t - 15*t - 155 for t."}
+{"id":"dm-v1-medium-linear1d-000243","equation":"4762*x + 2 = 4760*x","answer":"-1","source_question":"Solve 4762*q + 2 = 4760*q for q."}
+{"id":"dm-v1-medium-linear1d-000244","equation":"106*x - 6 = -100 - 224","answer":"-3","source_question":"Solve 106*p - 6 = -100 - 224 for p."}
+{"id":"dm-v1-medium-linear1d-000245","equation":"0 = 84*x + 53*x + 1233","answer":"-9","source_question":"Solve 0 = 84*l + 53*l + 1233 for l."}
+{"id":"dm-v1-medium-linear1d-000246","equation":"-86 - 44 = -10*x","answer":"13","source_question":"Solve -86 - 44 = -10*b for b."}
+{"id":"dm-v1-medium-linear1d-000247","equation":"-621*x = -644*x - 115","answer":"-5","source_question":"Solve -621*r = -644*r - 115 for r."}
+{"id":"dm-v1-medium-linear1d-000248","equation":"-x + 687 = 3*x + 583","answer":"26","source_question":"Solve -g + 687 = 3*g + 583 for g."}
+{"id":"dm-v1-medium-linear1d-000249","equation":"42*x = 126*x - 1008","answer":"12","source_question":"Solve 42*i = 126*i - 1008 for i."}
+{"id":"dm-v1-medium-linear1d-000250","equation":"33720 - 15771 = -1380*x - 28971","answer":"-34","source_question":"Solve 33720 - 15771 = -1380*d - 28971 for d."}
+{"id":"dm-v1-medium-linear1d-000251","equation":"-67*x - 241 = -578 - 534","answer":"13","source_question":"Solve -67*h - 241 = -578 - 534 for h."}
+{"id":"dm-v1-medium-linear1d-000252","equation":"-15643*x = -15398*x","answer":"0","source_question":"Solve -15643*k = -15398*k for k."}
+{"id":"dm-v1-medium-linear1d-000253","equation":"-113 - 19 = 69*x - 58*x","answer":"-12","source_question":"Solve -113 - 19 = 69*t - 58*t for t."}
+{"id":"dm-v1-medium-linear1d-000254","equation":"-1159*x + 1160*x = 15","answer":"15","source_question":"Solve -1159*j + 1160*j = 15 for j."}
+{"id":"dm-v1-medium-linear1d-000255","equation":"0 = x - 137 + 65 + 53","answer":"19","source_question":"Solve 0 = f - 137 + 65 + 53 for f."}
+{"id":"dm-v1-medium-linear1d-000256","equation":"-198*x = -458 - 2116","answer":"13","source_question":"Solve -198*l = -458 - 2116 for l."}
+{"id":"dm-v1-medium-linear1d-000257","equation":"241*x = -59250 + 52020","answer":"-30","source_question":"Solve 241*h = -59250 + 52020 for h."}
+{"id":"dm-v1-medium-linear1d-000258","equation":"60*x - 173*x - 678 = 0","answer":"-6","source_question":"Solve 60*b - 173*b - 678 = 0 for b."}
+{"id":"dm-v1-medium-linear1d-000259","equation":"61*x + 240 = -22*x + 63*x","answer":"-12","source_question":"Solve 61*o + 240 = -22*o + 63*o for o."}
+{"id":"dm-v1-medium-linear1d-000260","equation":"2715 = 261*x + 3237","answer":"-2","source_question":"Solve 2715 = 261*w + 3237 for w."}
+{"id":"dm-v1-medium-linear1d-000261","equation":"-524*x + 104*x + 14 = -826","answer":"2","source_question":"Solve -524*o + 104*o + 14 = -826 for o."}
+{"id":"dm-v1-medium-linear1d-000262","equation":"-1709 + 617 = -39*x","answer":"28","source_question":"Solve -1709 + 617 = -39*v for v."}
+{"id":"dm-v1-medium-linear1d-000263","equation":"-39*x - 1824 = -1441 - 1670","answer":"33","source_question":"Solve -39*t - 1824 = -1441 - 1670 for t."}
+{"id":"dm-v1-medium-linear1d-000264","equation":"-35*x - 136 = 354","answer":"-14","source_question":"Solve -35*p - 136 = 354 for p."}
+{"id":"dm-v1-medium-linear1d-000265","equation":"-116*x + 297*x = -362","answer":"-2","source_question":"Solve -116*b + 297*b = -362 for b."}
+{"id":"dm-v1-medium-linear1d-000266","equation":"-1269*x + 1099*x - 1870 = 0","answer":"-11","source_question":"Solve -1269*q + 1099*q - 1870 = 0 for q."}
+{"id":"dm-v1-medium-linear1d-000267","equation":"20*x + 245 = -19*x - 10*x","answer":"-5","source_question":"Solve 20*u + 245 = -19*u - 10*u for u."}
+{"id":"dm-v1-medium-linear1d-000268","equation":"-535 = -77*x + 242 + 532","answer":"17","source_question":"Solve -535 = -77*f + 242 + 532 for f."}
+{"id":"dm-v1-medium-linear1d-000269","equation":"20*x + 0*x - 10*x = -40","answer":"-4","source_question":"Solve 20*a + 0*a - 10*a = -40 for a."}
+{"id":"dm-v1-medium-linear1d-000270","equation":"-239*x + 3549 = -225*x + 155*x","answer":"21","source_question":"Solve -239*v + 3549 = -225*v + 155*v for v."}
+{"id":"dm-v1-medium-linear1d-000271","equation":"-3347*x = -3374*x + 216","answer":"8","source_question":"Solve -3347*s = -3374*s + 216 for s."}
+{"id":"dm-v1-medium-linear1d-000272","equation":"2097*x = 2118*x - 294","answer":"14","source_question":"Solve 2097*f = 2118*f - 294 for f."}
+{"id":"dm-v1-medium-linear1d-000273","equation":"-8*x + 1805 = -103*x","answer":"-19","source_question":"Solve -8*t + 1805 = -103*t for t."}
+{"id":"dm-v1-medium-linear1d-000274","equation":"54*x = 42 - 204","answer":"-3","source_question":"Solve 54*y = 42 - 204 for y."}
+{"id":"dm-v1-medium-linear1d-000275","equation":"0 = -1965*x + 11839 + 5846","answer":"9","source_question":"Solve 0 = -1965*a + 11839 + 5846 for a."}
+{"id":"dm-v1-medium-linear1d-000276","equation":"-240 = 5*x + 11*x + 4*x","answer":"-12","source_question":"Solve -240 = 5*p + 11*p + 4*p for p."}
+{"id":"dm-v1-medium-linear1d-000277","equation":"-9*x - 97 = 2*x - 42","answer":"-5","source_question":"Solve -9*y - 97 = 2*y - 42 for y."}
+{"id":"dm-v1-medium-linear1d-000278","equation":"41*x + 841 = 1497","answer":"16","source_question":"Solve 41*t + 841 = 1497 for t."}
+{"id":"dm-v1-medium-linear1d-000279","equation":"21*x + 94 = -7*x + 570","answer":"17","source_question":"Solve 21*m + 94 = -7*m + 570 for m."}
+{"id":"dm-v1-medium-linear1d-000280","equation":"-8856*x = -8888*x + 256","answer":"8","source_question":"Solve -8856*h = -8888*h + 256 for h."}
+{"id":"dm-v1-medium-linear1d-000281","equation":"-88 + 136 = 6*x","answer":"8","source_question":"Solve -88 + 136 = 6*g for g."}
+{"id":"dm-v1-medium-linear1d-000282","equation":"11*x + 20*x - 9*x = 220","answer":"10","source_question":"Solve 11*d + 20*d - 9*d = 220 for d."}
+{"id":"dm-v1-medium-linear1d-000283","equation":"881*x - 899*x = 252","answer":"-14","source_question":"Solve 881*v - 899*v = 252 for v."}
+{"id":"dm-v1-medium-linear1d-000284","equation":"3*x + 1539 = 1515","answer":"-8","source_question":"Solve 3*g + 1539 = 1515 for g."}
+{"id":"dm-v1-medium-linear1d-000285","equation":"-x = 17*x - 139 - 77","answer":"12","source_question":"Solve -t = 17*t - 139 - 77 for t."}
+{"id":"dm-v1-medium-linear1d-000286","equation":"x - 4599 = -218*x","answer":"21","source_question":"Solve f - 4599 = -218*f for f."}
+{"id":"dm-v1-medium-linear1d-000287","equation":"26*x + 219 = -15*x - 32*x","answer":"-3","source_question":"Solve 26*r + 219 = -15*r - 32*r for r."}
+{"id":"dm-v1-medium-linear1d-000288","equation":"15*x = 19*x - 21*x + 221","answer":"13","source_question":"Solve 15*p = 19*p - 21*p + 221 for p."}
+{"id":"dm-v1-medium-linear1d-000289","equation":"0 = -49*x + 182*x + 54*x + 2805","answer":"-15","source_question":"Solve 0 = -49*u + 182*u + 54*u + 2805 for u."}
+{"id":"dm-v1-medium-linear1d-000290","equation":"-2*x + 171 - 3 = -44*x","answer":"-4","source_question":"Solve -2*b + 171 - 3 = -44*b for b."}
+{"id":"dm-v1-medium-linear1d-000291","equation":"-331*x = 346 - 9283","answer":"27","source_question":"Solve -331*q = 346 - 9283 for q."}
+{"id":"dm-v1-medium-linear1d-000292","equation":"-114*x - 230 = -1484","answer":"11","source_question":"Solve -114*a - 230 = -1484 for a."}
+{"id":"dm-v1-medium-linear1d-000293","equation":"0 = -x + 139 - 79 - 79","answer":"-19","source_question":"Solve 0 = -q + 139 - 79 - 79 for q."}
+{"id":"dm-v1-medium-linear1d-000294","equation":"105*x = 37*x - 68","answer":"-1","source_question":"Solve 105*n = 37*n - 68 for n."}
+{"id":"dm-v1-medium-linear1d-000295","equation":"321*x - 221*x = -1200","answer":"-12","source_question":"Solve 321*v - 221*v = -1200 for v."}
+{"id":"dm-v1-medium-linear1d-000296","equation":"9*x - 3262 = -224*x","answer":"14","source_question":"Solve 9*x - 3262 = -224*x for x."}
+{"id":"dm-v1-medium-linear1d-000297","equation":"-661*x = -689*x + 560","answer":"20","source_question":"Solve -661*k = -689*k + 560 for k."}
+{"id":"dm-v1-medium-linear1d-000298","equation":"-31*x - 389*x - 11450 = 38*x","answer":"-25","source_question":"Solve -31*y - 389*y - 11450 = 38*y for y."}
+{"id":"dm-v1-medium-linear1d-000299","equation":"11*x + 2254 = 172*x","answer":"14","source_question":"Solve 11*k + 2254 = 172*k for k."}
+{"id":"dm-v1-medium-linear1d-000300","equation":"23*x + 0*x + 100 = -2*x","answer":"-4","source_question":"Solve 23*z + 0*z + 100 = -2*z for z."}
+{"id":"dm-v1-medium-linear1d-000301","equation":"7 = 7*x + 2 - 2","answer":"1","source_question":"Solve 7 = 7*v + 2 - 2 for v."}
+{"id":"dm-v1-medium-linear1d-000302","equation":"-297*x + 75*x = -1110","answer":"5","source_question":"Solve -297*x + 75*x = -1110 for x."}
+{"id":"dm-v1-medium-linear1d-000303","equation":"2*x - 413 - 406 = -841","answer":"-11","source_question":"Solve 2*c - 413 - 406 = -841 for c."}
+{"id":"dm-v1-medium-linear1d-000304","equation":"-473 + 283 = 19*x","answer":"-10","source_question":"Solve -473 + 283 = 19*u for u."}
+{"id":"dm-v1-medium-linear1d-000305","equation":"12*x + 32 - 164 = 60","answer":"16","source_question":"Solve 12*k + 32 - 164 = 60 for k."}
+{"id":"dm-v1-medium-linear1d-000306","equation":"-312*x + 1247 = -3722 - 1583","answer":"21","source_question":"Solve -312*a + 1247 = -3722 - 1583 for a."}
+{"id":"dm-v1-medium-linear1d-000307","equation":"-708*x - 1122 = 689*x - 1430*x","answer":"34","source_question":"Solve -708*u - 1122 = 689*u - 1430*u for u."}
+{"id":"dm-v1-medium-linear1d-000308","equation":"122*x - 47*x - 65*x = 90","answer":"9","source_question":"Solve 122*t - 47*t - 65*t = 90 for t."}
+{"id":"dm-v1-medium-linear1d-000309","equation":"3568*x - 3573*x + 45 = 0","answer":"9","source_question":"Solve 3568*p - 3573*p + 45 = 0 for p."}
+{"id":"dm-v1-medium-linear1d-000310","equation":"-3169*x + 1469 = -3282*x","answer":"-13","source_question":"Solve -3169*k + 1469 = -3282*k for k."}
+{"id":"dm-v1-medium-linear1d-000311","equation":"-78*x - 347 - 87 = -44","answer":"-5","source_question":"Solve -78*m - 347 - 87 = -44 for m."}
+{"id":"dm-v1-medium-linear1d-000312","equation":"-35*x - 49 = 21","answer":"-2","source_question":"Solve -35*u - 49 = 21 for u."}
+{"id":"dm-v1-medium-linear1d-000313","equation":"57*x + 114 = -33*x + 33*x","answer":"-2","source_question":"Solve 57*h + 114 = -33*h + 33*h for h."}
+{"id":"dm-v1-medium-linear1d-000314","equation":"841 = -319*x - 5858","answer":"-21","source_question":"Solve 841 = -319*k - 5858 for k."}
+{"id":"dm-v1-medium-linear1d-000315","equation":"-114*x + 285 + 736 + 347 = 0","answer":"12","source_question":"Solve -114*g + 285 + 736 + 347 = 0 for g."}
+{"id":"dm-v1-medium-linear1d-000316","equation":"73*x - 42*x = -50*x + 1215","answer":"15","source_question":"Solve 73*p - 42*p = -50*p + 1215 for p."}
+{"id":"dm-v1-medium-linear1d-000317","equation":"113*x = 144 + 1664","answer":"16","source_question":"Solve 113*x = 144 + 1664 for x."}
+{"id":"dm-v1-medium-linear1d-000318","equation":"891 - 3118 = 131*x","answer":"-17","source_question":"Solve 891 - 3118 = 131*m for m."}
+{"id":"dm-v1-medium-linear1d-000319","equation":"-191*x - 209*x = -4400","answer":"11","source_question":"Solve -191*o - 209*o = -4400 for o."}
+{"id":"dm-v1-medium-linear1d-000320","equation":"-3072 = -43*x + 202*x + 33*x","answer":"-16","source_question":"Solve -3072 = -43*t + 202*t + 33*t for t."}
+{"id":"dm-v1-medium-linear1d-000321","equation":"12*x = -7*x - 25*x - 528","answer":"-12","source_question":"Solve 12*c = -7*c - 25*c - 528 for c."}
+{"id":"dm-v1-medium-linear1d-000322","equation":"-270*x - 100*x - 3330 = 0","answer":"-9","source_question":"Solve -270*m - 100*m - 3330 = 0 for m."}
+{"id":"dm-v1-medium-linear1d-000323","equation":"-29*x + 2378 - 2204 = 0","answer":"6","source_question":"Solve -29*v + 2378 - 2204 = 0 for v."}
+{"id":"dm-v1-medium-linear1d-000324","equation":"31*x - 1675 = 48*x - 84*x","answer":"25","source_question":"Solve 31*m - 1675 = 48*m - 84*m for m."}
+{"id":"dm-v1-medium-linear1d-000325","equation":"-9*x - 29 + 44 - 33 = 0","answer":"-2","source_question":"Solve -9*g - 29 + 44 - 33 = 0 for g."}
+{"id":"dm-v1-medium-linear1d-000326","equation":"2520*x + 404 = 2621*x","answer":"4","source_question":"Solve 2520*z + 404 = 2621*z for z."}
+{"id":"dm-v1-medium-linear1d-000327","equation":"0 = 2*x - 223*x - 3094","answer":"-14","source_question":"Solve 0 = 2*h - 223*h - 3094 for h."}
+{"id":"dm-v1-medium-linear1d-000328","equation":"588*x = 625*x - 370","answer":"10","source_question":"Solve 588*v = 625*v - 370 for v."}
+{"id":"dm-v1-medium-linear1d-000329","equation":"-196 = 161*x - 742 - 98","answer":"4","source_question":"Solve -196 = 161*y - 742 - 98 for y."}
+{"id":"dm-v1-medium-linear1d-000330","equation":"0 = 7*x + 6*x - 25 - 40","answer":"5","source_question":"Solve 0 = 7*s + 6*s - 25 - 40 for s."}
+{"id":"dm-v1-medium-linear1d-000331","equation":"2917 = -342*x + 1073*x + 20461","answer":"-24","source_question":"Solve 2917 = -342*t + 1073*t + 20461 for t."}
+{"id":"dm-v1-medium-linear1d-000332","equation":"-6 + 36 = 39*x - 87","answer":"3","source_question":"Solve -6 + 36 = 39*n - 87 for n."}
+{"id":"dm-v1-medium-linear1d-000333","equation":"-16249*x = -16350*x - 606","answer":"-6","source_question":"Solve -16249*w = -16350*w - 606 for w."}
+{"id":"dm-v1-medium-linear1d-000334","equation":"26*x = 59 - 293","answer":"-9","source_question":"Solve 26*m = 59 - 293 for m."}
+{"id":"dm-v1-medium-linear1d-000335","equation":"-164*x + 1055 = -283*x - 492","answer":"-13","source_question":"Solve -164*j + 1055 = -283*j - 492 for j."}
+{"id":"dm-v1-medium-linear1d-000336","equation":"23*x - 56 = 82","answer":"6","source_question":"Solve 23*r - 56 = 82 for r."}
+{"id":"dm-v1-medium-linear1d-000337","equation":"1280 = -380*x + 252*x","answer":"-10","source_question":"Solve 1280 = -380*w + 252*w for w."}
+{"id":"dm-v1-medium-linear1d-000338","equation":"14 = -24*x + 17*x - 28","answer":"-6","source_question":"Solve 14 = -24*j + 17*j - 28 for j."}
+{"id":"dm-v1-medium-linear1d-000339","equation":"1194*x - 4 = 1197*x - 43","answer":"13","source_question":"Solve 1194*o - 4 = 1197*o - 43 for o."}
+{"id":"dm-v1-medium-linear1d-000340","equation":"-3091*x = -3065*x - 1040","answer":"40","source_question":"Solve -3091*u = -3065*u - 1040 for u."}
+{"id":"dm-v1-medium-linear1d-000341","equation":"-111*x + 1735 - 1699 - 3810 = 0","answer":"-34","source_question":"Solve -111*t + 1735 - 1699 - 3810 = 0 for t."}
+{"id":"dm-v1-medium-linear1d-000342","equation":"3012 = 4*x - 29*x + 2212","answer":"-32","source_question":"Solve 3012 = 4*y - 29*y + 2212 for y."}
+{"id":"dm-v1-medium-linear1d-000343","equation":"-4*x = 30561 - 30545","answer":"-4","source_question":"Solve -4*j = 30561 - 30545 for j."}
+{"id":"dm-v1-medium-linear1d-000344","equation":"86*x + 250 = 336","answer":"1","source_question":"Solve 86*d + 250 = 336 for d."}
+{"id":"dm-v1-medium-linear1d-000345","equation":"-5*x - 785 = -840","answer":"11","source_question":"Solve -5*o - 785 = -840 for o."}
+{"id":"dm-v1-medium-linear1d-000346","equation":"-9*x + 22*x + 130 = 0","answer":"-10","source_question":"Solve -9*l + 22*l + 130 = 0 for l."}
+{"id":"dm-v1-medium-linear1d-000347","equation":"-199*x + 38*x - 121*x = 564","answer":"-2","source_question":"Solve -199*f + 38*f - 121*f = 564 for f."}
+{"id":"dm-v1-medium-linear1d-000348","equation":"316*x - 277*x - 468 = 0","answer":"12","source_question":"Solve 316*k - 277*k - 468 = 0 for k."}
+{"id":"dm-v1-medium-linear1d-000349","equation":"6 = 51*x - 44*x + 27","answer":"-3","source_question":"Solve 6 = 51*f - 44*f + 27 for f."}
+{"id":"dm-v1-medium-linear1d-000350","equation":"733 = -876*x - 3647","answer":"-5","source_question":"Solve 733 = -876*y - 3647 for y."}
+{"id":"dm-v1-medium-linear1d-000351","equation":"-43*x - 2219 + 1259 = -11*x","answer":"-30","source_question":"Solve -43*r - 2219 + 1259 = -11*r for r."}
+{"id":"dm-v1-medium-linear1d-000352","equation":"3245*x - 3167*x = 2340","answer":"30","source_question":"Solve 3245*g - 3167*g = 2340 for g."}
+{"id":"dm-v1-medium-linear1d-000353","equation":"9*x = -16*x + 11*x - 98","answer":"-7","source_question":"Solve 9*y = -16*y + 11*y - 98 for y."}
+{"id":"dm-v1-medium-linear1d-000354","equation":"-8648 - 7906 = -534*x","answer":"31","source_question":"Solve -8648 - 7906 = -534*y for y."}
+{"id":"dm-v1-medium-linear1d-000355","equation":"-48*x = -326*x - 25*x - 8484","answer":"-28","source_question":"Solve -48*s = -326*s - 25*s - 8484 for s."}
+{"id":"dm-v1-medium-linear1d-000356","equation":"-115*x + 20 = -117*x","answer":"-10","source_question":"Solve -115*x + 20 = -117*x for x."}
+{"id":"dm-v1-medium-linear1d-000357","equation":"-108*x + 596 = 127*x - 86*x","answer":"4","source_question":"Solve -108*k + 596 = 127*k - 86*k for k."}
+{"id":"dm-v1-medium-linear1d-000358","equation":"-1581 = 52*x - 333","answer":"-24","source_question":"Solve -1581 = 52*g - 333 for g."}
+{"id":"dm-v1-medium-linear1d-000359","equation":"-138*x + 52 = 604","answer":"-4","source_question":"Solve -138*k + 52 = 604 for k."}
+{"id":"dm-v1-medium-linear1d-000360","equation":"-13*x + 299 - 286 = 0","answer":"1","source_question":"Solve -13*u + 299 - 286 = 0 for u."}
+{"id":"dm-v1-medium-linear1d-000361","equation":"34*x + 5*x - 936 = 0","answer":"24","source_question":"Solve 34*z + 5*z - 936 = 0 for z."}
+{"id":"dm-v1-medium-linear1d-000362","equation":"-8*x + 19*x = x - 10","answer":"-1","source_question":"Solve -8*k + 19*k = k - 10 for k."}
+{"id":"dm-v1-medium-linear1d-000363","equation":"17*x + 32*x = -103*x + 4104","answer":"27","source_question":"Solve 17*u + 32*u = -103*u + 4104 for u."}
+{"id":"dm-v1-medium-linear1d-000364","equation":"4624*x + 11 = 4635*x","answer":"1","source_question":"Solve 4624*g + 11 = 4635*g for g."}
+{"id":"dm-v1-medium-linear1d-000365","equation":"59 + 142 - 57 = 36*x","answer":"4","source_question":"Solve 59 + 142 - 57 = 36*n for n."}
+{"id":"dm-v1-medium-linear1d-000366","equation":"4*x - 106 = -66","answer":"10","source_question":"Solve 4*x - 106 = -66 for x."}
+{"id":"dm-v1-medium-linear1d-000367","equation":"-12863*x + 966 = -13346*x","answer":"-2","source_question":"Solve -12863*c + 966 = -13346*c for c."}
+{"id":"dm-v1-medium-linear1d-000368","equation":"-47*x - 32*x = -1106","answer":"14","source_question":"Solve -47*m - 32*m = -1106 for m."}
+{"id":"dm-v1-medium-linear1d-000369","equation":"-901*x + 880*x = -63","answer":"3","source_question":"Solve -901*j + 880*j = -63 for j."}
+{"id":"dm-v1-medium-linear1d-000370","equation":"-101*x = -10*x - 614 - 114","answer":"8","source_question":"Solve -101*m = -10*m - 614 - 114 for m."}
+{"id":"dm-v1-medium-linear1d-000371","equation":"0 = -1783*x + 1654*x - 2838","answer":"-22","source_question":"Solve 0 = -1783*p + 1654*p - 2838 for p."}
+{"id":"dm-v1-medium-linear1d-000372","equation":"-3*x = 43*x + 6*x + 520","answer":"-10","source_question":"Solve -3*c = 43*c + 6*c + 520 for c."}
+{"id":"dm-v1-medium-linear1d-000373","equation":"279*x + 10296 = 708*x","answer":"24","source_question":"Solve 279*n + 10296 = 708*n for n."}
+{"id":"dm-v1-medium-linear1d-000374","equation":"4*x + 6*x + 130 = -0*x","answer":"-13","source_question":"Solve 4*c + 6*c + 130 = -0*c for c."}
+{"id":"dm-v1-medium-linear1d-000375","equation":"2*x + 34*x = -54*x - 360","answer":"-4","source_question":"Solve 2*f + 34*f = -54*f - 360 for f."}
+{"id":"dm-v1-medium-linear1d-000376","equation":"375*x - 387*x + 24 = 0","answer":"2","source_question":"Solve 375*p - 387*p + 24 = 0 for p."}
+{"id":"dm-v1-medium-linear1d-000377","equation":"-7579*x + 7595*x - 48 = 0","answer":"3","source_question":"Solve -7579*w + 7595*w - 48 = 0 for w."}
+{"id":"dm-v1-medium-linear1d-000378","equation":"-4698 = -3*x - 4674","answer":"8","source_question":"Solve -4698 = -3*s - 4674 for s."}
+{"id":"dm-v1-medium-linear1d-000379","equation":"62*x - 141 + 317 = -258","answer":"-7","source_question":"Solve 62*m - 141 + 317 = -258 for m."}
+{"id":"dm-v1-medium-linear1d-000380","equation":"-7*x - 71 = -24*x - 258","answer":"-11","source_question":"Solve -7*v - 71 = -24*v - 258 for v."}
+{"id":"dm-v1-medium-linear1d-000381","equation":"13*x + 46888 - 46849 = 0","answer":"-3","source_question":"Solve 13*o + 46888 - 46849 = 0 for o."}
+{"id":"dm-v1-medium-linear1d-000382","equation":"99*x = 1323 - 2511","answer":"-12","source_question":"Solve 99*h = 1323 - 2511 for h."}
+{"id":"dm-v1-medium-linear1d-000383","equation":"8968 - 26248 = -650*x + 1190*x","answer":"-32","source_question":"Solve 8968 - 26248 = -650*l + 1190*l for l."}
+{"id":"dm-v1-medium-linear1d-000384","equation":"0 = -176*x + 411*x + 215*x + 6300","answer":"-14","source_question":"Solve 0 = -176*o + 411*o + 215*o + 6300 for o."}
+{"id":"dm-v1-medium-linear1d-000385","equation":"-19 = 25*x + 18 - 12","answer":"-1","source_question":"Solve -19 = 25*i + 18 - 12 for i."}
+{"id":"dm-v1-medium-linear1d-000386","equation":"-1673 + 1512 = 172*x + 2763","answer":"-17","source_question":"Solve -1673 + 1512 = 172*y + 2763 for y."}
+{"id":"dm-v1-medium-linear1d-000387","equation":"-4527*x = -4566*x + 1014","answer":"26","source_question":"Solve -4527*c = -4566*c + 1014 for c."}
+{"id":"dm-v1-medium-linear1d-000388","equation":"383*x = 36*x - 2429","answer":"-7","source_question":"Solve 383*k = 36*k - 2429 for k."}
+{"id":"dm-v1-medium-linear1d-000389","equation":"88*x + 262*x - 110*x + 9120 = 0","answer":"-38","source_question":"Solve 88*w + 262*w - 110*w + 9120 = 0 for w."}
+{"id":"dm-v1-medium-linear1d-000390","equation":"234*x + 53*x - 1435 = 0","answer":"5","source_question":"Solve 234*m + 53*m - 1435 = 0 for m."}
+{"id":"dm-v1-medium-linear1d-000391","equation":"53 = -231*x - 3109 - 996","answer":"-18","source_question":"Solve 53 = -231*x - 3109 - 996 for x."}
+{"id":"dm-v1-medium-linear1d-000392","equation":"-109*x + 104 + 5 = 0","answer":"1","source_question":"Solve -109*g + 104 + 5 = 0 for g."}
+{"id":"dm-v1-medium-linear1d-000393","equation":"0 = -77*x - 117*x - 61 + 449","answer":"2","source_question":"Solve 0 = -77*d - 117*d - 61 + 449 for d."}
+{"id":"dm-v1-medium-linear1d-000394","equation":"-55 - 38 = 124*x + 31","answer":"-1","source_question":"Solve -55 - 38 = 124*b + 31 for b."}
+{"id":"dm-v1-medium-linear1d-000395","equation":"1255*x + 70 = 1248*x","answer":"-10","source_question":"Solve 1255*y + 70 = 1248*y for y."}
+{"id":"dm-v1-medium-linear1d-000396","equation":"194*x = 391*x - 186*x - 33","answer":"3","source_question":"Solve 194*u = 391*u - 186*u - 33 for u."}
+{"id":"dm-v1-medium-linear1d-000397","equation":"-99*x - 383*x + 479 - 5781 = 0","answer":"-11","source_question":"Solve -99*f - 383*f + 479 - 5781 = 0 for f."}
+{"id":"dm-v1-medium-linear1d-000398","equation":"-240*x + 6360 = 25*x","answer":"24","source_question":"Solve -240*f + 6360 = 25*f for f."}
+{"id":"dm-v1-medium-linear1d-000399","equation":"2429*x = 2563*x + 2144","answer":"-16","source_question":"Solve 2429*r = 2563*r + 2144 for r."}
+{"id":"dm-v1-medium-linear1d-000400","equation":"-12*x - 44 = 9*x + x","answer":"-2","source_question":"Solve -12*r - 44 = 9*r + r for r."}
+{"id":"dm-v1-medium-linear1d-000401","equation":"0 = -31*x - 12*x - 34 - 9","answer":"-1","source_question":"Solve 0 = -31*j - 12*j - 34 - 9 for j."}
+{"id":"dm-v1-medium-linear1d-000402","equation":"-182*x - 1430 = -373*x + 136*x","answer":"26","source_question":"Solve -182*u - 1430 = -373*u + 136*u for u."}
+{"id":"dm-v1-medium-linear1d-000403","equation":"-25*x + 12*x = 24*x - 185","answer":"5","source_question":"Solve -25*y + 12*y = 24*y - 185 for y."}
+{"id":"dm-v1-medium-linear1d-000404","equation":"3361 - 2126 = -165*x - 2560","answer":"-23","source_question":"Solve 3361 - 2126 = -165*g - 2560 for g."}
+{"id":"dm-v1-medium-linear1d-000405","equation":"-152 = -34*x + 562","answer":"21","source_question":"Solve -152 = -34*j + 562 for j."}
+{"id":"dm-v1-medium-linear1d-000406","equation":"2489*x + 180 = 2399*x","answer":"-2","source_question":"Solve 2489*w + 180 = 2399*w for w."}
+{"id":"dm-v1-medium-linear1d-000407","equation":"47 = -27*x - 117 - 160","answer":"-12","source_question":"Solve 47 = -27*d - 117 - 160 for d."}
+{"id":"dm-v1-medium-linear1d-000408","equation":"-202*x + 251*x + 20 = -78","answer":"-2","source_question":"Solve -202*d + 251*d + 20 = -78 for d."}
+{"id":"dm-v1-medium-linear1d-000409","equation":"-442*x + 429*x + 52 = 0","answer":"4","source_question":"Solve -442*v + 429*v + 52 = 0 for v."}
+{"id":"dm-v1-medium-linear1d-000410","equation":"-36151*x - 3808 = -36389*x","answer":"16","source_question":"Solve -36151*m - 3808 = -36389*m for m."}
+{"id":"dm-v1-medium-linear1d-000411","equation":"-6*x - 2*x - 25*x = 495","answer":"-15","source_question":"Solve -6*k - 2*k - 25*k = 495 for k."}
+{"id":"dm-v1-medium-linear1d-000412","equation":"816*x - 370*x + 590 = 387*x","answer":"-10","source_question":"Solve 816*m - 370*m + 590 = 387*m for m."}
+{"id":"dm-v1-medium-linear1d-000413","equation":"-22*x + 0 + 257 = 15","answer":"11","source_question":"Solve -22*z + 0 + 257 = 15 for z."}
+{"id":"dm-v1-medium-linear1d-000414","equation":"146*x - 101 - 337 = 0","answer":"3","source_question":"Solve 146*s - 101 - 337 = 0 for s."}
+{"id":"dm-v1-medium-linear1d-000415","equation":"-635 = -121*x + 1422","answer":"17","source_question":"Solve -635 = -121*w + 1422 for w."}
+{"id":"dm-v1-medium-linear1d-000416","equation":"-517*x = -107*x + 2614 + 1076","answer":"-9","source_question":"Solve -517*m = -107*m + 2614 + 1076 for m."}
+{"id":"dm-v1-medium-linear1d-000417","equation":"68*x = -53*x - 1089","answer":"-9","source_question":"Solve 68*t = -53*t - 1089 for t."}
+{"id":"dm-v1-medium-linear1d-000418","equation":"66*x - 27 = -223 - 134","answer":"-5","source_question":"Solve 66*j - 27 = -223 - 134 for j."}
+{"id":"dm-v1-medium-linear1d-000419","equation":"-14 = -103*x + 102*x","answer":"14","source_question":"Solve -14 = -103*o + 102*o for o."}
+{"id":"dm-v1-medium-linear1d-000420","equation":"201*x + 1095 = 66*x - 120","answer":"-9","source_question":"Solve 201*l + 1095 = 66*l - 120 for l."}
+{"id":"dm-v1-medium-linear1d-000421","equation":"-1213*x - 7245 = -283*x + 15075","answer":"-24","source_question":"Solve -1213*r - 7245 = -283*r + 15075 for r."}
+{"id":"dm-v1-medium-linear1d-000422","equation":"-332*x - 5864 = -3208","answer":"-8","source_question":"Solve -332*y - 5864 = -3208 for y."}
+{"id":"dm-v1-medium-linear1d-000423","equation":"5*x - 317 = -197","answer":"24","source_question":"Solve 5*d - 317 = -197 for d."}
+{"id":"dm-v1-medium-linear1d-000424","equation":"-384*x = -1612 + 3141 + 1927","answer":"-9","source_question":"Solve -384*s = -1612 + 3141 + 1927 for s."}
+{"id":"dm-v1-medium-linear1d-000425","equation":"28*x + 615 = 69*x","answer":"15","source_question":"Solve 28*w + 615 = 69*w for w."}
+{"id":"dm-v1-medium-linear1d-000426","equation":"-76 = -19*x - 19*x","answer":"2","source_question":"Solve -76 = -19*l - 19*l for l."}
+{"id":"dm-v1-medium-linear1d-000427","equation":"7*x - 33*x - 867 = -243","answer":"-24","source_question":"Solve 7*l - 33*l - 867 = -243 for l."}
+{"id":"dm-v1-medium-linear1d-000428","equation":"-46*x - 279*x = -6175","answer":"19","source_question":"Solve -46*p - 279*p = -6175 for p."}
+{"id":"dm-v1-medium-linear1d-000429","equation":"0 = -17*x + 16 + 18","answer":"2","source_question":"Solve 0 = -17*y + 16 + 18 for y."}
+{"id":"dm-v1-medium-linear1d-000430","equation":"38*x - 4*x = -38*x - 1512","answer":"-21","source_question":"Solve 38*v - 4*v = -38*v - 1512 for v."}
+{"id":"dm-v1-medium-linear1d-000431","equation":"11049*x - 82 = 11008*x","answer":"2","source_question":"Solve 11049*a - 82 = 11008*a for a."}
+{"id":"dm-v1-medium-linear1d-000432","equation":"0 = 16279*x - 16285*x - 66","answer":"-11","source_question":"Solve 0 = 16279*z - 16285*z - 66 for z."}
+{"id":"dm-v1-medium-linear1d-000433","equation":"-208 = -147*x + 67*x + 672","answer":"11","source_question":"Solve -208 = -147*j + 67*j + 672 for j."}
+{"id":"dm-v1-medium-linear1d-000434","equation":"0*x = 7*x - 306 + 229","answer":"11","source_question":"Solve 0*c = 7*c - 306 + 229 for c."}
+{"id":"dm-v1-medium-linear1d-000435","equation":"13*x + 57 = -1 + 6","answer":"-4","source_question":"Solve 13*v + 57 = -1 + 6 for v."}
+{"id":"dm-v1-medium-linear1d-000436","equation":"502 - 3792 = 470*x","answer":"-7","source_question":"Solve 502 - 3792 = 470*o for o."}
+{"id":"dm-v1-medium-linear1d-000437","equation":"10*x - 820 - 258 = 164*x","answer":"-7","source_question":"Solve 10*s - 820 - 258 = 164*s for s."}
+{"id":"dm-v1-medium-linear1d-000438","equation":"x + 36*x + 333 = 0","answer":"-9","source_question":"Solve d + 36*d + 333 = 0 for d."}
+{"id":"dm-v1-medium-linear1d-000439","equation":"-369 - 236 = -23*x + 78*x","answer":"-11","source_question":"Solve -369 - 236 = -23*y + 78*y for y."}
+{"id":"dm-v1-medium-linear1d-000440","equation":"0 = -2*x + 1597 - 1657","answer":"-30","source_question":"Solve 0 = -2*w + 1597 - 1657 for w."}
+{"id":"dm-v1-medium-linear1d-000441","equation":"72 - 28 = 11*x","answer":"4","source_question":"Solve 72 - 28 = 11*q for q."}
+{"id":"dm-v1-medium-linear1d-000442","equation":"-5*x - 25 = 30 - 65","answer":"2","source_question":"Solve -5*w - 25 = 30 - 65 for w."}
+{"id":"dm-v1-medium-linear1d-000443","equation":"-538*x + 3919 = -1743*x - 901","answer":"-4","source_question":"Solve -538*k + 3919 = -1743*k - 901 for k."}
+{"id":"dm-v1-medium-linear1d-000444","equation":"-2590 = -2168*x + 1983*x","answer":"14","source_question":"Solve -2590 = -2168*f + 1983*f for f."}
+{"id":"dm-v1-medium-linear1d-000445","equation":"0 = -140*x + 4156 - 2056","answer":"15","source_question":"Solve 0 = -140*g + 4156 - 2056 for g."}
+{"id":"dm-v1-medium-linear1d-000446","equation":"347*x + 352*x = 738*x - 741","answer":"19","source_question":"Solve 347*m + 352*m = 738*m - 741 for m."}
+{"id":"dm-v1-medium-linear1d-000447","equation":"94 + 1470 = 72*x + 20*x","answer":"17","source_question":"Solve 94 + 1470 = 72*n + 20*n for n."}
+{"id":"dm-v1-medium-linear1d-000448","equation":"-3311 + 3279 = -x - 15*x","answer":"2","source_question":"Solve -3311 + 3279 = -b - 15*b for b."}
+{"id":"dm-v1-medium-linear1d-000449","equation":"0*x - 12*x - 10*x - 330 = 0","answer":"-15","source_question":"Solve 0*r - 12*r - 10*r - 330 = 0 for r."}
+{"id":"dm-v1-medium-linear1d-000450","equation":"37*x + 28 = -9","answer":"-1","source_question":"Solve 37*i + 28 = -9 for i."}
+{"id":"dm-v1-medium-linear1d-000451","equation":"47*x - 63 + 189 = 173*x","answer":"1","source_question":"Solve 47*v - 63 + 189 = 173*v for v."}
+{"id":"dm-v1-medium-linear1d-000452","equation":"3*x + 2*x + 66 = -x","answer":"-11","source_question":"Solve 3*h + 2*h + 66 = -h for h."}
+{"id":"dm-v1-medium-linear1d-000453","equation":"-226*x + 26*x - 7514 = -10514","answer":"15","source_question":"Solve -226*s + 26*s - 7514 = -10514 for s."}
+{"id":"dm-v1-medium-linear1d-000454","equation":"731*x + 121*x - 10076 = 13780","answer":"28","source_question":"Solve 731*t + 121*t - 10076 = 13780 for t."}
+{"id":"dm-v1-medium-linear1d-000455","equation":"-40*x + 419*x = -1895","answer":"-5","source_question":"Solve -40*x + 419*x = -1895 for x."}
+{"id":"dm-v1-medium-linear1d-000456","equation":"-65*x + 38*x + 357 = -44*x","answer":"-21","source_question":"Solve -65*f + 38*f + 357 = -44*f for f."}
+{"id":"dm-v1-medium-linear1d-000457","equation":"-21*x - 47 = -4*x + 123","answer":"-10","source_question":"Solve -21*c - 47 = -4*c + 123 for c."}
+{"id":"dm-v1-medium-linear1d-000458","equation":"-167 = -18*x + 3*x + 58","answer":"15","source_question":"Solve -167 = -18*s + 3*s + 58 for s."}
+{"id":"dm-v1-medium-linear1d-000459","equation":"-92706 = -31*x - 91993","answer":"23","source_question":"Solve -92706 = -31*c - 91993 for c."}
+{"id":"dm-v1-medium-linear1d-000460","equation":"-101*x - 361 + 260 = 0","answer":"-1","source_question":"Solve -101*b - 361 + 260 = 0 for b."}
+{"id":"dm-v1-medium-linear1d-000461","equation":"-5*x + 21*x = -24 + 8","answer":"-1","source_question":"Solve -5*f + 21*f = -24 + 8 for f."}
+{"id":"dm-v1-medium-linear1d-000462","equation":"-898 + 906 = 4*x","answer":"2","source_question":"Solve -898 + 906 = 4*g for g."}
+{"id":"dm-v1-medium-linear1d-000463","equation":"0 = -9*x + 27643 - 27931","answer":"-32","source_question":"Solve 0 = -9*o + 27643 - 27931 for o."}
+{"id":"dm-v1-medium-linear1d-000464","equation":"-431 = -14*x - 61*x + 19","answer":"6","source_question":"Solve -431 = -14*n - 61*n + 19 for n."}
+{"id":"dm-v1-medium-linear1d-000465","equation":"1169*x - 1158*x = 22","answer":"2","source_question":"Solve 1169*q - 1158*q = 22 for q."}
+{"id":"dm-v1-medium-linear1d-000466","equation":"51*x + 73*x + 2108 = 0","answer":"-17","source_question":"Solve 51*f + 73*f + 2108 = 0 for f."}
+{"id":"dm-v1-medium-linear1d-000467","equation":"2*x + 39 = 90 - 37","answer":"7","source_question":"Solve 2*p + 39 = 90 - 37 for p."}
+{"id":"dm-v1-medium-linear1d-000468","equation":"-4485 = -134*x - 1805","answer":"20","source_question":"Solve -4485 = -134*y - 1805 for y."}
+{"id":"dm-v1-medium-linear1d-000469","equation":"0 = 18*x + 71*x - 265 - 714","answer":"11","source_question":"Solve 0 = 18*s + 71*s - 265 - 714 for s."}
+{"id":"dm-v1-medium-linear1d-000470","equation":"0 = -84*x + 71*x + 130","answer":"10","source_question":"Solve 0 = -84*u + 71*u + 130 for u."}
+{"id":"dm-v1-medium-linear1d-000471","equation":"97*x = 91*x - 42","answer":"-7","source_question":"Solve 97*q = 91*q - 42 for q."}
+{"id":"dm-v1-medium-linear1d-000472","equation":"405*x - 235*x = 257*x + 261","answer":"-3","source_question":"Solve 405*q - 235*q = 257*q + 261 for q."}
+{"id":"dm-v1-medium-linear1d-000473","equation":"-17*x - 1760 = -2066","answer":"18","source_question":"Solve -17*x - 1760 = -2066 for x."}
+{"id":"dm-v1-medium-linear1d-000474","equation":"-74*x + 39*x + 105 = 0","answer":"3","source_question":"Solve -74*v + 39*v + 105 = 0 for v."}
+{"id":"dm-v1-medium-linear1d-000475","equation":"0 = -23*x - 98*x + 17*x - 1248","answer":"-12","source_question":"Solve 0 = -23*c - 98*c + 17*c - 1248 for c."}
+{"id":"dm-v1-medium-linear1d-000476","equation":"7*x = x + 38 + 10","answer":"8","source_question":"Solve 7*z = z + 38 + 10 for z."}
+{"id":"dm-v1-medium-linear1d-000477","equation":"29*x - 1269 + 204 = 100*x","answer":"-15","source_question":"Solve 29*s - 1269 + 204 = 100*s for s."}
+{"id":"dm-v1-medium-linear1d-000478","equation":"23 - 167 - 48 = -24*x","answer":"8","source_question":"Solve 23 - 167 - 48 = -24*g for g."}
+{"id":"dm-v1-medium-linear1d-000479","equation":"-212 = -23*x + 317","answer":"23","source_question":"Solve -212 = -23*q + 317 for q."}
+{"id":"dm-v1-medium-linear1d-000480","equation":"-728 = -50*x - 41*x","answer":"8","source_question":"Solve -728 = -50*c - 41*c for c."}

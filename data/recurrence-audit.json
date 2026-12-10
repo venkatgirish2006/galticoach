@@ -1,0 +1,1869 @@
+{
+  "editionCounts": {
+    "2026|XL": {
+      "scorable": 121,
+      "mappedScorable": 121,
+      "eligibleStems": 111,
+      "exactScreenable": 40,
+      "conceptMatches": 5
+    },
+    "2026|XH-C6": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 39,
+      "exactScreenable": 18
+    },
+    "2026|XH-C5": {
+      "scorable": 65,
+      "mappedScorable": 64,
+      "exactScreenable": 19,
+      "eligibleStems": 38,
+      "conceptMatches": 1
+    },
+    "2026|XH-C4": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 38,
+      "exactScreenable": 7
+    },
+    "2026|XH-C3": {
+      "scorable": 65,
+      "mappedScorable": 61,
+      "exactScreenable": 15,
+      "eligibleStems": 33
+    },
+    "2026|XH-C2": {
+      "scorable": 64,
+      "mappedScorable": 64,
+      "eligibleStems": 37,
+      "exactScreenable": 9,
+      "conceptMatches": 1
+    },
+    "2026|XH-C1": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 39,
+      "exactScreenable": 7,
+      "conceptMatches": 1
+    },
+    "2026|XE": {
+      "scorable": 197,
+      "mappedScorable": 197,
+      "eligibleStems": 185,
+      "exactScreenable": 33,
+      "conceptMatches": 13
+    },
+    "2026|TF": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 55,
+      "exactScreenable": 20,
+      "conceptMatches": 6
+    },
+    "2026|ST": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 54,
+      "conceptMatches": 8
+    },
+    "2026|PI": {
+      "scorable": 65,
+      "mappedScorable": 60,
+      "eligibleStems": 50,
+      "exactScreenable": 11,
+      "conceptMatches": 4
+    },
+    "2026|PH": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 55,
+      "conceptMatches": 6
+    },
+    "2026|PE": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 42,
+      "conceptMatches": 9,
+      "exactScreenable": 2
+    },
+    "2026|NM": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 55,
+      "conceptMatches": 8,
+      "exactScreenable": 13
+    },
+    "2026|MT": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 53,
+      "exactScreenable": 8,
+      "conceptMatches": 7
+    },
+    "2026|MN": {
+      "scorable": 64,
+      "mappedScorable": 64,
+      "eligibleStems": 54,
+      "exactScreenable": 8,
+      "conceptMatches": 1
+    },
+    "2026|ME": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 55,
+      "exactScreenable": 8,
+      "conceptMatches": 7
+    },
+    "2026|MA": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 55,
+      "conceptMatches": 4
+    },
+    "2026|IN": {
+      "scorable": 63,
+      "mappedScorable": 63,
+      "eligibleStems": 52,
+      "exactScreenable": 11,
+      "conceptMatches": 5
+    },
+    "2026|GG-2": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 39,
+      "conceptMatches": 10,
+      "exactScreenable": 9
+    },
+    "2026|GG-1": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 39,
+      "exactScreenable": 12,
+      "conceptMatches": 2
+    },
+    "2026|GE": {
+      "scorable": 83,
+      "mappedScorable": 83,
+      "eligibleStems": 73,
+      "exactScreenable": 20,
+      "conceptMatches": 11
+    },
+    "2026|EY": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "exactScreenable": 31,
+      "eligibleStems": 55,
+      "conceptMatches": 8
+    },
+    "2026|ES": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 54,
+      "exactScreenable": 15,
+      "conceptMatches": 7
+    },
+    "2026|EE": {
+      "scorable": 64,
+      "mappedScorable": 64,
+      "eligibleStems": 54,
+      "conceptMatches": 8,
+      "exactScreenable": 7
+    },
+    "2026|EC": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 55,
+      "conceptMatches": 10,
+      "exactScreenable": 3
+    },
+    "2026|DA": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 55,
+      "conceptMatches": 6,
+      "exactScreenable": 9
+    },
+    "2026|CY": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 55,
+      "exactScreenable": 8,
+      "conceptMatches": 7
+    },
+    "2026|CS-2": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 55,
+      "exactScreenable": 8,
+      "conceptMatches": 6
+    },
+    "2026|CS-1": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "exactScreenable": 10,
+      "eligibleStems": 54,
+      "conceptMatches": 7
+    },
+    "2026|CH": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 55,
+      "exactScreenable": 10,
+      "conceptMatches": 2
+    },
+    "2026|CE-2": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 55,
+      "exactScreenable": 8,
+      "conceptMatches": 3
+    },
+    "2026|CE-1": {
+      "scorable": 64,
+      "mappedScorable": 64,
+      "eligibleStems": 54,
+      "exactScreenable": 8,
+      "conceptMatches": 6
+    },
+    "2026|BT": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 55,
+      "exactScreenable": 14,
+      "conceptMatches": 3
+    },
+    "2026|BM": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "exactScreenable": 14,
+      "eligibleStems": 55,
+      "conceptMatches": 7
+    },
+    "2026|AR": {
+      "scorable": 81,
+      "mappedScorable": 81,
+      "exactScreenable": 14,
+      "eligibleStems": 70,
+      "conceptMatches": 1
+    },
+    "2026|AG": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 55,
+      "exactScreenable": 9,
+      "conceptMatches": 2
+    },
+    "2026|AE": {
+      "scorable": 63,
+      "mappedScorable": 63,
+      "eligibleStems": 53,
+      "exactScreenable": 12,
+      "conceptMatches": 5
+    },
+    "2025|XL": {
+      "scorable": 122,
+      "mappedScorable": 121,
+      "eligibleStems": 110,
+      "exactScreenable": 35,
+      "conceptMatches": 8
+    },
+    "2025|XH-C6": {
+      "scorable": 64,
+      "mappedScorable": 64,
+      "exactScreenable": 13,
+      "eligibleStems": 39,
+      "conceptMatches": 1
+    },
+    "2025|XH-C5": {
+      "scorable": 64,
+      "mappedScorable": 64,
+      "exactScreenable": 21,
+      "eligibleStems": 39
+    },
+    "2025|XH-C4": {
+      "scorable": 64,
+      "mappedScorable": 64,
+      "eligibleStems": 39,
+      "exactScreenable": 7
+    },
+    "2025|XH-C3": {
+      "scorable": 64,
+      "mappedScorable": 64,
+      "eligibleStems": 39,
+      "exactScreenable": 11,
+      "conceptMatches": 1
+    },
+    "2025|XH-C2": {
+      "scorable": 64,
+      "mappedScorable": 64,
+      "eligibleStems": 38,
+      "conceptMatches": 1,
+      "exactScreenable": 8
+    },
+    "2025|XH-C1": {
+      "scorable": 64,
+      "mappedScorable": 63,
+      "exactScreenable": 6,
+      "eligibleStems": 36,
+      "conceptMatches": 2
+    },
+    "2025|XE": {
+      "scorable": 175,
+      "mappedScorable": 175,
+      "eligibleStems": 165,
+      "conceptMatches": 5,
+      "exactScreenable": 29
+    },
+    "2025|TF": {
+      "scorable": 64,
+      "mappedScorable": 64,
+      "eligibleStems": 54,
+      "exactScreenable": 21,
+      "conceptMatches": 3
+    },
+    "2025|ST": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 55,
+      "conceptMatches": 11
+    },
+    "2025|PI": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 54,
+      "exactScreenable": 6,
+      "conceptMatches": 2
+    },
+    "2025|PH": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 55,
+      "exactScreenable": 4,
+      "conceptMatches": 5
+    },
+    "2025|PE": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 55,
+      "exactScreenable": 11,
+      "conceptMatches": 17
+    },
+    "2025|NM": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 55,
+      "exactScreenable": 12,
+      "conceptMatches": 7
+    },
+    "2025|MT": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 55,
+      "exactScreenable": 11,
+      "conceptMatches": 7
+    },
+    "2025|MN": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 54,
+      "conceptMatches": 4,
+      "exactScreenable": 4
+    },
+    "2025|ME": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 55,
+      "exactScreenable": 14,
+      "conceptMatches": 8
+    },
+    "2025|MA": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 55,
+      "conceptMatches": 3
+    },
+    "2025|IN": {
+      "scorable": 64,
+      "mappedScorable": 64,
+      "eligibleStems": 54,
+      "exactScreenable": 4,
+      "conceptMatches": 8
+    },
+    "2025|GG-2": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 39,
+      "exactScreenable": 13,
+      "conceptMatches": 4
+    },
+    "2025|GG-1": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "exactScreenable": 21,
+      "eligibleStems": 39,
+      "conceptMatches": 1
+    },
+    "2025|GE": {
+      "scorable": 83,
+      "mappedScorable": 83,
+      "eligibleStems": 74,
+      "exactScreenable": 18,
+      "conceptMatches": 7
+    },
+    "2025|EY": {
+      "scorable": 64,
+      "mappedScorable": 64,
+      "exactScreenable": 34,
+      "eligibleStems": 55,
+      "conceptMatches": 7
+    },
+    "2025|ES": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 54,
+      "exactScreenable": 21,
+      "conceptMatches": 6
+    },
+    "2025|EE": {
+      "scorable": 65,
+      "mappedScorable": 63,
+      "eligibleStems": 55,
+      "exactScreenable": 4,
+      "conceptMatches": 6
+    },
+    "2025|EC": {
+      "scorable": 64,
+      "mappedScorable": 64,
+      "eligibleStems": 55,
+      "exactScreenable": 4,
+      "conceptMatches": 4
+    },
+    "2025|DA": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "exactScreenable": 11,
+      "eligibleStems": 55,
+      "conceptMatches": 7
+    },
+    "2025|CY": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 55,
+      "exactScreenable": 5,
+      "conceptMatches": 6
+    },
+    "2025|CS-2": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 55,
+      "exactScreenable": 12,
+      "conceptMatches": 8
+    },
+    "2025|CS-1": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 55,
+      "exactScreenable": 5,
+      "conceptMatches": 11
+    },
+    "2025|CH": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 55,
+      "exactScreenable": 9,
+      "conceptMatches": 10
+    },
+    "2025|CE-2": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 54,
+      "exactScreenable": 16,
+      "conceptMatches": 3
+    },
+    "2025|CE-1": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 55,
+      "exactScreenable": 11,
+      "conceptMatches": 3
+    },
+    "2025|BT": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 55,
+      "exactScreenable": 18,
+      "conceptMatches": 2
+    },
+    "2025|BM": {
+      "scorable": 64,
+      "mappedScorable": 64,
+      "exactScreenable": 15,
+      "eligibleStems": 55,
+      "conceptMatches": 3
+    },
+    "2025|AR": {
+      "scorable": 79,
+      "mappedScorable": 79,
+      "exactScreenable": 23,
+      "eligibleStems": 69,
+      "conceptMatches": 3
+    },
+    "2025|AG": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 53,
+      "exactScreenable": 12,
+      "conceptMatches": 6
+    },
+    "2025|AE": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 54,
+      "conceptMatches": 5,
+      "exactScreenable": 5
+    },
+    "2024|XL": {
+      "scorable": 122,
+      "mappedScorable": 122,
+      "eligibleStems": 112,
+      "exactScreenable": 45,
+      "conceptMatches": 2
+    },
+    "2024|XH-C6": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "exactScreenable": 20,
+      "eligibleStems": 39,
+      "conceptMatches": 1
+    },
+    "2024|XH-C5": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "exactScreenable": 17,
+      "eligibleStems": 39,
+      "conceptMatches": 1
+    },
+    "2024|XH-C4": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 38,
+      "exactScreenable": 7
+    },
+    "2024|XH-C3": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "exactScreenable": 16,
+      "eligibleStems": 39,
+      "conceptMatches": 3
+    },
+    "2024|XH-C2": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 39,
+      "exactScreenable": 12
+    },
+    "2024|XH-C1": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "exactScreenable": 5,
+      "eligibleStems": 38
+    },
+    "2024|XE": {
+      "scorable": 175,
+      "mappedScorable": 175,
+      "eligibleStems": 162,
+      "conceptMatches": 11,
+      "exactScreenable": 31
+    },
+    "2024|TF": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 55,
+      "exactScreenable": 23,
+      "conceptMatches": 1
+    },
+    "2024|ST": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 55,
+      "conceptMatches": 7,
+      "exactScreenable": 1
+    },
+    "2024|PI": {
+      "scorable": 64,
+      "mappedScorable": 64,
+      "eligibleStems": 54,
+      "conceptMatches": 3,
+      "exactScreenable": 14
+    },
+    "2024|PH": {
+      "scorable": 63,
+      "mappedScorable": 63,
+      "eligibleStems": 54,
+      "exactScreenable": 2,
+      "conceptMatches": 3
+    },
+    "2024|PE": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 55,
+      "exactScreenable": 14,
+      "conceptMatches": 12
+    },
+    "2024|NM": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 55,
+      "exactScreenable": 9,
+      "conceptMatches": 5
+    },
+    "2024|MT": {
+      "scorable": 64,
+      "mappedScorable": 64,
+      "eligibleStems": 54,
+      "conceptMatches": 2,
+      "exactScreenable": 4
+    },
+    "2024|MN": {
+      "scorable": 64,
+      "mappedScorable": 64,
+      "eligibleStems": 53,
+      "exactScreenable": 8,
+      "conceptMatches": 4
+    },
+    "2024|ME": {
+      "scorable": 60,
+      "mappedScorable": 60,
+      "eligibleStems": 52,
+      "conceptMatches": 8,
+      "exactScreenable": 7
+    },
+    "2024|MA": {
+      "scorable": 65,
+      "mappedScorable": 10
+    },
+    "2024|IN": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 55,
+      "conceptMatches": 9,
+      "exactScreenable": 1
+    },
+    "2024|GG-2": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 39,
+      "conceptMatches": 5,
+      "exactScreenable": 10
+    },
+    "2024|GG-1": {
+      "scorable": 65,
+      "mappedScorable": 64,
+      "eligibleStems": 38,
+      "conceptMatches": 4,
+      "exactScreenable": 7
+    },
+    "2024|GE": {
+      "scorable": 80,
+      "mappedScorable": 79,
+      "eligibleStems": 70,
+      "exactScreenable": 20,
+      "conceptMatches": 9
+    },
+    "2024|EY": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "exactScreenable": 33,
+      "eligibleStems": 55,
+      "conceptMatches": 6
+    },
+    "2024|ES": {
+      "scorable": 65,
+      "mappedScorable": 64,
+      "eligibleStems": 53,
+      "exactScreenable": 12,
+      "conceptMatches": 3
+    },
+    "2024|EE": {
+      "scorable": 63,
+      "mappedScorable": 63,
+      "eligibleStems": 54,
+      "conceptMatches": 5,
+      "exactScreenable": 3
+    },
+    "2024|EC": {
+      "scorable": 61,
+      "mappedScorable": 61,
+      "eligibleStems": 51,
+      "conceptMatches": 7
+    },
+    "2024|DA": {
+      "scorable": 64,
+      "mappedScorable": 64,
+      "exactScreenable": 8,
+      "eligibleStems": 54,
+      "conceptMatches": 8
+    },
+    "2024|CY": {
+      "scorable": 64,
+      "mappedScorable": 58,
+      "eligibleStems": 48,
+      "exactScreenable": 11,
+      "conceptMatches": 3
+    },
+    "2024|CS-2": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "exactScreenable": 18,
+      "eligibleStems": 54,
+      "conceptMatches": 7
+    },
+    "2024|CS-1": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 55,
+      "exactScreenable": 12,
+      "conceptMatches": 4
+    },
+    "2024|CH": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 55,
+      "conceptMatches": 8,
+      "exactScreenable": 8
+    },
+    "2024|CE-2": {
+      "scorable": 62,
+      "mappedScorable": 62,
+      "eligibleStems": 51,
+      "exactScreenable": 8,
+      "conceptMatches": 2
+    },
+    "2024|CE-1": {
+      "scorable": 62,
+      "mappedScorable": 62,
+      "eligibleStems": 52,
+      "exactScreenable": 12,
+      "conceptMatches": 2
+    },
+    "2024|BT": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "exactScreenable": 14,
+      "eligibleStems": 55,
+      "conceptMatches": 1
+    },
+    "2024|BM": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 54,
+      "exactScreenable": 11,
+      "conceptMatches": 6
+    },
+    "2024|AR": {
+      "scorable": 79,
+      "mappedScorable": 79,
+      "eligibleStems": 68,
+      "exactScreenable": 19,
+      "conceptMatches": 4
+    },
+    "2024|AG": {
+      "scorable": 64,
+      "mappedScorable": 64,
+      "eligibleStems": 54,
+      "exactScreenable": 13,
+      "conceptMatches": 1
+    },
+    "2024|AE": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 55,
+      "exactScreenable": 9,
+      "conceptMatches": 10
+    },
+    "2023|XL": {
+      "scorable": 119,
+      "mappedScorable": 119,
+      "exactScreenable": 37,
+      "eligibleStems": 110,
+      "conceptMatches": 2
+    },
+    "2023|XH": {
+      "scorable": 389
+    },
+    "2023|XE": {
+      "scorable": 173,
+      "mappedScorable": 173,
+      "eligibleStems": 164,
+      "conceptMatches": 10,
+      "exactScreenable": 30
+    },
+    "2023|TF": {
+      "scorable": 64,
+      "mappedScorable": 64,
+      "eligibleStems": 53,
+      "exactScreenable": 11,
+      "conceptMatches": 5
+    },
+    "2023|ST": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 55,
+      "conceptMatches": 5
+    },
+    "2023|PI": {
+      "scorable": 63,
+      "mappedScorable": 63,
+      "eligibleStems": 53,
+      "exactScreenable": 9,
+      "conceptMatches": 6
+    },
+    "2023|PH": {
+      "scorable": 61,
+      "mappedScorable": 61,
+      "exactScreenable": 5,
+      "eligibleStems": 51,
+      "conceptMatches": 9
+    },
+    "2023|PE": {
+      "scorable": 64,
+      "mappedScorable": 64,
+      "eligibleStems": 55,
+      "exactScreenable": 16,
+      "conceptMatches": 5
+    },
+    "2023|NM": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 55,
+      "exactScreenable": 11,
+      "conceptMatches": 7
+    },
+    "2023|MT": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 53,
+      "exactScreenable": 12,
+      "conceptMatches": 3
+    },
+    "2023|MN": {
+      "scorable": 64,
+      "mappedScorable": 64,
+      "eligibleStems": 47,
+      "exactScreenable": 1,
+      "conceptMatches": 2
+    },
+    "2023|ME": {
+      "scorable": 64,
+      "mappedScorable": 64,
+      "eligibleStems": 54,
+      "exactScreenable": 5,
+      "conceptMatches": 7
+    },
+    "2023|MA": {
+      "scorable": 64,
+      "mappedScorable": 64,
+      "eligibleStems": 55,
+      "conceptMatches": 8
+    },
+    "2023|IN": {
+      "scorable": 64,
+      "mappedScorable": 64,
+      "eligibleStems": 55,
+      "exactScreenable": 2,
+      "conceptMatches": 2
+    },
+    "2023|GG-2": {
+      "scorable": 64,
+      "mappedScorable": 62
+    },
+    "2023|GG-1": {
+      "scorable": 63,
+      "mappedScorable": 63
+    },
+    "2023|GE": {
+      "scorable": 83,
+      "mappedScorable": 83,
+      "eligibleStems": 73,
+      "exactScreenable": 25,
+      "conceptMatches": 10
+    },
+    "2023|EY": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "exactScreenable": 30,
+      "eligibleStems": 55,
+      "conceptMatches": 7
+    },
+    "2023|ES": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 55,
+      "exactScreenable": 18,
+      "conceptMatches": 10
+    },
+    "2023|EE": {
+      "scorable": 64,
+      "mappedScorable": 64,
+      "eligibleStems": 54,
+      "conceptMatches": 8,
+      "exactScreenable": 2
+    },
+    "2023|EC": {
+      "scorable": 62,
+      "mappedScorable": 62,
+      "eligibleStems": 52,
+      "exactScreenable": 2,
+      "conceptMatches": 5
+    },
+    "2023|CY": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 54,
+      "exactScreenable": 13,
+      "conceptMatches": 2
+    },
+    "2023|CS": {
+      "scorable": 62,
+      "mappedScorable": 62,
+      "eligibleStems": 53,
+      "exactScreenable": 9,
+      "conceptMatches": 4
+    },
+    "2023|CH": {
+      "scorable": 63,
+      "mappedScorable": 63,
+      "eligibleStems": 53,
+      "exactScreenable": 11,
+      "conceptMatches": 8
+    },
+    "2023|CE-2": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "exactScreenable": 9,
+      "eligibleStems": 52,
+      "conceptMatches": 3
+    },
+    "2023|CE-1": {
+      "scorable": 62,
+      "mappedScorable": 62,
+      "eligibleStems": 50,
+      "exactScreenable": 8,
+      "conceptMatches": 4
+    },
+    "2023|BT": {
+      "scorable": 65,
+      "mappedScorable": 63,
+      "eligibleStems": 52,
+      "exactScreenable": 18,
+      "conceptMatches": 2
+    },
+    "2023|BM": {
+      "scorable": 64,
+      "mappedScorable": 64,
+      "exactScreenable": 10,
+      "eligibleStems": 54,
+      "conceptMatches": 6
+    },
+    "2023|AR": {
+      "scorable": 80,
+      "mappedScorable": 80,
+      "exactScreenable": 37,
+      "eligibleStems": 69
+    },
+    "2023|AG": {
+      "scorable": 63,
+      "mappedScorable": 63,
+      "eligibleStems": 52,
+      "exactScreenable": 12,
+      "conceptMatches": 4
+    },
+    "2023|AE": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 55,
+      "conceptMatches": 9,
+      "exactScreenable": 11
+    },
+    "2022|XL": {
+      "scorable": 122,
+      "mappedScorable": 122,
+      "eligibleStems": 112,
+      "exactScreenable": 35,
+      "conceptMatches": 3
+    },
+    "2022|XH": {
+      "scorable": 375
+    },
+    "2022|XE": {
+      "scorable": 174,
+      "mappedScorable": 174,
+      "eligibleStems": 163,
+      "conceptMatches": 11,
+      "exactScreenable": 38
+    },
+    "2022|TF": {
+      "scorable": 63,
+      "mappedScorable": 63,
+      "eligibleStems": 53,
+      "exactScreenable": 15,
+      "conceptMatches": 7
+    },
+    "2022|ST": {
+      "scorable": 65,
+      "mappedScorable": 63,
+      "eligibleStems": 53,
+      "conceptMatches": 10
+    },
+    "2022|PI": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 55,
+      "exactScreenable": 9,
+      "conceptMatches": 5
+    },
+    "2022|PH": {
+      "scorable": 64,
+      "mappedScorable": 64,
+      "eligibleStems": 54,
+      "conceptMatches": 8,
+      "exactScreenable": 3
+    },
+    "2022|PE": {
+      "scorable": 61,
+      "mappedScorable": 61,
+      "eligibleStems": 52,
+      "exactScreenable": 3,
+      "conceptMatches": 8
+    },
+    "2022|NM": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 55,
+      "exactScreenable": 11,
+      "conceptMatches": 6
+    },
+    "2022|MT": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 55,
+      "exactScreenable": 10,
+      "conceptMatches": 3
+    },
+    "2022|MN": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 55,
+      "exactScreenable": 7,
+      "conceptMatches": 6
+    },
+    "2022|ME": {
+      "scorable": 126
+    },
+    "2022|MA": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 55,
+      "conceptMatches": 2,
+      "exactScreenable": 3
+    },
+    "2022|IN": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 53,
+      "conceptMatches": 8,
+      "exactScreenable": 1
+    },
+    "2022|GG": {
+      "scorable": 128
+    },
+    "2022|GE": {
+      "scorable": 83,
+      "mappedScorable": 83,
+      "exactScreenable": 22,
+      "eligibleStems": 63,
+      "conceptMatches": 11
+    },
+    "2022|EY": {
+      "scorable": 64,
+      "mappedScorable": 64,
+      "exactScreenable": 32,
+      "eligibleStems": 55,
+      "conceptMatches": 3
+    },
+    "2022|ES": {
+      "scorable": 64,
+      "mappedScorable": 64,
+      "exactScreenable": 23,
+      "eligibleStems": 54,
+      "conceptMatches": 4
+    },
+    "2022|EE": {
+      "scorable": 62,
+      "mappedScorable": 62,
+      "exactScreenable": 5,
+      "eligibleStems": 52,
+      "conceptMatches": 6
+    },
+    "2022|EC": {
+      "scorable": 64,
+      "mappedScorable": 64,
+      "eligibleStems": 54,
+      "conceptMatches": 7,
+      "exactScreenable": 1
+    },
+    "2022|CY": {
+      "scorable": 64,
+      "mappedScorable": 64,
+      "eligibleStems": 49,
+      "exactScreenable": 14,
+      "conceptMatches": 4
+    },
+    "2022|CS": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 55,
+      "conceptMatches": 6,
+      "exactScreenable": 13
+    },
+    "2022|CH": {
+      "scorable": 63,
+      "mappedScorable": 63,
+      "eligibleStems": 53,
+      "conceptMatches": 10,
+      "exactScreenable": 7
+    },
+    "2022|CE": {
+      "scorable": 125
+    },
+    "2022|BT": {
+      "scorable": 64,
+      "mappedScorable": 64,
+      "eligibleStems": 55,
+      "exactScreenable": 17,
+      "conceptMatches": 2
+    },
+    "2022|BM": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 55,
+      "exactScreenable": 10,
+      "conceptMatches": 2
+    },
+    "2022|AR": {
+      "scorable": 79,
+      "mappedScorable": 77,
+      "eligibleStems": 68,
+      "exactScreenable": 33,
+      "conceptMatches": 1
+    },
+    "2022|AG": {
+      "scorable": 65,
+      "mappedScorable": 65,
+      "eligibleStems": 54,
+      "exactScreenable": 6,
+      "conceptMatches": 4
+    },
+    "2022|AE": {
+      "scorable": 62,
+      "mappedScorable": 62,
+      "eligibleStems": 52,
+      "exactScreenable": 5,
+      "conceptMatches": 1
+    },
+    "2021|XE": {
+      "scorable": 5
+    },
+    "2021|TF": {
+      "scorable": 5
+    },
+    "2021|ST": {
+      "scorable": 5
+    },
+    "2021|PI": {
+      "scorable": 5
+    },
+    "2021|PH": {
+      "scorable": 5
+    },
+    "2021|PE": {
+      "scorable": 4
+    },
+    "2021|MN": {
+      "scorable": 5
+    },
+    "2021|MA": {
+      "scorable": 5
+    },
+    "2021|IN": {
+      "scorable": 5
+    },
+    "2021|GG": {
+      "scorable": 5
+    },
+    "2021|EY": {
+      "scorable": 5
+    },
+    "2021|EE": {
+      "scorable": 5
+    },
+    "2021|EC": {
+      "scorable": 5
+    },
+    "2021|CY": {
+      "scorable": 5
+    },
+    "2021|CS": {
+      "scorable": 5
+    },
+    "2021|CE": {
+      "scorable": 5
+    },
+    "2021|BM": {
+      "scorable": 5
+    },
+    "2021|AR": {
+      "scorable": 4
+    },
+    "2021|AG": {
+      "scorable": 5
+    },
+    "2021|AE": {
+      "scorable": 5
+    }
+  },
+  "scope": "Officially scored non-GA question stems on their first physical PDF page. Historically separate TF is grouped under XE for 2027. Shared XH reasoning and GG common sections are excluded.",
+  "withheld": [
+    "2021|XL",
+    "2021|XH",
+    "2021|MT",
+    "2021|ME",
+    "2021|ES",
+    "2021|CH",
+    "2021|BT"
+  ],
+  "totals": {
+    "scorable": 13142,
+    "mappedScorable": 11815,
+    "eligibleStems": 9577,
+    "exactScreenable": 2065,
+    "conceptMatches": 850
+  },
+  "topics": 159,
+  "paperCodes": [
+    "AE",
+    "AG",
+    "AR",
+    "BM",
+    "BT",
+    "CE",
+    "CH",
+    "CS",
+    "CY",
+    "DA",
+    "EC",
+    "EE",
+    "ES",
+    "EY",
+    "GE",
+    "GG",
+    "IN",
+    "MA",
+    "ME",
+    "MN",
+    "MT",
+    "NM",
+    "PE",
+    "PH",
+    "PI",
+    "ST",
+    "XE",
+    "XH",
+    "XL"
+  ],
+  "refs": 772,
+  "exactCandidates": [],
+  "exactMethod": "Whitespace-only full-text match within a paper across years. Substantial complete ASCII MCQ/MSQ text with four options and a next-question boundary on the same page or an unambiguous consecutive question at the top of the next page. Figure cues excluded. Candidates require source review.",
+  "independentSample": [
+    {
+      "year": 2026,
+      "code": "AE",
+      "n": "65",
+      "section": "AE",
+      "page": 39,
+      "paper": "AE",
+      "topic": "Mach number",
+      "matched": "mach number"
+    },
+    {
+      "year": 2025,
+      "code": "AE",
+      "n": "21",
+      "section": "AE",
+      "page": 16,
+      "paper": "AE",
+      "topic": "Mach number",
+      "matched": "mach number"
+    },
+    {
+      "year": 2026,
+      "code": "AG",
+      "n": "64",
+      "section": "AG",
+      "page": 33,
+      "paper": "AG",
+      "topic": "Crop evapotranspiration",
+      "matched": "evapotranspiration"
+    },
+    {
+      "year": 2025,
+      "code": "AG",
+      "n": "26",
+      "section": "AG",
+      "page": 19,
+      "paper": "AG",
+      "topic": "Crop evapotranspiration",
+      "matched": "evapotranspiration"
+    },
+    {
+      "year": 2025,
+      "code": "AR",
+      "n": "13",
+      "section": "AR",
+      "page": 11,
+      "paper": "AR",
+      "topic": "Universal accessibility",
+      "matched": "wheelchair"
+    },
+    {
+      "year": 2024,
+      "code": "AR",
+      "n": "28",
+      "section": "AR",
+      "page": 17,
+      "paper": "AR",
+      "topic": "Universal accessibility",
+      "matched": "wheelchair"
+    },
+    {
+      "year": 2026,
+      "code": "BM",
+      "n": "22",
+      "section": "BM",
+      "page": 16,
+      "paper": "BM",
+      "topic": "Ultrasound imaging and transducers",
+      "matched": "ultrasound"
+    },
+    {
+      "year": 2025,
+      "code": "BM",
+      "n": "43",
+      "section": "BM",
+      "page": 29,
+      "paper": "BM",
+      "topic": "Ultrasound imaging and transducers",
+      "matched": "ultrasound"
+    },
+    {
+      "year": 2026,
+      "code": "BT",
+      "n": "61",
+      "section": "BT",
+      "page": 34,
+      "paper": "BT",
+      "topic": "Chemostats and dilution rate",
+      "matched": "chemostat"
+    },
+    {
+      "year": 2025,
+      "code": "BT",
+      "n": "62",
+      "section": "BT",
+      "page": 35,
+      "paper": "BT",
+      "topic": "Chemostats and dilution rate",
+      "matched": "chemostat"
+    },
+    {
+      "year": 2026,
+      "code": "CE-2",
+      "n": "48",
+      "section": "CE-2",
+      "page": 36,
+      "paper": "CE",
+      "topic": "Effective stress in soil",
+      "matched": "effective stress"
+    },
+    {
+      "year": 2025,
+      "code": "CE-1",
+      "n": "38",
+      "section": "CE-1",
+      "page": 27,
+      "paper": "CE",
+      "topic": "Effective stress in soil",
+      "matched": "effective stress"
+    },
+    {
+      "year": 2026,
+      "code": "CH",
+      "n": "52",
+      "section": "CH",
+      "page": 36,
+      "paper": "CH",
+      "topic": "Heat exchangers",
+      "matched": "heat exchanger"
+    },
+    {
+      "year": 2025,
+      "code": "CH",
+      "n": "17",
+      "section": "CH",
+      "page": 12,
+      "paper": "CH",
+      "topic": "Heat exchangers",
+      "matched": "heat exchanger"
+    },
+    {
+      "year": 2026,
+      "code": "CS-2",
+      "n": "54",
+      "section": "CS-2",
+      "page": 39,
+      "paper": "CS",
+      "topic": "Virtual memory and paging",
+      "matched": "virtual address"
+    },
+    {
+      "year": 2025,
+      "code": "CS-1",
+      "n": "14",
+      "section": "CS-1",
+      "page": 14,
+      "paper": "CS",
+      "topic": "Virtual memory and paging",
+      "matched": "page table"
+    },
+    {
+      "year": 2026,
+      "code": "CY",
+      "n": "23",
+      "section": "CY",
+      "page": 21,
+      "paper": "CY",
+      "topic": "Nuclear magnetic resonance",
+      "matched": "nmr spectrum"
+    },
+    {
+      "year": 2025,
+      "code": "CY",
+      "n": "16",
+      "section": "CY",
+      "page": 14,
+      "paper": "CY",
+      "topic": "Nuclear magnetic resonance",
+      "matched": "nmr spectrum"
+    },
+    {
+      "year": 2026,
+      "code": "DA",
+      "n": "17",
+      "section": "DA",
+      "page": 12,
+      "paper": "DA",
+      "topic": "Functional dependencies and keys",
+      "matched": "functional dependency"
+    },
+    {
+      "year": 2025,
+      "code": "DA",
+      "n": "57",
+      "section": "DA",
+      "page": 31,
+      "paper": "DA",
+      "topic": "Functional dependencies and keys",
+      "matched": "functional dependencies"
+    },
+    {
+      "year": 2026,
+      "code": "EC",
+      "n": "19",
+      "section": "EC",
+      "page": 19,
+      "paper": "EC",
+      "topic": "Transfer functions",
+      "matched": "transfer function"
+    },
+    {
+      "year": 2025,
+      "code": "EC",
+      "n": "36",
+      "section": "EC",
+      "page": 31,
+      "paper": "EC",
+      "topic": "Transfer functions",
+      "matched": "transfer function"
+    },
+    {
+      "year": 2026,
+      "code": "EE",
+      "n": "59",
+      "section": "EE",
+      "page": 54,
+      "paper": "EE",
+      "topic": "Induction motors",
+      "matched": "induction motor"
+    },
+    {
+      "year": 2025,
+      "code": "EE",
+      "n": "26",
+      "section": "EE",
+      "page": 21,
+      "paper": "EE",
+      "topic": "Induction motors",
+      "matched": "induction motor"
+    },
+    {
+      "year": 2026,
+      "code": "ES",
+      "n": "23",
+      "section": "ES",
+      "page": 20,
+      "paper": "ES",
+      "topic": "Municipal solid waste",
+      "matched": "municipal solid waste"
+    },
+    {
+      "year": 2025,
+      "code": "ES",
+      "n": "21",
+      "section": "ES",
+      "page": 16,
+      "paper": "ES",
+      "topic": "Municipal solid waste",
+      "matched": "municipal solid waste"
+    },
+    {
+      "year": 2026,
+      "code": "EY",
+      "n": "49",
+      "section": "EY",
+      "page": 35,
+      "paper": "EY",
+      "topic": "Species richness",
+      "matched": "species richness"
+    },
+    {
+      "year": 2025,
+      "code": "EY",
+      "n": "25",
+      "section": "EY",
+      "page": 17,
+      "paper": "EY",
+      "topic": "Species richness",
+      "matched": "species richness"
+    },
+    {
+      "year": 2026,
+      "code": "GE",
+      "n": "15",
+      "section": "GE-A",
+      "page": 12,
+      "paper": "GE",
+      "topic": "GNSS and GPS positioning",
+      "matched": "gnss"
+    },
+    {
+      "year": 2025,
+      "code": "GE",
+      "n": "16",
+      "section": "GE-A",
+      "page": 12,
+      "paper": "GE",
+      "topic": "GNSS and GPS positioning",
+      "matched": "global navigation satellite"
+    },
+    {
+      "year": 2026,
+      "code": "GG-2",
+      "n": "29",
+      "section": "GG2",
+      "page": 19,
+      "paper": "GG",
+      "topic": "GG2 · Seismic wave propagation",
+      "matched": "p-wave"
+    },
+    {
+      "year": 2025,
+      "code": "GG-2",
+      "n": "48",
+      "section": "GG2",
+      "page": 31,
+      "paper": "GG",
+      "topic": "GG2 · Seismic wave propagation",
+      "matched": "p wave"
+    },
+    {
+      "year": 2026,
+      "code": "IN",
+      "n": "59",
+      "section": "IN",
+      "page": 45,
+      "paper": "IN",
+      "topic": "Transfer functions",
+      "matched": "transfer function"
+    },
+    {
+      "year": 2025,
+      "code": "IN",
+      "n": "27",
+      "section": "IN",
+      "page": 27,
+      "paper": "IN",
+      "topic": "Transfer functions",
+      "matched": "transfer function"
+    },
+    {
+      "year": 2026,
+      "code": "MA",
+      "n": "55",
+      "section": "MA",
+      "page": 46,
+      "paper": "MA",
+      "topic": "Eigenvalues",
+      "matched": "eigenvalue"
+    },
+    {
+      "year": 2025,
+      "code": "MA",
+      "n": "23",
+      "section": "MA",
+      "page": 20,
+      "paper": "MA",
+      "topic": "Eigenvalues",
+      "matched": "characteristic polynomial"
+    },
+    {
+      "year": 2026,
+      "code": "ME",
+      "n": "40",
+      "section": "ME",
+      "page": 32,
+      "paper": "ME",
+      "topic": "Bending moments",
+      "matched": "bending moment"
+    },
+    {
+      "year": 2025,
+      "code": "ME",
+      "n": "57",
+      "section": "ME",
+      "page": 37,
+      "paper": "ME",
+      "topic": "Bending moments",
+      "matched": "bending moment"
+    },
+    {
+      "year": 2026,
+      "code": "MN",
+      "n": "52",
+      "section": "MN",
+      "page": 43,
+      "paper": "MN",
+      "topic": "Mine ventilation",
+      "matched": "ventilation pressure"
+    },
+    {
+      "year": 2025,
+      "code": "MN",
+      "n": "32",
+      "section": "MN",
+      "page": 23,
+      "paper": "MN",
+      "topic": "Mine ventilation",
+      "matched": "ventilation network"
+    },
+    {
+      "year": 2026,
+      "code": "MT",
+      "n": "52",
+      "section": "MT",
+      "page": 52,
+      "paper": "MT",
+      "topic": "Dislocation mechanics",
+      "matched": "screw dislocation"
+    },
+    {
+      "year": 2025,
+      "code": "MT",
+      "n": "13",
+      "section": "MT",
+      "page": 13,
+      "paper": "MT",
+      "topic": "Dislocation mechanics",
+      "matched": "edge dislocation"
+    },
+    {
+      "year": 2026,
+      "code": "NM",
+      "n": "43",
+      "section": "NM",
+      "page": 30,
+      "paper": "NM",
+      "topic": "Bending moments",
+      "matched": "bending moment"
+    },
+    {
+      "year": 2025,
+      "code": "NM",
+      "n": "26",
+      "section": "NM",
+      "page": 19,
+      "paper": "NM",
+      "topic": "Bending moments",
+      "matched": "bending moment"
+    },
+    {
+      "year": 2026,
+      "code": "PE",
+      "n": "64",
+      "section": "PE",
+      "page": 40,
+      "paper": "PE",
+      "topic": "Porosity and pore volume",
+      "matched": "porosity"
+    },
+    {
+      "year": 2025,
+      "code": "PE",
+      "n": "25",
+      "section": "PE",
+      "page": 19,
+      "paper": "PE",
+      "topic": "Porosity and pore volume",
+      "matched": "pore volume"
+    },
+    {
+      "year": 2026,
+      "code": "PH",
+      "n": "40",
+      "section": "PH",
+      "page": 25,
+      "paper": "PH",
+      "topic": "Angular momentum",
+      "matched": "angular momentum"
+    },
+    {
+      "year": 2025,
+      "code": "PH",
+      "n": "35",
+      "section": "PH",
+      "page": 19,
+      "paper": "PH",
+      "topic": "Angular momentum",
+      "matched": "angular momentum"
+    },
+    {
+      "year": 2026,
+      "code": "PI",
+      "n": "23",
+      "section": "PI",
+      "page": 19,
+      "paper": "PI",
+      "topic": "Economic order quantities",
+      "matched": "economic order quantity"
+    },
+    {
+      "year": 2025,
+      "code": "PI",
+      "n": "33",
+      "section": "PI",
+      "page": 22,
+      "paper": "PI",
+      "topic": "Economic order quantities",
+      "matched": "economic order quantity"
+    },
+    {
+      "year": 2026,
+      "code": "ST",
+      "n": "34",
+      "section": "ST",
+      "page": 24,
+      "paper": "ST",
+      "topic": "Hypothesis-test errors and power",
+      "matched": "power of"
+    },
+    {
+      "year": 2025,
+      "code": "ST",
+      "n": "43",
+      "section": "ST",
+      "page": 24,
+      "paper": "ST",
+      "topic": "Hypothesis-test errors and power",
+      "matched": "power function"
+    },
+    {
+      "year": 2026,
+      "code": "XE",
+      "n": "41",
+      "section": "XE-B",
+      "page": 29,
+      "paper": "XE",
+      "topic": "XE-B · Shear stress",
+      "matched": "shear stress"
+    },
+    {
+      "year": 2025,
+      "code": "XE",
+      "n": "31",
+      "section": "XE-B",
+      "page": 23,
+      "paper": "XE",
+      "topic": "XE-B · Shear stress",
+      "matched": "shear stress"
+    },
+    {
+      "year": 2026,
+      "code": "XH-C1",
+      "n": "61",
+      "section": "XH-C1",
+      "page": 45,
+      "paper": "XH",
+      "topic": "XH-C1 · Competitive markets",
+      "matched": "perfectly competitive"
+    },
+    {
+      "year": 2025,
+      "code": "XH-C1",
+      "n": "27",
+      "section": "XH-C1",
+      "page": 20,
+      "paper": "XH",
+      "topic": "XH-C1 · Competitive markets",
+      "matched": "perfectly competitive"
+    },
+    {
+      "year": 2026,
+      "code": "XL",
+      "n": "40",
+      "section": "XL-Q",
+      "page": 32,
+      "paper": "XL",
+      "topic": "XL-Q · Michaelis–Menten enzyme kinetics",
+      "matched": "michaelis-menten"
+    },
+    {
+      "year": 2025,
+      "code": "XL",
+      "n": "37",
+      "section": "XL-Q",
+      "page": 25,
+      "paper": "XL",
+      "topic": "XL-Q · Michaelis–Menten enzyme kinetics",
+      "matched": "michaelis-menten"
+    }
+  ]
+}

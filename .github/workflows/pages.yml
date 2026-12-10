@@ -1,0 +1,61 @@
+name: Publish GaltiCoach to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/configure-pages@v6.0.0
+      - name: Build with verified question papers and answer keys
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          tag=gate-papers-2021-2026
+          asset=GATE-papers-2021-2026.zip
+          site="$RUNNER_TEMP/galticoach-pages"
+          response="$RUNNER_TEMP/galticoach-release-response"
+          if gh api --include "repos/$GITHUB_REPOSITORY/releases/tags/$tag" > "$response"; then
+            gh release download "$tag" --repo "$GITHUB_REPOSITORY" --pattern "$asset" --dir "$RUNNER_TEMP"
+            python3 scripts/build-pages.py --out "$site" --paper-zip "$RUNNER_TEMP/$asset"
+          elif grep -Eq '^HTTP/[^ ]+ 404([[:space:]]|$)' "$response"; then
+            python3 scripts/build-pages.py --out "$site" --fetch-official
+          else
+            echo "Could not verify whether the paper release exists." >&2
+            exit 1
+          fi
+      - uses: actions/upload-pages-artifact@v5.0.0
+        with:
+          path: ${{ runner.temp }}/galticoach-pages
+          include-hidden-files: true
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to Pages
+        id: deployment
+        uses: actions/deploy-pages@v5.0.1

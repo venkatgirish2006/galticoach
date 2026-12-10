@@ -1,0 +1,211 @@
+{
+  "datasetSha256": "8fb75ef3c051c66903616b3788e7fce51e9df636eab5d9b156eb2f51cab08459",
+  "algorithm": "CART, binary structural features, depth <= 8, min leaf/support 8; predict trained prompt only at >=90% leaf purity and previously observed feature signature",
+  "sourceRows": 480,
+  "splitSeed": 1,
+  "familySplit": {
+    "CX=X": "test",
+    "CC=X": "validation",
+    "CCX=X": "train",
+    "C=CCCX": "train",
+    "C=CXXX": "train",
+    "CC=CX": "test",
+    "CX=XX": "validation",
+    "C=CX": "train",
+    "C=CCX": "train",
+    "CX=CX": "train",
+    "X=X": "test",
+    "C=CCXX": "validation",
+    "CC=XX": "train",
+    "C=XXX": "train",
+    "C=XX": "train",
+    "C=CXX": "test",
+    "X=XX": "validation",
+    "CCC=X": "train",
+    "CXX=X": "train"
+  },
+  "sourceCounts": {
+    "train": 249,
+    "validation": 70,
+    "test": 161
+  },
+  "totalAttempts": {
+    "train": 1183,
+    "validation": 356,
+    "test": 727
+  },
+  "trainLabelCounts": {
+    "coefficients": 94,
+    "constants": 100,
+    "division": 242,
+    "one_side": 249,
+    "balance_sign": 249,
+    "other": 249
+  },
+  "majority": "one_side",
+  "discarded": {
+    "duplicatePair": 0,
+    "crossPartitionAnchor": 4,
+    "correctOrInvalid": 8
+  },
+  "validation": {
+    "n": 356,
+    "majorityHits": 70,
+    "baseHits": 210,
+    "combinedHits": 336,
+    "improved": 126,
+    "regressed": 0,
+    "changed": 126,
+    "correctChanged": 126,
+    "byLabel": {
+      "coefficients": {
+        "n": 38,
+        "baseHits": 0,
+        "combinedHits": 28,
+        "interventions": 28,
+        "correctInterventions": 28
+      },
+      "constants": {
+        "n": 40,
+        "baseHits": 0,
+        "combinedHits": 30,
+        "interventions": 30,
+        "correctInterventions": 30
+      },
+      "division": {
+        "n": 68,
+        "baseHits": 0,
+        "combinedHits": 68,
+        "interventions": 68,
+        "correctInterventions": 68
+      },
+      "one_side": {
+        "n": 70,
+        "baseHits": 70,
+        "combinedHits": 70,
+        "interventions": 0,
+        "correctInterventions": 0
+      },
+      "balance_sign": {
+        "n": 70,
+        "baseHits": 70,
+        "combinedHits": 70,
+        "interventions": 0,
+        "correctInterventions": 0
+      },
+      "other": {
+        "n": 70,
+        "baseHits": 70,
+        "combinedHits": 70,
+        "interventions": 0,
+        "correctInterventions": 0
+      }
+    },
+    "examples": {
+      "division": {
+        "sourceId": "dm-v1-medium-linear1d-000015",
+        "previous": "-396=-396*x",
+        "next": "-792=x",
+        "syntheticVariant": "sum-instead-of-quotient",
+        "before": "This step changes which value of x works. Compare the two lines and check the signs and operations on both sides.",
+        "after": "Look at the coefficient of x before this step. What should you divide both sides by to leave x on its own?"
+      },
+      "constants": {
+        "sourceId": "dm-v1-medium-linear1d-000016",
+        "previous": "-154*x = -2268 - 1428",
+        "next": "-154*x = -3698",
+        "syntheticVariant": "off-by-2",
+        "before": "Only one side changed value. If you are simplifying, check that side. If you applied an operation, did you apply it to both sides?",
+        "after": "Look at the numbers without x. What total do you get if you keep the sign in front of each one?"
+      },
+      "coefficients": {
+        "sourceId": "dm-v1-medium-linear1d-000052",
+        "previous": "-479*x - 20100 = -357*x + 682*x",
+        "next": "-479*x - 20100 = 323*x",
+        "syntheticVariant": "off-by-2",
+        "before": "Only one side changed value. If you are simplifying, check that side. If you applied an operation, did you apply it to both sides?",
+        "after": "Look at the x terms you combined. What do their coefficients add up to when you keep each sign?"
+      }
+    }
+  },
+  "test": {
+    "n": 727,
+    "majorityHits": 161,
+    "baseHits": 483,
+    "combinedHits": 727,
+    "improved": 244,
+    "regressed": 0,
+    "changed": 244,
+    "correctChanged": 244,
+    "byLabel": {
+      "coefficients": {
+        "n": 61,
+        "baseHits": 0,
+        "combinedHits": 61,
+        "interventions": 61,
+        "correctInterventions": 61
+      },
+      "constants": {
+        "n": 33,
+        "baseHits": 0,
+        "combinedHits": 33,
+        "interventions": 33,
+        "correctInterventions": 33
+      },
+      "division": {
+        "n": 150,
+        "baseHits": 0,
+        "combinedHits": 150,
+        "interventions": 150,
+        "correctInterventions": 150
+      },
+      "one_side": {
+        "n": 161,
+        "baseHits": 161,
+        "combinedHits": 161,
+        "interventions": 0,
+        "correctInterventions": 0
+      },
+      "balance_sign": {
+        "n": 161,
+        "baseHits": 161,
+        "combinedHits": 161,
+        "interventions": 0,
+        "correctInterventions": 0
+      },
+      "other": {
+        "n": 161,
+        "baseHits": 161,
+        "combinedHits": 161,
+        "interventions": 0,
+        "correctInterventions": 0
+      }
+    },
+    "examples": {
+      "coefficients": {
+        "sourceId": "dm-v1-medium-linear1d-000002",
+        "previous": "657 = -220*x + 1086*x + 22307",
+        "next": "657 = 22307+x*-866",
+        "syntheticVariant": "negated-total",
+        "before": "Only one side changed value. If you are simplifying, check that side. If you applied an operation, did you apply it to both sides?",
+        "after": "Look at the x terms you combined. What do their coefficients add up to when you keep each sign?"
+      },
+      "division": {
+        "sourceId": "dm-v1-medium-linear1d-000002",
+        "previous": "-866*x=21650",
+        "next": "x=-866/21650",
+        "syntheticVariant": "reciprocal-or-sign",
+        "before": "This step changes which value of x works. Compare the two lines and check the signs and operations on both sides.",
+        "after": "Look at the coefficient of x before this step. What should you divide both sides by to leave x on its own?"
+      },
+      "constants": {
+        "sourceId": "dm-v1-medium-linear1d-000010",
+        "previous": "1862 - 541 = -640*x - 1239",
+        "next": "-1321 = -640*x - 1239",
+        "syntheticVariant": "negated-total",
+        "before": "Only one side changed value. If you are simplifying, check that side. If you applied an operation, did you apply it to both sides?",
+        "after": "Look at the numbers without x. What total do you get if you keep the sign in front of each one?"
+      }
+    }
+  }
+}

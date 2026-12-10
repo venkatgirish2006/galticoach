@@ -1,0 +1,21 @@
+#gate-frequent { margin-top: 1.25rem; }
+#gate-frequent h3 { font-size: 1.14rem; line-height: 1.3; color: var(--ink); }
+.frequent-explainer { margin: .45rem 0 1rem; color: var(--muted); font-size: .93rem; }
+.frequent-filters { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,9rem),1fr)); gap: .6rem; }
+#gate-frequent .frequent-filters label { margin: 0; font-size: .9rem; }
+.frequent-filters :is(input, select) { display: block; width: 100%; min-width: 0; margin: .3rem 0 0; }
+#gate-frequent .frequent-one-mark { display: flex; align-items: center; gap: .5rem; font-size: .9rem; margin: .7rem 0 0; cursor: pointer; }
+.frequent-one-mark input { accent-color: var(--plum); width: 1.1rem; height: 1.1rem; margin: 0; padding: 0; }
+.frequent-count { margin: .85rem 0 .45rem; color: var(--muted); font-size: .88rem; }
+.frequent-topic-list { display: grid; gap: .48rem; }
+.frequent-card { border: 1px solid var(--line); border-radius: 9px; background: white; min-width: 0; }
+.frequent-card summary { padding: .68rem .8rem; cursor: pointer; color: var(--plum); overflow-wrap: anywhere; }
+.frequent-card summary strong { font-size: .98rem; }
+.frequent-years { display: block; margin: .18rem 0 0 1rem; color: var(--muted); font-size: .875rem; }
+.frequent-card-body { padding: .35rem .8rem .65rem; }
+.frequent-card-body .secondary-button { font-size: .9rem; }
+.frequent-questions { list-style: none; margin: .65rem 0 0; padding: 0; }
+.frequent-questions li { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .2rem .55rem; padding: .45rem 0; border-top: 1px solid var(--line); }
+.frequent-questions strong { color: var(--ink); font-size: .9rem; }
+.frequent-page { display: block; color: var(--muted); font-size: .84rem; }
+.frequent-try { padding: .42rem .12rem; background: transparent; color: var(--plum); border: none; text-decoration: underline; text-underline-offset: .18em; font: inherit; font-size: .9rem; font-weight: 600; cursor: pointer; }

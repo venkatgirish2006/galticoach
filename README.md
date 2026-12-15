@@ -1,6 +1,28 @@
 # GaltiCoach
 
-Scan one printed school maths or BiPC question, practise algebra with bilingual hints, or practise with previous GATE and NEET-UG papers.
+[Open the study dashboard](https://venkatgirish2006.github.io/galticoach/) · [Start today's GATE set](https://venkatgirish2006.github.io/galticoach/#gate-daily)
+
+GaltiCoach turns mistakes into short practice sessions. Start a daily quiz, solve a question from a photo, or work through original GATE and NEET-UG papers. Progress stays in the browser.
+
+![Study dashboard with a daily quiz, activity calendar, GATE paper selector and study tools](docs/dashboard.png)
+
+## Daily GATE practice
+
+Choose a paper on **Home** and select **Start GATE set**. You can also use **GATE → Daily practice**. Each paper has a separate set of five questions for the local calendar day. Switch papers or reload the page without losing a checked answer.
+
+- Choose from 30 historical paper families, including the older TF paper, or choose **GA** for General Aptitude. The new RA paper has no prior edition in this archive.
+- Each branch set mixes four subject questions with a General Aptitude question where available. The selection rotates through editions and uses only questions with supported official keys and known PDF pages. The GA set uses aptitude questions across papers.
+- Read the original page, then enter a single choice, multiple choices or a number. MCQs use a one-third wrong-answer penalty. Numerical responses use the accepted range. Skips score zero.
+- After checking an answer, select **Save for revision** to add the source page and key to the GATE notebook. Choose a review date from the dashboard.
+- Daily GATE progress and streaks use the most recent 60 local dates per paper. These scores are separate from school quizzes and timed mocks.
+
+## Adaptive quizzes and saved solutions
+
+**Start quiz** gives you five questions. **Customise** lets you pick Maths, Physics, Chemistry, Biology or a mixed set, then choose Adaptive, Core or Advanced. The bank contains 96 original questions, with 12 core and 12 advanced exercises per subject. Keys 1–4 select an answer.
+
+Every answer comes with a short explanation. **Review mistakes** lets you retry immediately. Missed questions are due the next day. After a successful correction, reinforcement is scheduled after 3, 7 and 14 days when each review is answered correctly. The dashboard shows a week of activity, all-time quiz accuracy and subject-level suggestions.
+
+In **Scan & solve**, select **Save solution** to keep a worked answer. Open **Saved** to search your questions, filter by subject or write a note. The notebook holds up to 200 worked solutions. Photos are excluded. Clearing browser data removes local study records, and private browsing can limit how long they persist.
 
 ## GitHub Pages
 
@@ -77,15 +99,26 @@ These are starter topics across the four levels. Handwriting, stacked fractions,
 
 ## Try the step checker
 
-Choose the linear-equation practice tab and the first exercise, `3(x + 4) = 21`. Enter `3x + 4 = 21` for a hint, then try `x + 4 = 7` and `x = 3`. Switch the hint language at any time. Use **Try your own equation** for another starting line.
+Choose the **Algebra** tab and the first exercise, `3(x + 4) = 21`. Enter `3x + 4 = 21` for a hint, then try `x + 4 = 7` and `x = 3`. Switch the hint language at any time. Use **Try your own equation** for another starting line.
 
 ## Implementation
 
+- `dist/gate-daily-model.js` rotates through paper editions using the local date, matches questions to PDF pages and reuses the mock exam grader. `dist/gate-daily.js` handles the paper reader, response controls and review.
+- `dist/daily-model.js` schedules practice by topic, difficulty and previous results. `dist/dashboard.js` connects the model to the quiz and activity calendar.
+- `dist/saved-solutions.js` manages the searchable notebook in browser storage. The separate GATE and NEET revision notebooks keep references to exam questions.
 - `dist/scan.js` handles photo input, OCR review, levels and worked answers. `dist/ocr.js` runs recognition on the device. OCR dependencies and their licenses are bundled under `dist/vendor/`.
 - `dist/word-maths.js` translates supported English questions. `dist/solver.js` and `dist/extra-topics.js` compute worked solutions. `dist/operation-reader.js` loads a trained operation classifier on demand for eligible two-number stories.
 - `dist/math.js` compares single-variable linear equations using exact fraction arithmetic. `dist/practice.js` contains the ten built-in linear exercises. `dist/app.js` saves practice progress and hint language in this browser.
 - `dist/hints.js` contains the trained decision tree for choosing specific hints on eligible incorrect steps. The symbolic checker decides mathematical correctness. The OCR engine uses a separate, pretrained English recognition model.
 - `training/` contains source equations, attribution, the training scripts, the model evaluation and examples. Student photos and typed work are processed on the device and never used for training.
+
+## Browser checks
+
+Run the optional end-to-end tests with Node.js 22 or newer, `playwright-core` installed and `BROWSER_EXECUTABLE` set to a Chromium executable. Set `GALTICOACH_URL` to the root URL of a served Pages build with the verified PDF archive to include the daily GATE test. It checks all five source pages and answers, reload recovery, switching papers, scoring and saving for revision in a fresh mobile browser.
+
+```sh
+node --test tests/*browser.cjs
+```
 
 ## Rebuild and evaluate the hint model
 
@@ -112,3 +145,7 @@ To reproduce the browser weights and metrics, run these commands from the projec
 curl -fLo SVAMP.json https://raw.githubusercontent.com/arkilpatel/SVAMP/78e727689e1c1bebfc4be39c446898e8e10b0518/SVAMP.json
 node training/train-word-operations.cjs SVAMP.json
 ```
+
+## Design credits
+
+[Study owl artwork and generation prompt](docs/artwork.txt) · [DM Sans licence](dist/assets/DM-Sans-LICENSE.txt)

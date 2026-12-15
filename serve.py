@@ -15,6 +15,11 @@ ROOT = Path(__file__).resolve().parent
 PAPERS = json.loads((ROOT / 'server/exam-files.json').read_text())
 LOCKS = {key: threading.Lock() for key in PAPERS}
 
+class StudyServer(ThreadingHTTPServer):
+    # Many independent browser modules arrive together on the first page load.
+    request_queue_size = 128
+
+
 class Workbook(SimpleHTTPRequestHandler):
     def __init__(self, *args, cache, **kwargs):
         self.cache = cache
@@ -98,7 +103,7 @@ if __name__=='__main__':
     args=parser.parse_args()
     with tempfile.TemporaryDirectory(prefix='galticoach-papers-') as temp:
         handler=functools.partial(Workbook,cache=Path(temp))
-        with ThreadingHTTPServer(('127.0.0.1',args.port),handler) as server:
+        with StudyServer(('127.0.0.1',args.port),handler) as server:
             print(f'GaltiCoach at http://127.0.0.1:{server.server_port}',flush=True)
             if args.open: webbrowser.open(f'http://127.0.0.1:{server.server_port}')
             try: server.serve_forever()

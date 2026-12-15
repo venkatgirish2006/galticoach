@@ -1,0 +1,190 @@
+/* Shared action styles are scoped for the solver and the saved-solutions dialog. */
+.sn-dialog, .sn-controls {
+  --sn-ink: #211e36;
+  --sn-muted: #69667e;
+  --sn-purple: #6545cc;
+  --sn-line: #e6e3ef;
+  color: var(--sn-ink);
+}
+.sn-icon {
+  flex: none;
+  width: 1.15rem;
+  height: 1.15rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vertical-align: middle;
+}
+.sn-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .4rem .9rem;
+  margin-top: 1rem;
+}
+.sn-controls button, .sn-dialog button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .45rem;
+  min-height: 42px;
+  padding: .5rem .7rem;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  background: transparent;
+  font: inherit;
+  font-size: .9rem;
+  font-weight: 650;
+  line-height: 1.3;
+  color: var(--sn-purple);
+}
+.sn-controls .sn-toggle { border-color: #dcd6ee; background: white; }
+.sn-controls .sn-toggle[aria-pressed="true"] { color: #86410d; border-color: #f1d2ad; background: #fff7ec; }
+.sn-toggle[aria-pressed="true"] svg, .sn-symbol svg { color: #b85a19; fill: #ffb668; }
+.sn-controls .sn-toggle:hover, .sn-controls .sn-text:hover, .sn-dialog .sn-text:hover { background: #f5f2ff; }
+.sn-controls .sn-feedback { flex-basis: 100%; color: var(--sn-muted); font-size: .875rem; }
+.sn-feedback:empty { display: none; }
+html:has(.sn-dialog[open]) { overflow: hidden; }
+.sn-dialog {
+  width: min(660px, calc(100% - 2rem));
+  max-width: none;
+  max-height: none;
+  overscroll-behavior: contain;
+  border-radius: 24px;
+  padding: 0;
+  border: none;
+  background: #fff;
+  font: inherit;
+  box-shadow: 0 22px 90px #23184033;
+  overflow: hidden;
+}
+.sn-dialog::backdrop { background: #21183770; backdrop-filter: blur(4px); }
+.sn-shell {
+  display: flex;
+  flex-direction: column;
+  max-height: 88vh;
+  max-height: min(88dvh, 790px);
+  --sn-pad: 1.65rem;
+}
+.sn-head, .sn-actions, .sn-meta, .sn-topic, .sn-has-note, .sn-answer {
+  display: flex;
+  gap: .65rem;
+  align-items: center;
+}
+.sn-head { padding: 1.45rem var(--sn-pad) 1.2rem; }
+.sn-symbol {
+  display: grid;
+  place-items: center;
+  width: 2.6rem;
+  height: 2.6rem;
+  border-radius: 13px;
+  background: #fff2e0;
+}
+.sn-symbol svg { width: 1.4rem; height: 1.4rem; }
+.sn-head h2 { margin: 0; font-size: 1.45rem; letter-spacing: -.04em; line-height: 1.25; color: var(--sn-ink); }
+.sn-dialog .sn-close-button { margin-left: auto; padding: 0; width: 42px; color: var(--sn-muted); }
+.sn-dialog .sn-close-button:hover { background: #f5f2ff; color: var(--sn-ink); }
+.sn-close-button svg { width: 1.3rem; height: 1.3rem; }
+.sn-filters { display: grid; grid-template-columns: minmax(0, 1fr) 9.5rem; gap: .75rem; padding: 0 var(--sn-pad); }
+.sn-search-field, .sn-select-field { position: relative; display: flex; align-items: center; }
+.sn-search-field svg, .sn-select-field svg { position: absolute; pointer-events: none; color: var(--sn-muted); }
+.sn-search-field svg { left: .85rem; }
+.sn-select-field svg { right: .75rem; }
+.sn-dialog :is(input, select, textarea) {
+  font: inherit;
+  font-size: 1rem;
+  color: var(--sn-ink);
+  line-height: 1.45;
+  background: #fcfbff;
+  border: 1px solid #dcd7e9;
+  border-radius: 11px;
+  min-height: 45px;
+  padding: .6rem .8rem;
+  width: 100%;
+  min-width: 0;
+  outline-offset: 2px;
+}
+.sn-dialog select { cursor: pointer; appearance: none; padding-right: 2.25rem; }
+.sn-dialog input { padding-left: 2.5rem; font-weight: 400; }
+.sn-dialog :is(input, textarea)::placeholder { color: #706d82; }
+.sn-summary { padding: 1rem var(--sn-pad) .6rem; font-size: .875rem; color: var(--sn-muted); font-weight: 550; }
+.sn-list {
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 4px var(--sn-pad) 1rem;
+  scrollbar-color: #d3cde9 transparent;
+  scrollbar-width: thin;
+}
+.sn-entry { border-radius: 15px; border: 1px solid var(--sn-line); background: white; }
+.sn-entry + .sn-entry { margin-top: .75rem; }
+.sn-entry[open] { border-color: #c9bdf4; }
+.sn-entry .sn-row {
+  display: grid;
+  align-items: center;
+  grid-template-columns: minmax(0, 1fr) 1.6rem;
+  gap: .4rem .65rem;
+  padding: 1rem 1.15rem;
+  border-radius: 14px;
+  list-style: none;
+  outline-offset: 1px;
+  color: var(--sn-ink);
+  overflow-wrap: anywhere;
+}
+.sn-row::-webkit-details-marker { display: none; }
+.sn-row:hover, .sn-entry[open] .sn-row { background: #faf9ff; }
+.sn-entry[open] .sn-row { border-radius: 14px 14px 0 0; }
+.sn-row > .sn-down { grid-column: 2; grid-row: 1 / 4; justify-self: end; color: var(--sn-muted); }
+.sn-entry[open] .sn-row > .sn-down { transform: rotate(180deg); color: var(--sn-purple); }
+.sn-meta, .sn-topic { font-size: .84rem; font-weight: 500; color: var(--sn-muted); flex-wrap: wrap; gap: .35rem .6rem; }
+.sn-meta time { margin-left: auto; font-size: .81rem; }
+.sn-subject { border-radius: 7px; padding: .15rem .45rem; font-weight: 650; background: #efebff; color: #5e3bc4; }
+.sn-subject[data-subject="physics"] { color: #235b9c; background: #e5f1ff; }
+.sn-subject[data-subject="chemistry"] { color: #934216; background: #fff0de; }
+.sn-subject[data-subject="biology"] { color: #166952; background: #e0f6ee; }
+.sn-prompt { line-height: 1.45; font-size: 1.04rem; font-weight: 660; letter-spacing: -.015em; white-space: pre-wrap; }
+.sn-entry:not([open]) .sn-prompt { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.sn-has-note { font-size: .81rem; gap: .22rem; color: var(--sn-purple); }
+.sn-has-note .sn-icon { width: .95rem; height: .95rem; }
+.sn-detail { padding: 1rem 1.15rem .65rem; overflow-wrap: anywhere; }
+.sn-equation, .sn-meaning { margin: .2rem 0 .6rem; }
+.sn-equation { font-weight: 650; }
+.sn-steps { padding-left: 1.5rem; margin: 0 0 1rem; line-height: 1.55; }
+.sn-steps li { padding-left: .24rem; }
+.sn-steps li + li { margin-top: .4rem; }
+.sn-steps li::marker { color: var(--sn-purple); font-weight: 650; }
+.sn-answer { background: #edf8f4; color: #1f644d; border-radius: 10px; padding: .75rem .9rem; flex-wrap: wrap; }
+.sn-answer span { font-weight: 600; font-size: .875rem; }
+.sn-source { margin-top: .8rem; display: inline-block; color: var(--sn-purple); font-size: .9rem; }
+.sn-label { display: grid; grid-template-columns: minmax(0,1fr); margin-top: 1rem; gap: .45rem; font-size: .92rem; font-weight: 650; }
+.sn-dialog .sn-notes { resize: vertical; font-weight: 400; }
+.sn-actions { justify-content: space-between; margin-top: .35rem; flex-wrap: wrap; }
+.sn-note-status, .sn-privacy { color: var(--sn-muted); font-size: .85rem; }
+.sn-dialog .sn-remove { color: #a33746; padding-inline: .5rem; }
+.sn-remove:hover { background: #fff3f4; }
+.sn-privacy { border-top: 1px solid var(--sn-line); padding: .9rem var(--sn-pad); }
+.sn-empty { text-align: center; color: var(--sn-muted); padding: 1.8rem 1rem 2.5rem; }
+.sn-empty .sn-icon { width: 2.2rem; height: 2.2rem; color: var(--sn-purple); stroke-width: 1.5; }
+.sn-empty h3 { color: var(--sn-ink); margin: .7rem 0 .4rem; letter-spacing: -.03em; font-size: 1.15rem; }
+.sn-empty p { max-width: 35ch; margin: 0 auto; }
+@media (max-width: 570px) {
+  .sn-dialog { width: calc(100% - 1rem); border-radius: 19px; }
+  .sn-shell { --sn-pad: 1rem; max-height: 94vh; max-height: 94dvh; }
+  .sn-head { padding-block: .8rem; }
+  .sn-head h2 { font-size: 1.25rem; }
+  .sn-symbol { width: 2.2rem; height: 2.2rem; border-radius: 11px; }
+  .sn-filters { grid-template-columns: minmax(0,1fr); gap: .55rem; }
+  .sn-summary { padding-block: .75rem .45rem; }
+  .sn-row .sn-meta time { margin-left: 0; }
+  .sn-entry .sn-row { padding: .9rem; grid-template-columns: minmax(0,1fr) 1.2rem; }
+  .sn-detail { padding-inline: .9rem; }
+  .sn-privacy { padding-block: .7rem; }
+}
+@media (max-height: 530px) {
+  .sn-shell { max-height: 96vh; max-height: 96dvh; overflow: auto; }
+  .sn-list { overflow: visible; flex-shrink: 0; }
+  .sn-head { padding-block: .4rem; }
+  .sn-filters { grid-template-columns: minmax(0, 1fr) minmax(7rem, 9rem); }
+}

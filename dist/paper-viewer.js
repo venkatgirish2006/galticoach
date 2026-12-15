@@ -230,21 +230,26 @@
   const template = document.getElementById('gate-pdf').cloneNode(true);
   window.GaltiPaperViewer = createReader(id => document.getElementById(id));
 
-  let neetReader;
-  window.GaltiNeetReader = {
-    show(url, page) {
-      if (!neetReader) {
-        const host = document.getElementById('neet-reader-host');
-        if (!host) return;
-        const panel = template.cloneNode(true);
-        panel.id = 'neet-pdf';
-        for (const control of panel.querySelectorAll('[id]')) control.id = 'neet-' + control.id;
-        for (const label of panel.querySelectorAll('[for]')) label.htmlFor = 'neet-' + label.htmlFor;
-        host.replaceChildren(panel);
-        neetReader = createReader(id => document.getElementById('neet-' + id));
-      }
-      neetReader.show(url, page);
-    },
-    clear(message) { neetReader?.clear(message); }
-  };
+  // Each workspace has its own PDF task, zoom level and accessible controls.
+  function extraReader(prefix, hostId) {
+    let reader;
+    return {
+      show(url, page) {
+        if (!reader) {
+          const host = document.getElementById(hostId);
+          if (!host) return;
+          const panel = template.cloneNode(true);
+          panel.id = prefix + 'pdf';
+          for (const control of panel.querySelectorAll('[id]')) control.id = prefix + control.id;
+          for (const label of panel.querySelectorAll('[for]')) label.htmlFor = prefix + label.htmlFor;
+          host.replaceChildren(panel);
+          reader = createReader(id => document.getElementById(prefix + id));
+        }
+        reader.show(url, page);
+      },
+      clear(message) { reader?.clear(message); }
+    };
+  }
+  window.GaltiNeetReader = extraReader('neet-', 'neet-reader-host');
+  window.GaltiDailyReader = extraReader('gd-', 'gd-reader');
 })();

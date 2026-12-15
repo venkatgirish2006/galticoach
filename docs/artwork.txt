@@ -1,0 +1,9 @@
+GaltiCoach study owl
+Asset saved at dist/assets/study-owl.png
+
+Generated with OpenAI's built-in ImageGen tool for the study dashboard.
+The transparent PNG was resized for web delivery.
+
+Generation prompt
+
+Create one premium 3D editorial character illustration on a truly transparent background for a student practice app. A small, delightful, curious scholar owl, original design, with warm cream soft-feathered face, rich honey-orange and caramel outer plumage and wings, little golden beak, wide glossy dark expressive eyes with large perfectly circular midnight-purple wire spectacles, wearing a slightly angled dark indigo graduation mortarboard and bright yellow hanging tassel. The owl is intently studying an open bright ivory textbook with a chunky lilac hardback cover in front of it, one wing holding a sharp oversized golden yellow pencil with a pink eraser angled diagonally out on the viewer’s right. Little coral bookmark dangling from the book. A friendly alert and intelligent expression, looking slightly toward the viewer. Premium softly textured clay collectible toy rendered in 3D, tactile feather detailing, clean sculptural shapes, beautiful soft studio lighting, soft occlusion, golden highlights. Slight three-quarter view, highly readable silhouette on a deep violet backdrop, but deliver isolated, with alpha. Composition slightly wider than tall, compact and centered. The entire hat, pencil, owl and spread book must fit within the canvas with narrow clear margins. No text, numbers, markings on book, logos, floor, scenery, platform, shadows outside the object, background graphics or other characters. Transparent background.

@@ -109,7 +109,8 @@
     if (!host || !exams.has(exam)) return;
     const box = element('details'), summary = element('summary'), body = element('div');
     box.className = 'exam-notebook';
-    const note = element('p', 'Save questions from your mock results. Reveal the official answer, then choose when to review each one.');
+    const note = element('p', (exam === 'GATE' ? 'Save questions from daily sets or mock results.' : 'Save questions from your mock results.') +
+      ' Reveal the official answer, then choose when to review each one.');
     const filter = element('select');
     filter.setAttribute('aria-label','Revision questions to show');
     filter.append(new Option('All saved questions','all'), new Option('Due now','due'));

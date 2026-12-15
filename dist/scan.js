@@ -30,7 +30,7 @@
     i2: 'Use x^2 for powers. Follow the sample wording for integrals and their bounds.'
   };
   const tabStorageKey = 'galticoach.study-tab';
-  const tabs = [byId('scan-tab'), byId('practice-tab'), byId('gate-tab'), byId('past-tab'), byId('neet-tab')];
+  const tabs = [...document.querySelectorAll('.mode-tabs [role=tab]')];
   let level = 'c9';
   let subject = 'maths';
   let sampleLoaded = false;
@@ -72,37 +72,47 @@
 
   function switchTab(tab) {
     try { sessionStorage.setItem(tabStorageKey, tab.id); } catch { /* Optional when storage is disabled. */ }
+    const daily = tab.id === 'gate-tab' && location.hash === '#gate-daily';
+    byId('gate-tab').setAttribute('aria-controls',daily ? 'gd-panel' : 'gate-panel');
+    byId('gd-panel').hidden = !daily;
+    if (daily) byId('gate-panel').hidden = true;
     for (const candidate of tabs) {
       const selected = candidate === tab;
       candidate.setAttribute('aria-selected', String(selected));
       candidate.tabIndex = selected ? 0 : -1;
       byId(candidate.getAttribute('aria-controls')).hidden = !selected;
     }
-    const practice = tab === tabs[1];
+    const home = tab.id === 'home-tab';
+    document.querySelector('main > .hero').hidden = home || daily;
+    const practice = tab.id === 'practice-tab';
     byId('practice-language').hidden = !practice;
     const neet = tab.id === 'neet-tab';
-    const past = tab === tabs[3];
-    const gate = tab === tabs[2] || past;
+    const past = tab.id === 'past-tab';
+    const gate = tab.id === 'gate-tab' || past;
     const inClass = gate && !past && (location.hash === '#gate-2027-class' || byId('gate-class-activity')?.getAttribute('aria-pressed') === 'true');
-    byId('page-title').textContent = inClass ? 'GATE 2027 revision class' : neet ? 'NEET-UG practice' : past ? 'Past papers' : gate ? (byId('gate-mock-activity')?.getAttribute('aria-pressed')==='true'?'GATE mock tests':'GATE practice') : 'Study workspace';
+    byId('page-title').textContent = inClass ? 'GATE 2027 revision class' : neet ? 'NEET-UG practice' : past ? 'Past papers' : gate ? (byId('gate-mock-activity')?.getAttribute('aria-pressed')==='true'?'GATE mock tests':'GATE practice') : practice ? 'Algebra tutor' : 'Scan & solve';
     byId('study-band').textContent = neet ? 'Medical entrance practice' : gate ? 'Engineering entrance practice' : 'Class 9 to Inter 2';
     byId('activity-intro').textContent = inClass ? 'Study recurring topics and practise original GATE questions from past papers.' : neet ? 'Choose a past paper, or practise a topic that appeared in more than one exam year.' : past ? 'Find previous GATE papers and answer keys for your chosen subject.' : gate ? 'Choose a previous paper for a timed mock or practise individual questions.' :
-      'Scan a maths or science question from your paper. Explore school topics, Inter BiPC and NEET-style practice.';
+      practice ? 'Work through an equation one step at a time. Choose English or Hinglish hints.' : 'Choose a subject and level, then upload a photo or type a question.';
     drawSketch(neet ? 'biology' : gate ? 'gate' : practice ? 'maths' : subject);
-    if (tab !== tabs[0]) {
+    document.title = 'GaltiCoach · ' + (home ? 'Study dashboard' : byId('page-title').textContent);
+    window.dispatchEvent(new CustomEvent('galti-section', {detail:tab.id}));
+    if (tab.id !== 'scan-tab') {
       if (stream || byId('take-photo').disabled) scanStatus('');
       stopCamera();
     }
   }
 
   function chooseTab(tab) {
-    const classSelected = byId('gate-class-activity')?.getAttribute('aria-pressed') === 'true';
-    const destinations = {'scan-tab':'#scan','practice-tab':'#algebra','past-tab':'#past-papers','neet-tab':'#neet'};
-    let destination;
-    if (tab.id === 'gate-tab' && classSelected) destination = '#gate-2027-class';
-    else if (location.hash === '#gate-2027-class') destination = destinations[tab.id];
-    if (destination) {
-      try { history.replaceState(null,'',destination); } catch { /* Tab controls remain available in local previews. */ }
+    const pressed = id => byId(id)?.getAttribute('aria-pressed') === 'true';
+    const destinations = {
+      'home-tab': '#home', 'scan-tab': '#scan', 'practice-tab': '#algebra', 'past-tab': '#past-papers',
+      'gate-tab': pressed('gate-class-activity') ? '#gate-2027-class' : pressed('gate-mock-activity') ? '#gate-mock' : '#gate',
+      'neet-tab': pressed('neet-mock-tab') ? '#neet-mock' : pressed('neet-practice-tab') ? '#neet-beginner' : '#neet'
+    };
+    const destination = destinations[tab.id];
+    if (destination !== location.hash) {
+      try { history.pushState(null,'',destination); } catch { /* Tabs still work in a local file. */ }
     }
     switchTab(tab);
   }
@@ -252,7 +262,7 @@
     const custom = byId('custom-input');
     custom.value = practiceEquation();
     custom.dispatchEvent(new Event('input', {bubbles: true}));
-    switchTab(tabs[1]);
+    chooseTab(byId('practice-tab'));
     byId('custom-form').requestSubmit();
   });
 
@@ -359,6 +369,7 @@
       } catch { /* Source links are optional. */ }
     }
     const resultArea = byId('worked-solution');
+    window.GaltiSaved?.offer({subject, level, question: question.value.trim(), result});
     resultArea.hidden = false;
     resultArea.focus({preventScroll: true});
     resultArea.scrollIntoView({block: 'nearest'});
@@ -530,11 +541,11 @@
   try {
     const savedTab = sessionStorage.getItem(tabStorageKey);
     initialTab = tabs.find(tab => tab.id === savedTab) || tabs[0];
-  } catch { /* The first visit opens the scan workspace. */ }
-  const routes = {'#neet': 'neet-tab', '#neet-papers': 'neet-tab', '#neet-beginner': 'neet-tab', '#neet-mock': 'neet-tab', '#gate': 'gate-tab', '#gate-2027-class': 'gate-tab', '#gate-mock': 'gate-tab', '#gate-beginner': 'gate-tab', '#gate-frequent': 'gate-tab', '#past-papers': 'past-tab', '#scan': 'scan-tab', '#algebra': 'practice-tab'};
+  } catch { /* The first visit opens the dashboard. */ }
+  const routes = {'#home':'home-tab','#gate-daily':'gate-tab','#daily':'home-tab','#neet': 'neet-tab', '#neet-papers': 'neet-tab', '#neet-beginner': 'neet-tab', '#neet-mock': 'neet-tab', '#gate': 'gate-tab', '#gate-2027-class': 'gate-tab', '#gate-mock': 'gate-tab', '#gate-beginner': 'gate-tab', '#gate-frequent': 'gate-tab', '#past-papers': 'past-tab', '#scan': 'scan-tab', '#algebra': 'practice-tab'};
   switchTab(byId(routes[location.hash]) || initialTab);
   window.addEventListener('hashchange', () => {
-    const destination = byId(routes[location.hash]);
+    const destination = byId(routes[location.hash || '#home']);
     if (destination) switchTab(destination);
   });
 })();

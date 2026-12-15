@@ -1,16 +1,6 @@
 (function () {
   'use strict';
-  const papers = {
-    AE:'Aerospace Engineering', AG:'Agricultural Engineering', AR:'Architecture and Planning',
-    BM:'Biomedical Engineering', BT:'Biotechnology', CE:'Civil Engineering', CH:'Chemical Engineering',
-    CS:'Computer Science and Information Technology', CY:'Chemistry', DA:'Data Science and Artificial Intelligence',
-    EC:'Electronics and Communication Engineering', EE:'Electrical Engineering', ES:'Environmental Science and Engineering',
-    EY:'Ecology and Evolution', GE:'Geomatics Engineering', GG:'Geology and Geophysics',
-    IN:'Instrumentation Engineering', MA:'Mathematics', ME:'Mechanical Engineering', MN:'Mining Engineering',
-    MT:'Metallurgical Engineering', NM:'Naval Architecture and Marine Engineering', PE:'Petroleum Engineering',
-    PH:'Physics', PI:'Production and Industrial Engineering', RA:'Robotics and Automation',
-    ST:'Statistics', XE:'Engineering Sciences', XH:'Humanities and Social Sciences', XL:'Life Sciences'
-  };
+  const papers = typeof window === 'undefined' ? require('./gate-families.js') : window.GaltiGateFamilies;
 
   function grade(question, response) {
     if (response === null) return {status:'Skipped',thirds:0};

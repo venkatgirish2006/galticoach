@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#faf9f7">
-  <title>GaltiCoach · Study workspace</title>
-  <meta name="description" content="Study maths and science for Class 9 to Inter 2, practise BiPC and NEET-style questions, or practise with official past GATE papers.">
+  <meta name="theme-color" content="#f8f8fc">
+  <title>GaltiCoach · Study dashboard</title>
+  <meta name="description" content="Take a daily GATE set from official past papers, practise maths and science, save worked solutions and review mistakes on your device.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='11' fill='%235e3b99'/%3E%3Cpath d='M9 12q6-2 11 2 5-4 11-2v16q-6-2-11 1-5-3-11-1zM20 14v15' fill='none' stroke='white' stroke-width='2.5' stroke-linejoin='round'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="archive.css">
@@ -19,6 +19,10 @@
   <link rel="stylesheet" href="exam-retry.css">
   <link rel="stylesheet" href="exam-insights.css">
   <link rel="stylesheet" href="exam-notebook.css">
+  <link rel="preload" href="assets/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="dashboard.css">
+  <link rel="stylesheet" href="gate-daily.css">
+  <link rel="stylesheet" href="saved-solutions.css">
   <script defer src="math.js"></script>
   <script defer src="hints.js"></script>
   <script defer src="practice.js"></script>
@@ -42,10 +46,17 @@
   <script defer src="exam-notebook.js"></script>
   <script defer src="neet-mock.js"></script>
   <script defer src="neet.js"></script>
+  <script defer src="gate-families.js"></script>
+  <script defer src="gate-daily-model.js"></script>
   <script defer src="gate-load.js"></script>
+  <script defer src="saved-solutions.js"></script>
+  <script defer src="daily-bank.js"></script>
+  <script defer src="daily-model.js"></script>
+  <script defer src="dashboard.js"></script>
+  <script defer src="gate-daily.js"></script>
 </head>
 <body>
-  <a class="skip-link" href="#page-title">Skip to study workspace</a>
+  <a class="skip-link" href="#study-main">Skip to study workspace</a>
   <svg xmlns="http://www.w3.org/2000/svg" class="icon-defs" aria-hidden="true">
     <symbol id="i-book" viewBox="0 0 24 24"><path d="M3 5.5c3.6-.9 6.5-.2 9 1.7 2.5-1.9 5.4-2.6 9-1.7v13.2c-3.6-.9-6.5-.3-9 1.4-2.5-1.7-5.4-2.3-9-1.4zM12 7.2v12.4"/></symbol>
     <symbol id="i-stack" viewBox="0 0 24 24"><rect x="4" y="3" width="13" height="15" rx="2"/><path d="M8 7h5M8 11h4M8 21h10a2 2 0 0 0 2-2V7"/></symbol>
@@ -58,23 +69,126 @@
     <symbol id="i-scan" viewBox="0 0 24 24"><path d="M3 8V5a2 2 0 0 1 2-2h3m8 0h3a2 2 0 0 1 2 2v3m0 8v3a2 2 0 0 1-2 2h-3M8 21H5a2 2 0 0 1-2-2v-3M7 12h10"/></symbol>
     <symbol id="i-camera" viewBox="0 0 24 24"><path d="M3 7h4l1.5-2.5h7L17 7h4v13H3z"/><circle cx="12" cy="13" r="3.5"/></symbol>
     <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 15V4m-4 4 4-4 4 4M4 16v4h16v-4"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5v9a1.5 1.5 0 0 1-1.5 1.5H15v-7H9v7H4.5A1.5 1.5 0 0 1 3 19.5Z"/></symbol>
+    <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6 4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17l-6-4-6 4Z"/></symbol>
+    <symbol id="i-graduation" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5zM6 11.5V17c3 3 9 3 12 0v-5.5M22 9v7"/></symbol>
+    <symbol id="i-medical" viewBox="0 0 24 24"><path d="M6 3H4v6a5 5 0 0 0 10 0V3h-2M9 14v2a5 5 0 0 0 10 0v-2"/><circle cx="19" cy="11.5" r="2.5"/></symbol>
+    <symbol id="i-today" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18M8 14h1m3 0h1m3 0h1M8 17h1m3 0h1"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M14 2 4.5 13h6L10 22l9.5-12H13z" fill="currentColor"/></symbol>
+    <symbol id="i-flame" viewBox="0 0 24 24"><path fill="#ff9441" stroke="#f68439" d="M12.5 2C14 7 8 8 8.3 13 6 12 6 10 6 9c-5 8 1.2 13 6 13 6 0 9-5.8 6.5-11C17 8 15 4.6 12.5 2Z"/><path stroke="none" fill="#ffdf74" d="M12.3 12.6c-.8 3.1-3.4 3.6-3.4 5.6a3.36 3.36 0 0 0 6.7 0c0-1.7-1.3-4-3.3-5.6Z"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M5 20V10m7 10V4m7 16v-7" stroke-width="2.5"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M6 4.4a1 1 0 0 1 1.5-.9l13 7.6a1 1 0 0 1 0 1.8l-13 7.6a1 1 0 0 1-1.5-.9Z" stroke="none" fill="currentColor"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-math" viewBox="0 0 24 24"><path d="M3 7h7M6.5 3.5v7M14 7h7M4 15l5 5m0-5-5 5m10-4.5h7m-7 4h7"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m3 7 9-4 9 4-9 4zM3 12l9 4 9-4M3 17l9 4 9-4"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h5l3 3h6a2 2 0 0 1 2 2v1H3v10a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V9"/></symbol>
+    <symbol id="i-atom" viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="10.5" ry="4" transform="rotate(-42 12 12)"/><ellipse cx="12" cy="12" rx="10.5" ry="4" transform="rotate(42 12 12)"/><circle cx="12" cy="12" r="1"/></symbol>
+    <symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 3h6m-5 0v7l-6 9a1.3 1.3 0 0 0 1 2h14a1.3 1.3 0 0 0 1-2l-6-9V3M7 15h10"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M10 6h11m-11 6h11m-11 6h11M3 6l1 1 2-3M3 12l1 1 2-3m-3 8 1 1 2-3"/></symbol>
   </svg>
 
   <header class="masthead">
     <div class="frame masthead-inner">
-      <div class="brand" aria-label="GaltiCoach">
+      <a class="brand" href="#home" aria-label="GaltiCoach home">
         <span class="brand-mark" aria-hidden="true"><svg class="icon"><use href="#i-book"/></svg></span>
         <span>Galti<span class="brand-accent">Coach</span></span>
-      </div>
-      <div id="practice-language" class="language-control" role="group" hidden aria-label="Hint language">
-        <span class="language-label"><svg class="icon" aria-hidden="true"><use href="#i-lang"/></svg><span>Hint language</span></span>
-        <div class="segmented"><button id="language-en" type="button" aria-pressed="true">English</button><button id="language-hi" type="button" aria-pressed="false">Hinglish</button></div>
-      </div>
+      </a>
+      <nav class="mode-tabs" role="tablist" aria-label="Study activity">
+        <button id="home-tab" role="tab" aria-selected="true" aria-controls="home-panel" type="button"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg><span class="nav-long">Home</span><span class="nav-short">Home</span></button>
+        <button id="scan-tab" role="tab" aria-selected="false" tabindex="-1" aria-controls="scan-panel" type="button"><svg class="icon" aria-hidden="true"><use href="#i-scan"/></svg><span class="nav-long">Scan &amp; solve</span><span class="nav-short">Solve</span></button>
+        <button id="practice-tab" role="tab" aria-selected="false" tabindex="-1" aria-controls="practice-panel" type="button"><svg class="icon" aria-hidden="true"><use href="#i-edit"/></svg><span class="nav-long">Algebra</span><span class="nav-short">Algebra</span></button>
+        <button id="gate-tab" role="tab" aria-selected="false" tabindex="-1" aria-controls="gate-panel" type="button"><svg class="icon" aria-hidden="true"><use href="#i-graduation"/></svg><span class="nav-long">GATE</span><span class="nav-short">GATE</span></button>
+        <button id="neet-tab" role="tab" aria-selected="false" tabindex="-1" aria-controls="neet-panel" type="button"><svg class="icon" aria-hidden="true"><use href="#i-medical"/></svg><span class="nav-long">NEET</span><span class="nav-short">NEET</span></button>
+        <button id="past-tab" role="tab" aria-selected="false" tabindex="-1" aria-controls="past-panel" type="button"><svg class="icon" aria-hidden="true"><use href="#i-stack"/></svg><span class="nav-long">Papers</span><span class="nav-short">Papers</span></button>
+      </nav>
+      <button id="open-saved" type="button" class="gc-saved"><svg class="icon" aria-hidden="true"><use href="#i-bookmark"/></svg>Saved <span id="saved-count" hidden></span></button>
     </div>
   </header>
 
-  <main class="frame main">
-    <section class="hero" aria-labelledby="page-title">
+  <main class="frame main" id="study-main" tabindex="-1">
+    <section id="home-panel" role="tabpanel" aria-labelledby="home-tab">
+      <div id="gc-overview">
+        <div class="gc-heading">
+          <h1>Study dashboard</h1>
+          <span class="gc-date"><svg class="icon" aria-hidden="true"><use href="#i-today"/></svg><time id="gc-today"></time></span>
+        </div>
+        <div class="gc-feature-grid">
+          <section class="gc-focus" aria-labelledby="gc-challenge-title">
+            <div class="gc-decoration" aria-hidden="true">
+              <svg viewBox="0 0 300 235" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <g stroke="currentColor" stroke-linecap="round">
+                  <ellipse cx="154" cy="127" rx="151" ry="65" transform="rotate(-27 154 127)" stroke-dasharray="4 6" stroke-width="1.6"/>
+                  <path d="M236 31l3 10 10 3-10 3-3 10-3-10-10-3 10-3Z" fill="#ffdd82" stroke="#ffdd82"/>
+                  <path d="M63 39v14m-7-7h14M270 157v17m-8.5-8.5h17M38 100v8m-4-4h8" stroke-width="3"/>
+                  <circle cx="272" cy="97" r="4" stroke-width="2.5"/><circle cx="65" cy="185" r="3" fill="#ffe595"/>
+                </g>
+              </svg>
+              <img src="assets/study-owl.png" alt="" width="700" height="520" fetchpriority="high">
+            </div>
+            <div class="gc-focus-copy">
+              <div class="gc-kicker"><svg class="icon" aria-hidden="true"><use href="#i-bolt"/></svg>Daily challenge</div>
+              <h2 id="gc-challenge-title">Your daily five</h2>
+              <p id="gc-description">Five questions picked for you, with a clear explanation after each answer.</p>
+              <div class="gc-focus-actions">
+                <button type="button" class="gc-action gc-white" id="gc-start"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg><span>Start quiz</span></button>
+                <button type="button" class="gc-action gc-glass" id="gc-replace"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7h3m4 0h11M3 17h11m4 0h3"/><circle cx="8" cy="7" r="2.5"/><circle cx="16" cy="17" r="2.5"/></svg>Customise</button>
+              </div>
+            </div>
+          </section>
+          <section class="gc-week gc-box" aria-labelledby="gc-week-title">
+            <div class="gc-between"><h2 id="gc-week-title">Your activity</h2><span class="gc-streak"><svg class="icon" aria-hidden="true"><use href="#i-flame"/></svg><span id="gc-streak"></span></span></div>
+            <ol class="gc-days" id="gc-days" aria-label="Practice in the last 7 days"></ol>
+            <dl class="gc-totals">
+              <div><dt>Answered</dt><dd id="gc-total">0</dd></div>
+              <div><dt>Accuracy</dt><dd id="gc-accuracy">–</dd></div>
+              <div><dt>To review</dt><dd id="gc-count">0</dd></div>
+            </dl>
+          </section>
+        </div>
+        <section class="gc-box gd-home" aria-labelledby="gd-title">
+          <span class="gc-symbol gc-amber"><svg class="icon" aria-hidden="true"><use href="#i-graduation"/></svg></span>
+          <div class="gd-intro"><h2 id="gd-title">GATE daily practice</h2>
+            <p id="gd-description">Five past-paper questions with official keys. A new set every day.</p></div>
+          <div class="gd-home-controls">
+            <label class="gd-picker"><span class="sr-only">Daily GATE paper</span><select id="gd-paper"></select></label>
+            <button type="button" class="gc-action gc-solid" id="gd-start">Start GATE set</button>
+          </div>
+        </section>
+        <p id="gc-memory" role="status" hidden>Browser storage is unavailable. Your quiz progress will last only in this tab.</p>
+        <div class="gc-between gc-section"><h2>Study tools</h2><button class="gc-link" type="button" data-section="past"><svg class="icon" aria-hidden="true"><use href="#i-folder"/></svg>Past papers</button></div>
+        <div class="gc-tools">
+          <button type="button" data-section="scan"><span class="gc-symbol gc-purple"><svg class="icon" aria-hidden="true"><use href="#i-scan"/></svg></span><strong>Scan &amp; solve</strong><span>Get worked solutions from a photo or typed question.</span></button>
+          <button type="button" data-section="practice"><span class="gc-symbol gc-blue"><svg class="icon" aria-hidden="true"><use href="#i-math"/></svg></span><strong>Algebra tutor</strong><span>Check each step with English or Hinglish hints.</span></button>
+          <button type="button" data-section="gate"><span class="gc-symbol gc-amber"><svg class="icon" aria-hidden="true"><use href="#i-graduation"/></svg></span><strong>GATE prep</strong><span>Study recurring topics and take timed mocks.</span></button>
+          <button type="button" data-section="neet"><span class="gc-symbol gc-green"><svg class="icon" aria-hidden="true"><use href="#i-medical"/></svg></span><strong>NEET prep</strong><span>Practise past questions by subject and booklet.</span></button>
+        </div>
+        <div class="gc-between gc-section"><h2>Practice insights</h2><button class="gc-link" id="gc-open-review" type="button"><svg class="icon" aria-hidden="true"><use href="#i-reset"/></svg>Review mistakes<span id="gc-review-count"></span></button></div>
+        <section class="gc-box gc-insights" aria-label="Your practice insights">
+          <div class="gc-recommend">
+            <span class="gc-symbol gc-purple"><svg class="icon" aria-hidden="true"><use href="#i-target"/></svg></span>
+            <div><h3 id="gc-rec-title">Find your starting point</h3><p id="gc-rec-copy">Take a quiz to see which subject to work on next.</p></div>
+            <button type="button" class="gc-action gc-soft" id="gc-recommend">Start quiz</button>
+          </div>
+          <div class="gc-meters" id="gc-meters"></div>
+        </section>
+        <div class="gc-between gc-section"><h2>Exam revision</h2><span class="gc-small">From mocks and daily sets</span></div>
+        <div class="gc-exam-books">
+          <section class="gc-box"><h3><svg class="icon" aria-hidden="true"><use href="#i-graduation"/></svg>GATE</h3><div id="gc-gate-book"></div></section>
+          <section class="gc-box"><h3><svg class="icon" aria-hidden="true"><use href="#i-medical"/></svg>NEET</h3><div id="gc-neet-book"></div></section>
+        </div>
+        <p class="gc-foot">Study activity and saved questions stay in this browser.</p>
+      </div>
+      <section id="gc-round" aria-label="Quiz" hidden></section>
+    </section>
+    <dialog id="gc-dialog" aria-labelledby="gc-dialog-title">
+      <div class="gc-dialog-head"><h2 tabindex="-1" id="gc-dialog-title"></h2><button class="gc-close" aria-label="Close" type="button"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+      <div id="gc-dialog-body"></div>
+    </dialog>
+
+    <section class="hero" hidden aria-labelledby="page-title">
       <div class="hero-copy">
         <p class="eyebrow"><span aria-hidden="true"></span><span id="study-band">Class 9 to Inter 2</span></p>
         <h1 id="page-title" tabindex="-1">Study workspace</h1>
@@ -127,14 +241,11 @@
       </svg>
     </section>
 
-    <div class="mode-tabs" role="tablist" aria-label="Study activity">
-      <button id="scan-tab" role="tab" aria-selected="true" aria-controls="scan-panel" type="button"><svg class="icon" aria-hidden="true"><use href="#i-scan"/></svg><span class="nav-long">Scan &amp; solve</span><span class="nav-short">Scan</span></button>
-      <button id="practice-tab" role="tab" aria-selected="false" aria-controls="practice-panel" tabindex="-1" type="button"><svg class="icon" aria-hidden="true"><use href="#i-edit"/></svg><span class="nav-long">Practice steps</span><span class="nav-short">Practice</span></button>
-      <button id="gate-tab" role="tab" aria-selected="false" aria-controls="gate-panel" tabindex="-1" type="button"><svg class="icon" aria-hidden="true"><use href="#i-stack"/></svg><span class="nav-long">GATE prep</span><span class="nav-short">GATE</span></button>
-      <button id="past-tab" role="tab" aria-selected="false" aria-controls="past-panel" tabindex="-1" type="button"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg><span class="nav-long">Past papers</span><span class="nav-short">Papers</span></button>
-      <button id="neet-tab" role="tab" aria-selected="false" aria-controls="neet-panel" tabindex="-1" type="button"><svg class="icon" aria-hidden="true"><use href="#i-leaf"/></svg><span class="nav-long">NEET prep</span><span class="nav-short">NEET</span></button>
-    </div>
-    <section id="scan-panel" role="tabpanel" aria-labelledby="scan-tab">
+      <div id="practice-language" class="language-control" role="group" hidden aria-label="Hint language">
+        <span class="language-label"><svg class="icon" aria-hidden="true"><use href="#i-lang"/></svg><span>Hint language</span></span>
+        <div class="segmented"><button id="language-en" type="button" aria-pressed="true">English</button><button id="language-hi" type="button" aria-pressed="false">Hinglish</button></div>
+      </div>
+    <section id="scan-panel" hidden role="tabpanel" aria-labelledby="scan-tab">
       <div class="scan-level">
         <fieldset id="subject-selector" class="selection-group">
           <legend>Subject</legend>
@@ -258,6 +369,23 @@
         </details>
       </aside>
     </div>
+    <section id="gd-panel" role="tabpanel" class="gate-loading" aria-labelledby="gate-tab" hidden>
+      <div class="gate-load-message"><p class="gate-load-status" role="status">Preparing daily practice…</p><button class="gate-load-retry secondary-button" type="button" hidden>Retry</button></div>
+      <div class="gc-between gc-round-bar"><h1>GATE daily practice</h1><button id="gd-exit" type="button" class="gc-link"><svg class="icon" aria-hidden="true"><use href="#i-graduation"/></svg>GATE prep</button></div>
+      <div class="gd-toolbar gc-box">
+        <div class="gd-picker"><label for="gd-code">GATE paper</label><select id="gd-code"></select></div>
+        <span id="gd-date"></span><span class="gc-streak"><svg class="icon" aria-hidden="true"><use href="#i-flame"/></svg><span id="gd-streak"></span></span>
+      </div>
+      <p id="gd-note" role="status" hidden></p>
+      <div id="gd-grid">
+        <section class="gc-box" id="gd-sheet"></section>
+        <section class="gc-box" id="gd-document">
+          <div class="gc-between gd-document-title"><h2 id="gd-source">Original paper</h2><a class="gc-link" id="gd-original" rel="noopener noreferrer" target="_blank">Open PDF</a></div>
+          <div id="gd-reader"></div>
+          <button id="gd-to-answer" type="button" class="gc-link">Back to answer</button>
+        </section>
+      </div>
+    </section>
     <section id="gate-panel" class="workspace gate-workspace gate-loading" role="tabpanel" aria-labelledby="gate-tab" hidden>
       <div class="gate-load-message"><p class="gate-load-status" role="status">Loading GATE papers…</p><button class="gate-load-retry secondary-button" type="button" hidden>Retry</button></div>
       <div class="gate-mobile-switch" aria-label="Mock workspace" role="group">
@@ -267,6 +395,7 @@
       </div>
       <section class="panel gate-sheet">
         <div class="gate-activities" role="group" aria-label="GATE activity">
+          <button id="gate-daily-activity" type="button">Daily practice</button>
           <button id="gate-practice-activity" aria-pressed="true" type="button">Practice</button>
           <button id="gate-mock-activity" aria-pressed="false" type="button">Timed mock</button>
           <button id="gate-class-activity" aria-pressed="false" type="button">2027 revision class</button>

@@ -21,6 +21,11 @@ jobs:
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - name: Check study tools, question banks and marking
+        run: node --test tests/*.test.cjs
       - uses: actions/configure-pages@v6.0.0
       - name: Build with verified question papers and answer keys
         env:

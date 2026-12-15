@@ -1,6 +1,6 @@
 (() => {
   'use strict';
-  const panels = ['gate-panel', 'past-panel'].map(id => document.getElementById(id));
+  const panels = ['gate-panel', 'past-panel', 'gd-panel'].map(id => document.getElementById(id));
   const loaded = new Map();
   let pending = false, ready = false;
   function script(name) {
@@ -47,6 +47,7 @@
         panel.classList.remove('gate-loading');
         panel.querySelector('.gate-load-message').remove();
       }
+      window.dispatchEvent(new Event('galti-gate-ready'));
     } catch {
       for (const panel of panels) {
         panel.querySelector('.gate-load-status').textContent = 'The GATE papers could not load. Check your connection and try again.';
